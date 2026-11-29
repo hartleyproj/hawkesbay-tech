@@ -1,25 +1,29 @@
 {
   "lead": {
     "chip": "c-econ",
-    "chipLabel": "Innovation",
+    "chipLabel": "Investment",
     "sector": "bay",
-    "date": "28 Nov 2026",
-    "headline": "Aotearoa's First Indigenous Tech Summit Puts AI, Data Sovereignty — and a Ngāti Kahungunu Voice — on the World Stage",
-    "byline": "Wellington, 26–27 Nov · what it means for the Bay",
-    "brief": "<p>New Zealand held its first-ever Indigenous Tech Summit this week, and the numbers alone mark it out as a national moment: <b>more than 300 Indigenous tech leaders from around the world</b> <cite index=\"2-1\">are in Wellington this week for New Zealand's first-ever Indigenous Tech Summit</cite>, <cite index=\"2-5\">hosted by Te Hapori Matihiko, the community for Māori in digital and tech, with the inaugural two-day summit taking place at Wellington's Tākina Convention Centre on Thursday and Friday</cite>. Organisers say <cite index=\"2-4\">one of the major topics at the summit is the relationship between Indigenous communities and AI</cite>.</p><p>Te Hapori Matihiko co-founder <b>Lee Timutimu</b> and chief executive <b>Katie Brown</b> led the programme, which <cite index=\"7-4\">ran over two days and centred on five thematic pillars, the most prominent being future-oriented mentorship for emerging Māori leaders, as explained by co-founder Lee Timutimu</cite>. Brown pointed to existing proof of concept, noting <cite index=\"14-9\">there were already examples of rangatahi Māori doing things differently and data sovereignty in action, from Te Hiku Media's te reo Māori transcription tool to the decentralised data storage network used by Te Kāhui Raraunga</cite>. <cite index=\"2-11\">The Indigenous Tech Summit will become a biennial event, held every second year and alternating with the Matihiko Awards.</cite></p><p>Among the kaikōrero on stage was <b>Amber Craig</b>, named in Te Ao Māori News's coverage of the summit as part of a line-up where <cite index=\"20-1\">Kaikōrero include Dr Karaitiana Taiuru, Amber Craig (Ngāti Kahungunu, Rangitāne o Wairarapa, Muaūpoko, Ngāi Tara), Professor Te Taka Keegan, Lisa Sarago and Dr Desi Small-Rodriguez</cite> — alongside global figures discussing data sovereignty and AI ethics. <cite index=\"7-5\">Participants discussed the urgency of moving Indigenous communities from passive AI users to active developers, stressing gaps in education and the importance of data sovereignty.</cite> Sovata AI co-founder <b>Tracey Savelio</b> used the platform to call for <cite index=\"7-7\">Indigenous-run AI platforms that empower Pacific peoples while safeguarding cultural data</cite>.</p>",
-    "lens": "This is a different kind of tech story to yesterday's — not concrete and megawatts, but mana and mātauranga, and it brushes close to home: one of the named kaikōrero at the inaugural summit, Amber Craig, carries Ngāti Kahungunu whakapapa alongside her Wairarapa iwi affiliations. Ngāti Kahungunu's takiwā runs from Wairarapa up through Hawke's Bay to Mahia, so a Kahungunu voice on a national AI and data-sovereignty stage is a loose but real thread back to this region's own marae, trusts and asset holding companies, which increasingly sit on valuable data — whakapapa records, land and water information, agribusiness and tourism data — without necessarily having a settled position on AI use or data sovereignty. The honest answer for the Bay is that there's little to build overnight; this was a Wellington gathering built around Wairarapa and national voices, not a funding announcement or a local launch, and no Hawke's Bay-based speaker or organisation appears in the coverage. But the region's iwi entities, kura and tech-curious rangatahi have an obvious, low-cost next step: watch for Te Hapori Matihiko's biennial cycle and the Matihiko Awards, and make sure Hawke's Bay voices — not just Wellington and Wairarapa ones — are in the room next time data sovereignty and AI governance for Māori organisations are on the agenda.",
+    "date": "29 Nov 2026",
+    "headline": "Meridian Pours US$30m Into Southland's Giant AI Data Centre, Joins Mercury as Second Gentailer Shareholder in Datagrid",
+    "byline": "Invercargill · 26-29 Nov 2026 · a gentailer's AI power bet and what it means for Hawke's Bay's own renewable ambitions",
+    "brief": "<p>Meridian Energy has become the second major New Zealand power generator to buy into Datagrid, the company behind a planned giant AI data centre in Southland. <cite index=\"31-3\">Meridian Energy has invested US$30 million for an 11.27% equity stake in Datagrid Holding Group NZ Ltd, the company developing a 300MW data centre at North Makarewa in Southland.</cite> <cite index=\"31-7\">Meridian Chief Executive Mike Roan has been appointed as a director of Datagrid.</cite> <cite index=\"31-5\">The investment follows Mercury's stake, taken in July, meaning both major New Zealand gentailers whose generation is 100% renewable are now shareholders in the platform.</cite></p><p>Alongside the equity stake, <cite index=\"11-7\">the two companies have signed a 140MW power purchase agreement.</cite> <cite index=\"11-8\">Meridian said this agreement, if called on, would run for 15 years, beginning sometime between July 2028 and January 2029.</cite> <cite index=\"20-4\">Datagrid holds a resource consent to build the Southland data centre, although it remains subject to a final investment decision by Datagrid.</cite> <cite index=\"24-13\">Southland District Council says the consented plans include six data halls, cooling infrastructure, groundwater use and 84 emergency backup generators,</cite> on <cite index=\"24-10\">a 49ha Makarewa site near Invercargill.</cite> <cite index=\"24-6\">Datagrid describes the planned 300 megawatt facility as a \"clean\" AI computing platform.</cite></p><p>Explaining the move, <cite index=\"24-8,24-9\">Meridian chief executive Mike Roan said the investment would support employment and economic development in Southland, and that the centre's potential electricity demand also supported Meridian's plans for new renewable generation.</cite> Roan framed it partly as regional loyalty, saying <cite index=\"11-10\">\"Meridian has worked with Datagrid since 2020, and by directly investing we are supporting employment and economic development in a region where we have a deep and long-standing relationship.\"</cite></p>",
+    "lens": "This is, honestly, a Southland story more than a Hawke's Bay one — there is no data centre, no gentailer stake and no megawatt option on this side of the country in these reports, so we shouldn't pretend otherwise. But the pattern matters here: two of New Zealand's biggest electricity generators are now treating a single giant AI-compute project as a reason to lock in long-term power deals and board seats, and the pitch to Southland is explicit — jobs, economic development and a reason to build more renewable generation. Hawke's Bay's councils, Unison and the region's wind and solar developers should read the Datagrid deal less as a model to copy overnight and more as a signal of where gentailer capital and government attention are flowing — toward regions that can offer consented land, a climate suited to cooling, and firm long-term power supply. If the Bay wants a seat at that table down the track, the groundwork is unglamorous: consented, grid-connected renewable capacity and a clear-eyed pitch about what the region can actually offer an AI-hungry grid, not a rush to announce a data centre of our own before the power and the consents exist to back it up.",
     "sources": [
       {
         "l": "RNZ",
-        "u": "https://www.rnz.co.nz/news/te-ao-maori/2805226/hundreds-of-tech-leaders-join-first-ever-indigenous-tech-summit-in-wellington"
+        "u": "https://www.rnz.co.nz/news/business/2784887/meridian-invests-in-massive-southland-data-centre-project"
       },
       {
-        "l": "Te Ao Māori News",
-        "u": "https://www.teaonews.co.nz/2026/11/26/rangatahi-voices-at-the-forefront-of-aotearoas-first-indigenous-tech-summit/"
+        "l": "Otago Daily Times",
+        "u": "https://www.odt.co.nz/news/southland/meridian-invests-in-massive-southland-data-centre-project-bpmr9ug5"
       },
       {
-        "l": "Briev",
-        "u": "https://briev.ai/story/indigenous-tech-leaders-gather-in-wellington-for-inaugural-ai-41729d30"
+        "l": "Chris Lynch Media",
+        "u": "https://www.chrislynchmedia.com/news-items/meridian-invests-us30-million-in-southland-ai-data-centre/"
+      },
+      {
+        "l": "What's On In Vercargill (Datagrid statement)",
+        "u": "https://whatsoninvers.nz/meridian-energy-takes-11-27-stake-in-datagrid/"
       }
     ]
   },
@@ -843,6 +847,24 @@
       "tag": "The digital plumbing — and the power crunch that makes regional energy strategic.",
       "stories": [
         {
+          "date": "29 Nov 2026",
+          "headline": "AWS Quietly Wrote Off NZ$45m After Dropping Its Auckland Data Centre Build",
+          "brief": "<p>Newly filed accounts show Amazon Web Services booked a <b>NZ$45 million (US$26.5m)</b> impairment after dropping its planned data centre developments in Auckland, with the company confirming it had decided \"not to continue with the planned development of the site.\" Amazon Data Services New Zealand swung to a <b>NZ$36 million (US$21.21m)</b> pre-tax loss for the year, even as AWS went on to launch its live New Zealand cloud region in <b>September 2025</b>.</p>",
+          "body": [
+            "Amazon Web Services has taken a NZ$45 million (US$26.5m) hit after dropping its planned data centre developments in New Zealand, according to recently filed accounts for Amazon Data Services New Zealand Ltd, AWS's local data centre arm, as reported by RNZ.",
+            "The impairment was booked in 2025 after the company decided \"not to continue with the planned development of the site.\" The land holdings AWS had been set to develop were reduced to a recoverable value of NZ$62.7 million (US$36.84m). As a result, Amazon Data Services New Zealand reported a pre-tax loss of NZ$36 million (US$21.21m) for the year, after being profitable the year prior.",
+            "AWS had first announced plans for a cloud region in New Zealand in 2021, at the time aiming to launch in 2024 and self-building the data centres, backed by a flagged investment of around NZ$7.5 billion (US$5.3bn) in cloud operations and infrastructure. The company was previously targeting a greenfield development in Westgate, Auckland, as the first of three planned data centres. In March 2024, however, work on that first facility was quietly put on hold, with the company declining at the time to share details of its construction plans or the exact location of the region. AWS did maintain that it remained \"committed to launching an AWS Region in New Zealand to support growing demand from customers.\"",
+            "Despite the building not going ahead, AWS launched a cloud region in New Zealand in September 2025 with three availability zones. Rather than building and owning its own facility, AWS has instead invested in leasing space from other providers and deploying hardware into those third-party data centres. RNZ reports that AWS still holds total assets worth more than NZ$650 million (US$383.14m) in the country."
+          ],
+          "lens": "There is no direct Hawke's Bay stake in the Westgate site, and nothing here points to a data centre build ever being on the cards for the Bay, so the honest answer is this changes little here directly. What it does offer the region is a cautionary lesson and a practical opportunity. The lesson: a hyperscaler can keep insisting, as AWS did when it quietly shelved its first Auckland facility, that it remains committed to a region while abandoning the physical build and shifting to leasing space from third parties instead. Multi-billion-dollar investment figures, the kind regional economic development agencies love to cite when pitching for a slice of the AI infrastructure boom, can survive on paper even as the shovels-in-the-ground project behind them quietly disappears. Any Hawke's Bay council or investor attracted by talk of hyperscale data centre jobs and construction spend should treat such headline figures as aspirational commitments to a service, not guarantees of local construction, jobs or rates revenue. The opportunity is more immediate and less glamorous: AWS's live New Zealand cloud region, launched in September 2025 with three availability zones, is already available to use regardless of where the underlying racks sit. Hawke's Bay orchards, wineries, exporters and councils weighing cloud providers for data residency or latency reasons can take advantage of that local region now, rather than waiting on, or chasing, a data centre build that, on this evidence, may never arrive on Bay soil.",
+          "sources": [
+            {
+              "l": "DatacenterDynamics",
+              "u": "https://www.datacenterdynamics.com/en/news/aws-took-nz45m-hit-over-dropped-data-center-in-auckland-new-zealand-report/"
+            }
+          ]
+        },
+        {
           "date": "26 Nov 2026",
           "headline": "Meridian Takes an 11.27% Stake in Southland's AI Data Centre, Joining Mercury",
           "brief": "<p>Meridian Energy has paid <b>$54.6 million</b> for an <b>11.27%</b> stake in Datagrid, which is building a <b>300MW</b> AI data centre at Makarewa, north of Invercargill, becoming the second major New Zealand power company to buy into the project after Mercury bought a <b>12%</b> stake for <b>$53 million</b> in July. Meridian has also signed a <b>140MW</b> power purchase option agreement with Datagrid, a facility that would be second only to the Tiwai Point smelter in power usage.</p>",
@@ -1110,30 +1132,6 @@
             {
               "l": "Data Centre Leaders Summit NZ",
               "u": "https://datacentreleadersnz.com/"
-            }
-          ]
-        },
-        {
-          "date": "02 Aug 2026",
-          "headline": "Data centres don't have to be a burden on NZ's grid, energy researchers argue",
-          "brief": "<p>With the AI boom driving a global expansion of power-hungry data centres, energy researchers Alan Brent and Andrew Crossland argue New Zealand's grid pressures from projects like Southland's NZ$3.5 billion, 280 megawatt Datagrid facility near Invercargill don't have to become a burden — if the centres are designed and run flexibly. Citing Transpower's estimate that every gigawatt reduction in peak demand could avoid around NZ$1.5 billion in system costs, and pointing to Datagrid's own power-purchase deal with Mercury, they argue New Zealand's goal should be to make data centres grid assets rather than grid constraints.</p>",
-          "body": [
-            "The artificial intelligence boom driving a global expansion of data centres has brought with it public debate over their heavy demand for power, water and land, with governments increasingly weighing the economic benefits against pressure on electricity grids, local communities and the environment. That debate has now reached Aotearoa New Zealand, energy researchers Alan Brent and Andrew Crossland write, centred on Singapore-based Datagrid's approved NZ$3.5 billion, 280 megawatt AI data centre near Invercargill.",
-            "Scheduled to open in 2028, the Datagrid facility will become the country's second-largest electricity user after the Tiwai Point aluminium smelter, and its 'AI factory' is expected to more than double New Zealand's data processing capacity — a prospect that has drawn some public unease. Brent and Crossland note that in Ireland, now a global hub for AI infrastructure, data centres accounted for nearly a quarter of the country's metered electricity consumption last year, forcing difficult questions about future grid capacity — a comparison they say is particularly relevant to New Zealand, where electricity shortages can already emerge during dry years when hydro lake levels are low.",
-            "But do data centres inevitably have to become another energy-hungry burden on electricity systems? The pair argue the answer lies in how these centres consume power: many of the computational tasks performed in data centres, such as AI model training, large-scale data processing and other batch computing, are not time-critical and can often be scheduled for periods when there is plenty of renewable electricity, wholesale prices are low or the grid is under less strain.",
-            "Their case is backed by figures on the value of flexible demand: Transpower estimates every gigawatt reduction in peak demand could avoid around NZ$1.5 billion in system costs, and the Energy Efficiency and Conservation Authority has separately identified flexible electricity demand as one of the cheapest ways to reduce future network investment. Similar thinking is already emerging overseas — in Australia, flexible data-centre demand is helping support new solar and battery investment, while Britain's electricity system operator has suggested new data centres could be built faster in Scotland, where renewable electricity is most abundant and the grid can best support them.",
-            "Data centres can also offer services beyond simply consuming electricity, the researchers note: most already contain sophisticated electrical infrastructure, including uninterruptible power supply systems, batteries, backup power systems and, increasingly, on-site renewable generation, which — with appropriate market rules — could help stabilise the grid by providing fast frequency response and reserve capacity. Their large and predictable demand could also underpin more renewable generation, since long-term power purchase agreements can improve the financial viability of wind and solar projects, particularly smaller community-owned developments that otherwise struggle to secure finance. Datagrid's own power purchase agreement with Mercury covers 140MW of its 280MW electricity demand, leaving open the possibility that the remaining demand could underpin a new generation of community-owned renewable energy projects across Southland.",
-            "Brent and Crossland are careful to note the risks of getting this wrong: poorly planned projects could increase peak demand, require costly transmission and distribution upgrades, worsen local network congestion and compete with other users for renewable electricity. For regulators, they argue, the key question isn't whether data centres are good or bad for the electricity system, but how to create the planning rules, market incentives and operating arrangements that let them become part of the solution. With more projects likely to follow Datagrid's Southland development, their conclusion is that Aotearoa New Zealand's goal should be to make data centres grid assets rather than grid constraints."
-          ],
-          "lens": "There is no Hawke's Bay data centre in this story, and it would be dishonest to pretend otherwise — this is a national grid-policy debate playing out around a Southland project, not a Bay investment. But the underlying argument travels. The Bay's own electricity network faces its own gradual load growth, whether from cool-chain and processing demand in horticulture, EV uptake or other new users, and the researchers' point — that flexible, schedulable demand can unlock cheaper network investment while a large, predictable customer's power-purchase commitments can help make new wind or solar projects bankable — is a genuinely useful lens for local decision-makers, even without a data centre in sight. The Datagrid-Mercury arrangement, where the facility's own contracted demand leaves room for smaller community-owned renewable projects to find a market, is a model worth watching: it suggests large, flexible loads and community-scale generation need not compete, if the contracts are structured well. Equally instructive is the researchers' warning that poorly planned large loads can do the opposite — straining networks and crowding out other users for renewable supply — a caution the Bay should heed if any future large-load proposal, industrial or digital, ever does emerge locally. Absent an actual Bay-based data centre, the honest advice is to watch this national debate rather than chase it, while making sure the region's own large power users and its network operator are alert to how flexible-demand thinking and community-renewable financing evolve nationally.",
-          "sources": [
-            {
-              "l": "The Conversation",
-              "u": "https://theconversation.com/data-centres-are-power-hungry-but-they-dont-have-to-be-a-burden-on-nzs-grid-287954"
-            },
-            {
-              "l": "Point of Order",
-              "u": "https://pointofordernz.wordpress.com/2026/08/01/data-centres-are-power-hungry-but-they-dont-have-to-be-a-burden-on-nzs-grid/comment-page-1/"
             }
           ]
         }
@@ -2019,6 +2017,28 @@
   ],
   "headlines": [
     {
+      "date": "28 Nov 2026",
+      "chipLabel": "Innovation",
+      "headline": "Aotearoa's First Indigenous Tech Summit Puts AI, Data Sovereignty — and a Ngāti Kahungunu Voice — on the World Stage",
+      "byline": "Wellington, 26–27 Nov · what it means for the Bay",
+      "brief": "<p>New Zealand held its first-ever Indigenous Tech Summit this week, and the numbers alone mark it out as a national moment: <b>more than 300 Indigenous tech leaders from around the world</b> <cite index=\"2-1\">are in Wellington this week for New Zealand's first-ever Indigenous Tech Summit</cite>, <cite index=\"2-5\">hosted by Te Hapori Matihiko, the community for Māori in digital and tech, with the inaugural two-day summit taking place at Wellington's Tākina Convention Centre on Thursday and Friday</cite>. Organisers say <cite index=\"2-4\">one of the major topics at the summit is the relationship between Indigenous communities and AI</cite>.</p><p>Te Hapori Matihiko co-founder <b>Lee Timutimu</b> and chief executive <b>Katie Brown</b> led the programme, which <cite index=\"7-4\">ran over two days and centred on five thematic pillars, the most prominent being future-oriented mentorship for emerging Māori leaders, as explained by co-founder Lee Timutimu</cite>. Brown pointed to existing proof of concept, noting <cite index=\"14-9\">there were already examples of rangatahi Māori doing things differently and data sovereignty in action, from Te Hiku Media's te reo Māori transcription tool to the decentralised data storage network used by Te Kāhui Raraunga</cite>. <cite index=\"2-11\">The Indigenous Tech Summit will become a biennial event, held every second year and alternating with the Matihiko Awards.</cite></p><p>Among the kaikōrero on stage was <b>Amber Craig</b>, named in Te Ao Māori News's coverage of the summit as part of a line-up where <cite index=\"20-1\">Kaikōrero include Dr Karaitiana Taiuru, Amber Craig (Ngāti Kahungunu, Rangitāne o Wairarapa, Muaūpoko, Ngāi Tara), Professor Te Taka Keegan, Lisa Sarago and Dr Desi Small-Rodriguez</cite> — alongside global figures discussing data sovereignty and AI ethics. <cite index=\"7-5\">Participants discussed the urgency of moving Indigenous communities from passive AI users to active developers, stressing gaps in education and the importance of data sovereignty.</cite> Sovata AI co-founder <b>Tracey Savelio</b> used the platform to call for <cite index=\"7-7\">Indigenous-run AI platforms that empower Pacific peoples while safeguarding cultural data</cite>.</p>",
+      "lens": "This is a different kind of tech story to yesterday's — not concrete and megawatts, but mana and mātauranga, and it brushes close to home: one of the named kaikōrero at the inaugural summit, Amber Craig, carries Ngāti Kahungunu whakapapa alongside her Wairarapa iwi affiliations. Ngāti Kahungunu's takiwā runs from Wairarapa up through Hawke's Bay to Mahia, so a Kahungunu voice on a national AI and data-sovereignty stage is a loose but real thread back to this region's own marae, trusts and asset holding companies, which increasingly sit on valuable data — whakapapa records, land and water information, agribusiness and tourism data — without necessarily having a settled position on AI use or data sovereignty. The honest answer for the Bay is that there's little to build overnight; this was a Wellington gathering built around Wairarapa and national voices, not a funding announcement or a local launch, and no Hawke's Bay-based speaker or organisation appears in the coverage. But the region's iwi entities, kura and tech-curious rangatahi have an obvious, low-cost next step: watch for Te Hapori Matihiko's biennial cycle and the Matihiko Awards, and make sure Hawke's Bay voices — not just Wellington and Wairarapa ones — are in the room next time data sovereignty and AI governance for Māori organisations are on the agenda.",
+      "sources": [
+        {
+          "l": "RNZ",
+          "u": "https://www.rnz.co.nz/news/te-ao-maori/2805226/hundreds-of-tech-leaders-join-first-ever-indigenous-tech-summit-in-wellington"
+        },
+        {
+          "l": "Te Ao Māori News",
+          "u": "https://www.teaonews.co.nz/2026/11/26/rangatahi-voices-at-the-forefront-of-aotearoas-first-indigenous-tech-summit/"
+        },
+        {
+          "l": "Briev",
+          "u": "https://briev.ai/story/indigenous-tech-leaders-gather-in-wellington-for-inaugural-ai-41729d30"
+        }
+      ]
+    },
+    {
       "date": "25 Nov 2026",
       "chipLabel": "Infrastructure",
       "headline": "Microsoft's Second $1b Auckland Data Centre Rises — With No Public Notification",
@@ -2697,24 +2717,6 @@
         {
           "l": "ScreenHub",
           "u": "https://www.screenhub.com.au/news/games/code-nz-funding-september-2026-2708886/"
-        }
-      ]
-    },
-    {
-      "date": "29 Sep 2026",
-      "chipLabel": "AI Infrastructure",
-      "headline": "Datacom Passes $200m in NZ Data Centres as the Country Bets Big on the AI Build-Out",
-      "byline": "29 Sep 2026 · Auckland · what the national data-centre rush means — and doesn't — for the Bay",
-      "brief": "<p>Datacom has acquired T4's Auckland data centre, its fifth New Zealand facility and a second Auckland site. <cite index=\"1-3\">Datacom's aggregate NZ data centre investment now exceeds $200m, spanning four existing facilities and the newly acquired Auckland site.</cite> <cite index=\"1-4\">The addition of a second Auckland location is strategically significant: it gives Datacom the geographic redundancy and capacity headroom to serve high-density workloads that a single-site operator cannot credibly offer.</cite> Datacom CEO <cite index=\"21-5\">Davidson has been explicit that this figure will rise, with greenfield opportunities actively in focus.</cite></p><p>It's the latest data point in what is now a genuine national priority: <cite index=\"16-1\">Invest New Zealand is seeking NZ$25 billion to NZ$35 billion of private investment over five years across data centres, renewables, fibre and transmission, and the major parties have each set out data centre policies ahead of the 7 November election.</cite> <cite index=\"16-3\">A 280MW campus is under construction in Southland, a 250MW project is being explored in Taranaki, and CDC plans more than 220MW in Auckland.</cite></p><p><cite index=\"1-6\">For enterprise and government customers evaluating long-term infrastructure partners, that forward commitment matters as much as current capacity,</cite> Datacom argues — part of a wider scramble for compute capacity, power and grid connections that is reshaping how investors, iwi and councils think about digital infrastructure nationally.</p>",
-      "lens": "None of the announced campuses — Datacom's Auckland sites, the Southland build, the Taranaki proposal, CDC's Auckland plans — are in Hawke's Bay, and the honest read is that this particular wave of capital is landing where the grid capacity, fibre backbone and existing operator footprints already are. That's not a reason for the region to shrug it off, though: as data-hungry AI tools become standard in orchards, wineries and logistics, Hawke's Bay businesses will be renters of this new national compute capacity rather than hosts of it, so the region's real leverage is making sure its own connectivity and power resilience keep pace so local firms and Council services aren't left waiting at the back of the queue. With an election in November putting data-centre policy on every party's platform, the sensible local move is watching what consenting and grid rules get set nationally — because those rules, more than any single facility, will decide how cheaply and reliably the Bay can plug into the AI economy everyone else is building around it.",
-      "sources": [
-        {
-          "l": "Futurum Group",
-          "u": "https://futurumgroup.com/insights/datacom-bets-200m-on-sovereign-ai-infrastructure-in-new-zealand/"
-        },
-        {
-          "l": "Data Centres NZ",
-          "u": "https://datacentresnz.com/insights/nz-data-centre-power-list-2026"
         }
       ]
     }
