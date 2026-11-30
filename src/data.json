@@ -1,29 +1,29 @@
 {
   "lead": {
     "chip": "c-econ",
-    "chipLabel": "Investment",
+    "chipLabel": "Innovation",
     "sector": "bay",
-    "date": "29 Nov 2026",
-    "headline": "Meridian Pours US$30m Into Southland's Giant AI Data Centre, Joins Mercury as Second Gentailer Shareholder in Datagrid",
-    "byline": "Invercargill · 26-29 Nov 2026 · a gentailer's AI power bet and what it means for Hawke's Bay's own renewable ambitions",
-    "brief": "<p>Meridian Energy has become the second major New Zealand power generator to buy into Datagrid, the company behind a planned giant AI data centre in Southland. <cite index=\"31-3\">Meridian Energy has invested US$30 million for an 11.27% equity stake in Datagrid Holding Group NZ Ltd, the company developing a 300MW data centre at North Makarewa in Southland.</cite> <cite index=\"31-7\">Meridian Chief Executive Mike Roan has been appointed as a director of Datagrid.</cite> <cite index=\"31-5\">The investment follows Mercury's stake, taken in July, meaning both major New Zealand gentailers whose generation is 100% renewable are now shareholders in the platform.</cite></p><p>Alongside the equity stake, <cite index=\"11-7\">the two companies have signed a 140MW power purchase agreement.</cite> <cite index=\"11-8\">Meridian said this agreement, if called on, would run for 15 years, beginning sometime between July 2028 and January 2029.</cite> <cite index=\"20-4\">Datagrid holds a resource consent to build the Southland data centre, although it remains subject to a final investment decision by Datagrid.</cite> <cite index=\"24-13\">Southland District Council says the consented plans include six data halls, cooling infrastructure, groundwater use and 84 emergency backup generators,</cite> on <cite index=\"24-10\">a 49ha Makarewa site near Invercargill.</cite> <cite index=\"24-6\">Datagrid describes the planned 300 megawatt facility as a \"clean\" AI computing platform.</cite></p><p>Explaining the move, <cite index=\"24-8,24-9\">Meridian chief executive Mike Roan said the investment would support employment and economic development in Southland, and that the centre's potential electricity demand also supported Meridian's plans for new renewable generation.</cite> Roan framed it partly as regional loyalty, saying <cite index=\"11-10\">\"Meridian has worked with Datagrid since 2020, and by directly investing we are supporting employment and economic development in a region where we have a deep and long-standing relationship.\"</cite></p>",
-    "lens": "This is, honestly, a Southland story more than a Hawke's Bay one — there is no data centre, no gentailer stake and no megawatt option on this side of the country in these reports, so we shouldn't pretend otherwise. But the pattern matters here: two of New Zealand's biggest electricity generators are now treating a single giant AI-compute project as a reason to lock in long-term power deals and board seats, and the pitch to Southland is explicit — jobs, economic development and a reason to build more renewable generation. Hawke's Bay's councils, Unison and the region's wind and solar developers should read the Datagrid deal less as a model to copy overnight and more as a signal of where gentailer capital and government attention are flowing — toward regions that can offer consented land, a climate suited to cooling, and firm long-term power supply. If the Bay wants a seat at that table down the track, the groundwork is unglamorous: consented, grid-connected renewable capacity and a clear-eyed pitch about what the region can actually offer an AI-hungry grid, not a rush to announce a data centre of our own before the power and the consents exist to back it up.",
+    "date": "30 Nov 2026",
+    "headline": "Aotearoa's First Indigenous Tech Summit Puts Māori Data Sovereignty on the National Stage",
+    "byline": "Wellington · a playbook in Māori-led AI that Ngāti Kahungunu and the Bay's tech sector can plug straight into",
+    "brief": "<p><b>More than 300 Indigenous tech leaders from around the world</b> gathered in Wellington this week for New Zealand's first-ever Indigenous Tech Summit, hosted by <b>Te Hapori Matihiko</b>, the community for Māori in digital and tech, at Wellington's <b>Tākina Convention Centre on Thursday and Friday</b>. Te Hapori Matihiko chief executive <b>Katie Brown</b> (Raukawa, Ngāti Whātua) said the group had run the Matihiko Awards, which celebrate Māori tech leaders, for three years but felt there had not been any chances for those leaders to share their knowledge.</p><p>Co-founder <b>Lee Timutimu</b> (Ngāti Awa, Ngāi Te Rangi, Tūhoe, Ngāti Porou) said the programme was curated around five pou, or pillars, with the most important focusing on the future and mentoring the next generation of tech leaders. Brown pointed to existing Māori-led initiatives such as <b>Te Hiku Media's transcription tool</b> and <b>Te Kāhui Raraunga's decentralised storage network</b> as proof of concept, while <b>Tracey Savelio</b>, co-founder of Sovata AI, called for Indigenous-run AI platforms that empower Pacific peoples while safeguarding cultural data. Technologist <b>Amber Craig</b> (Ngāti Kahungunu, Rangitāne o Wairarapa, Muaūpoko, Ngāi Tara) ran a workshop, 'Dismantling the colonial grab on our data', tracing how <b>Wairarapa whānau have moved from data extraction to repatriation, regaining control of their data</b>.</p><p>Rangatahi turnout was a feature of the inaugural event, with attendees including <b>Tupono Pahi</b> (Ngāti Rereahu), a kaimahi at Te Taura Whiri, saying AI brings growing risks for Māori but also real opportunity as generative tools and language models develop. The summit will now become a <b>biennial event</b>, held every second year and alternating with the Matihiko Awards.</p>",
+    "lens": "This is the first time Aotearoa has staged a dedicated Indigenous Tech Summit, and the Hawke's Bay angle is more than proximity — it runs through whakapapa. Technologist Amber Craig, who carries Ngāti Kahungunu lines alongside Rangitāne o Wairarapa, Muaūpoko and Ngāi Tara whakapapa, used the Tākina stage to trace how neighbouring Wairarapa whānau have shifted from having their data extracted to repatriating and controlling it themselves — a template sitting right next door to the Bay, not a theory. With kaupapa Māori AI ventures like Sovata AI now calling nationally for Indigenous-run platforms that safeguard cultural data, and Te Hapori Matihiko building mentorship pathways for the next generation of Māori tech leaders, the Bay's iwi entities, EIT and the region's small but growing tech scene should be asking whether their own land, horticulture and whakapapa data sits under Māori-led governance or someone else's default settings — and whether local rangatahi are in the room, or just hearing about it, next time the summit comes around.",
     "sources": [
       {
         "l": "RNZ",
-        "u": "https://www.rnz.co.nz/news/business/2784887/meridian-invests-in-massive-southland-data-centre-project"
+        "u": "https://www.rnz.co.nz/news/te-ao-maori/2805226/hundreds-of-tech-leaders-join-first-ever-indigenous-tech-summit-in-wellington"
       },
       {
-        "l": "Otago Daily Times",
-        "u": "https://www.odt.co.nz/news/southland/meridian-invests-in-massive-southland-data-centre-project-bpmr9ug5"
+        "l": "Te Ao Māori News",
+        "u": "https://www.teaonews.co.nz/2026/11/26/rangatahi-voices-at-the-forefront-of-aotearoas-first-indigenous-tech-summit/"
       },
       {
-        "l": "Chris Lynch Media",
-        "u": "https://www.chrislynchmedia.com/news-items/meridian-invests-us30-million-in-southland-ai-data-centre/"
+        "l": "Te Ao Māori News",
+        "u": "https://www.teaonews.co.nz/2026/11/27/maori-tech-expert-pushes-back-against-ais-grab-for-indigenous-knowledge/"
       },
       {
-        "l": "What's On In Vercargill (Datagrid statement)",
-        "u": "https://whatsoninvers.nz/meridian-energy-takes-11-27-stake-in-datagrid/"
+        "l": "Briev",
+        "u": "https://briev.ai/story/indigenous-tech-leaders-gather-in-wellington-for-inaugural-ai-41729d30"
       }
     ]
   },
@@ -2017,6 +2017,32 @@
   ],
   "headlines": [
     {
+      "date": "29 Nov 2026",
+      "chipLabel": "Investment",
+      "headline": "Meridian Pours US$30m Into Southland's Giant AI Data Centre, Joins Mercury as Second Gentailer Shareholder in Datagrid",
+      "byline": "Invercargill · 26-29 Nov 2026 · a gentailer's AI power bet and what it means for Hawke's Bay's own renewable ambitions",
+      "brief": "<p>Meridian Energy has become the second major New Zealand power generator to buy into Datagrid, the company behind a planned giant AI data centre in Southland. <cite index=\"31-3\">Meridian Energy has invested US$30 million for an 11.27% equity stake in Datagrid Holding Group NZ Ltd, the company developing a 300MW data centre at North Makarewa in Southland.</cite> <cite index=\"31-7\">Meridian Chief Executive Mike Roan has been appointed as a director of Datagrid.</cite> <cite index=\"31-5\">The investment follows Mercury's stake, taken in July, meaning both major New Zealand gentailers whose generation is 100% renewable are now shareholders in the platform.</cite></p><p>Alongside the equity stake, <cite index=\"11-7\">the two companies have signed a 140MW power purchase agreement.</cite> <cite index=\"11-8\">Meridian said this agreement, if called on, would run for 15 years, beginning sometime between July 2028 and January 2029.</cite> <cite index=\"20-4\">Datagrid holds a resource consent to build the Southland data centre, although it remains subject to a final investment decision by Datagrid.</cite> <cite index=\"24-13\">Southland District Council says the consented plans include six data halls, cooling infrastructure, groundwater use and 84 emergency backup generators,</cite> on <cite index=\"24-10\">a 49ha Makarewa site near Invercargill.</cite> <cite index=\"24-6\">Datagrid describes the planned 300 megawatt facility as a \"clean\" AI computing platform.</cite></p><p>Explaining the move, <cite index=\"24-8,24-9\">Meridian chief executive Mike Roan said the investment would support employment and economic development in Southland, and that the centre's potential electricity demand also supported Meridian's plans for new renewable generation.</cite> Roan framed it partly as regional loyalty, saying <cite index=\"11-10\">\"Meridian has worked with Datagrid since 2020, and by directly investing we are supporting employment and economic development in a region where we have a deep and long-standing relationship.\"</cite></p>",
+      "lens": "This is, honestly, a Southland story more than a Hawke's Bay one — there is no data centre, no gentailer stake and no megawatt option on this side of the country in these reports, so we shouldn't pretend otherwise. But the pattern matters here: two of New Zealand's biggest electricity generators are now treating a single giant AI-compute project as a reason to lock in long-term power deals and board seats, and the pitch to Southland is explicit — jobs, economic development and a reason to build more renewable generation. Hawke's Bay's councils, Unison and the region's wind and solar developers should read the Datagrid deal less as a model to copy overnight and more as a signal of where gentailer capital and government attention are flowing — toward regions that can offer consented land, a climate suited to cooling, and firm long-term power supply. If the Bay wants a seat at that table down the track, the groundwork is unglamorous: consented, grid-connected renewable capacity and a clear-eyed pitch about what the region can actually offer an AI-hungry grid, not a rush to announce a data centre of our own before the power and the consents exist to back it up.",
+      "sources": [
+        {
+          "l": "RNZ",
+          "u": "https://www.rnz.co.nz/news/business/2784887/meridian-invests-in-massive-southland-data-centre-project"
+        },
+        {
+          "l": "Otago Daily Times",
+          "u": "https://www.odt.co.nz/news/southland/meridian-invests-in-massive-southland-data-centre-project-bpmr9ug5"
+        },
+        {
+          "l": "Chris Lynch Media",
+          "u": "https://www.chrislynchmedia.com/news-items/meridian-invests-us30-million-in-southland-ai-data-centre/"
+        },
+        {
+          "l": "What's On In Vercargill (Datagrid statement)",
+          "u": "https://whatsoninvers.nz/meridian-energy-takes-11-27-stake-in-datagrid/"
+        }
+      ]
+    },
+    {
       "date": "28 Nov 2026",
       "chipLabel": "Innovation",
       "headline": "Aotearoa's First Indigenous Tech Summit Puts AI, Data Sovereignty — and a Ngāti Kahungunu Voice — on the World Stage",
@@ -2703,20 +2729,6 @@
         {
           "l": "RNZ",
           "u": "https://www.rnz.co.nz/news/business/1573453/anz-reportedly-considers-cutting-more-than-100-jobs-in-nz-it-teams"
-        }
-      ]
-    },
-    {
-      "date": "01 Oct 2026",
-      "chipLabel": "Gaming",
-      "headline": "CODE NZ Pours Over $2m Into 21 Kiwi Game Studios — None From the Bay",
-      "byline": "National, 30 Sep 2026 · a fresh government-backed funding round bypasses Hawke's Bay's creative-tech scene entirely",
-      "brief": "<p><b>New Zealand funding body CODE has announced over NZD $2 million in funding for 21 video game studios</b> to support development of new projects — <b>the highest number of expressions of interest for funding the programme has received since it began</b>, leading to significant challenges in selecting the supported studios.</p><p>The money splits two ways: <b>a total of NZD $885,654 has been awarded to 15 studios</b> to kickstart the creation of new 'innovative, commercially viable game prototypes,' while <b>an additional NZD $1.5 million has been allocated to six studios</b> to support production work for titles already in development. Demand was intense — <b>there were around 100 full applications</b> across CODE's KickStart and StartUp funds in this round, making for a highly competitive field. 'The independent assessment panel faced a significant challenge navigating through such a large and competitive field,' says Vee Pendergrast, CODE's Industry Development Manager. Recipients ranged from Acceptable Risk Studio's <i>Little Scrappers</i> and Atawhai Interactive's <i>Gullfriends</i> to Cass Bay Games' <i>Davy Jones' Deckhand</i> and Headplug Games' <i>Middle Management</i>.</p><p>CODE says <b>the next round of funding for New Zealand-based game developers will be open in early 2027</b>, leaving a clear runway for studios anywhere in the country to put their hand up next time.</p>",
-      "lens": "This one is honestly a story about absence as much as investment: scan the studios named in this round and there isn't a Hawke's Bay outfit among them — the money has again gone to the country's established indie clusters, underlining how thin the Bay's formal game-dev sector still is compared with the rest of the country's fast-growing scene. The real opportunity is the concrete, dated detail in CODE's own announcement that the next KickStart and StartUp funding window opens in early 2027 — something local creators, EIT's digital and creative programmes, and Hawke's Bay's small tech-networking circles could actively build toward, rather than another investment story the region can only watch from the sidelines. Hawke's Bay doesn't need to invent a games industry overnight, but making sure at least one local prototype is in CODE's applicant pool next round would be a modest, achievable act of catching up.",
-      "sources": [
-        {
-          "l": "ScreenHub",
-          "u": "https://www.screenhub.com.au/news/games/code-nz-funding-september-2026-2708886/"
         }
       ]
     }
