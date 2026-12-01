@@ -1,29 +1,17 @@
 {
   "lead": {
     "chip": "c-econ",
-    "chipLabel": "Innovation",
+    "chipLabel": "AI & Media",
     "sector": "bay",
-    "date": "30 Nov 2026",
-    "headline": "Aotearoa's First Indigenous Tech Summit Puts Māori Data Sovereignty on the National Stage",
-    "byline": "Wellington · a playbook in Māori-led AI that Ngāti Kahungunu and the Bay's tech sector can plug straight into",
-    "brief": "<p><b>More than 300 Indigenous tech leaders from around the world</b> gathered in Wellington this week for New Zealand's first-ever Indigenous Tech Summit, hosted by <b>Te Hapori Matihiko</b>, the community for Māori in digital and tech, at Wellington's <b>Tākina Convention Centre on Thursday and Friday</b>. Te Hapori Matihiko chief executive <b>Katie Brown</b> (Raukawa, Ngāti Whātua) said the group had run the Matihiko Awards, which celebrate Māori tech leaders, for three years but felt there had not been any chances for those leaders to share their knowledge.</p><p>Co-founder <b>Lee Timutimu</b> (Ngāti Awa, Ngāi Te Rangi, Tūhoe, Ngāti Porou) said the programme was curated around five pou, or pillars, with the most important focusing on the future and mentoring the next generation of tech leaders. Brown pointed to existing Māori-led initiatives such as <b>Te Hiku Media's transcription tool</b> and <b>Te Kāhui Raraunga's decentralised storage network</b> as proof of concept, while <b>Tracey Savelio</b>, co-founder of Sovata AI, called for Indigenous-run AI platforms that empower Pacific peoples while safeguarding cultural data. Technologist <b>Amber Craig</b> (Ngāti Kahungunu, Rangitāne o Wairarapa, Muaūpoko, Ngāi Tara) ran a workshop, 'Dismantling the colonial grab on our data', tracing how <b>Wairarapa whānau have moved from data extraction to repatriation, regaining control of their data</b>.</p><p>Rangatahi turnout was a feature of the inaugural event, with attendees including <b>Tupono Pahi</b> (Ngāti Rereahu), a kaimahi at Te Taura Whiri, saying AI brings growing risks for Māori but also real opportunity as generative tools and language models develop. The summit will now become a <b>biennial event</b>, held every second year and alternating with the Matihiko Awards.</p>",
-    "lens": "This is the first time Aotearoa has staged a dedicated Indigenous Tech Summit, and the Hawke's Bay angle is more than proximity — it runs through whakapapa. Technologist Amber Craig, who carries Ngāti Kahungunu lines alongside Rangitāne o Wairarapa, Muaūpoko and Ngāi Tara whakapapa, used the Tākina stage to trace how neighbouring Wairarapa whānau have shifted from having their data extracted to repatriating and controlling it themselves — a template sitting right next door to the Bay, not a theory. With kaupapa Māori AI ventures like Sovata AI now calling nationally for Indigenous-run platforms that safeguard cultural data, and Te Hapori Matihiko building mentorship pathways for the next generation of Māori tech leaders, the Bay's iwi entities, EIT and the region's small but growing tech scene should be asking whether their own land, horticulture and whakapapa data sits under Māori-led governance or someone else's default settings — and whether local rangatahi are in the room, or just hearing about it, next time the summit comes around.",
+    "date": "01 Dec 2026",
+    "headline": "RNZ Signs Apple Deal to Feed NZ Journalism Into Siri's AI Answers",
+    "byline": "National · what Kiwis' AI-news habits mean for Hawke's Bay's own newsrooms",
+    "brief": "<p><cite index=\"11-3\">Apple has struck a deal with several major news publishers to bring their journalism into Siri's AI-powered responses, with the ABC becoming the first Australian media outlet to strike a partnership.</cite> <b><cite index=\"11-5\">New Zealand broadcaster Radio New Zealand (RNZ) has also signed on, alongside major international outlets including the BBC, CNN, The Guardian and The Washington Post</cite></b>, putting the national public broadcaster in the same company as some of the world's biggest newsrooms.</p><p><b><cite index=\"19-3\">RNZ told B&T that deal would help deliver more timely and accurate responses to questions about current news and information</cite></b>, while <b>acting chief executive Mark Stevens</b> stressed that RNZ's own platforms stay first in line: <cite index=\"19-4\">his comments noted RNZ's own channels remain the priority, with RNZ content continuing to be published or broadcast by RNZ first, including on radio, rnz.co.nz and the RNZ app</cite>. Stevens framed it as a continuation of existing practice, noting <b>\"<cite index=\"19-7\">For many years RNZ has made its journalism available beyond our own platforms, including through other media organisations and third-party services.</cite>\"</b></p><p>The arrangement is pitched as consistent with <b><cite index=\"11-9\">RNZ's 2026 AI Principles, which commits the public broadcaster to considered, ethical and pro-human use of AI to serve the public interest</cite></b>, and <b><cite index=\"11-10\">the ABC and RNZ's content is expected to begin appearing in Siri's AI-powered responses early in the new year</cite></b>.</p>",
+    "lens": "For Hawke's Bay, this is a preview of where all regional journalism is heading: the way people find out what's happening in Napier, Hastings or Wairoa is quietly shifting from clicking a masthead to asking an AI assistant a question — and whoever licenses data into that assistant decides what gets surfaced. RNZ's 'our platforms first' promise is a reasonable guardrail, but it also shows that even a major national broadcaster felt it had to strike a deal rather than opt out, which should prompt Hawke's Bay's own news and council-communications teams to think now about how local, Bay-specific information — civil defence alerts, orchard and viticulture updates, council decisions — stays discoverable and accurate once Siri-style AI answers become a normal front door to news. The region doesn't need to panic or chase its own tech deal, but local outlets, Hi-Tech Hawke's Bay and council comms teams should treat this as a nudge to get their structured data, websites and alerts AI-readable, so the Bay isn't left out of the answers Kiwis are increasingly asking a machine instead of a newsroom.",
     "sources": [
       {
-        "l": "RNZ",
-        "u": "https://www.rnz.co.nz/news/te-ao-maori/2805226/hundreds-of-tech-leaders-join-first-ever-indigenous-tech-summit-in-wellington"
-      },
-      {
-        "l": "Te Ao Māori News",
-        "u": "https://www.teaonews.co.nz/2026/11/26/rangatahi-voices-at-the-forefront-of-aotearoas-first-indigenous-tech-summit/"
-      },
-      {
-        "l": "Te Ao Māori News",
-        "u": "https://www.teaonews.co.nz/2026/11/27/maori-tech-expert-pushes-back-against-ais-grab-for-indigenous-knowledge/"
-      },
-      {
-        "l": "Briev",
-        "u": "https://briev.ai/story/indigenous-tech-leaders-gather-in-wellington-for-inaugural-ai-41729d30"
+        "l": "B&T (via RNZ/ABC statements)",
+        "u": "https://www.bandt.com.au/hey-siri-whats-the-news-abc-rnz-hand-apple-ai-rights-to-journalism/"
       }
     ]
   },
@@ -2017,6 +2005,32 @@
   ],
   "headlines": [
     {
+      "date": "30 Nov 2026",
+      "chipLabel": "Innovation",
+      "headline": "Aotearoa's First Indigenous Tech Summit Puts Māori Data Sovereignty on the National Stage",
+      "byline": "Wellington · a playbook in Māori-led AI that Ngāti Kahungunu and the Bay's tech sector can plug straight into",
+      "brief": "<p><b>More than 300 Indigenous tech leaders from around the world</b> gathered in Wellington this week for New Zealand's first-ever Indigenous Tech Summit, hosted by <b>Te Hapori Matihiko</b>, the community for Māori in digital and tech, at Wellington's <b>Tākina Convention Centre on Thursday and Friday</b>. Te Hapori Matihiko chief executive <b>Katie Brown</b> (Raukawa, Ngāti Whātua) said the group had run the Matihiko Awards, which celebrate Māori tech leaders, for three years but felt there had not been any chances for those leaders to share their knowledge.</p><p>Co-founder <b>Lee Timutimu</b> (Ngāti Awa, Ngāi Te Rangi, Tūhoe, Ngāti Porou) said the programme was curated around five pou, or pillars, with the most important focusing on the future and mentoring the next generation of tech leaders. Brown pointed to existing Māori-led initiatives such as <b>Te Hiku Media's transcription tool</b> and <b>Te Kāhui Raraunga's decentralised storage network</b> as proof of concept, while <b>Tracey Savelio</b>, co-founder of Sovata AI, called for Indigenous-run AI platforms that empower Pacific peoples while safeguarding cultural data. Technologist <b>Amber Craig</b> (Ngāti Kahungunu, Rangitāne o Wairarapa, Muaūpoko, Ngāi Tara) ran a workshop, 'Dismantling the colonial grab on our data', tracing how <b>Wairarapa whānau have moved from data extraction to repatriation, regaining control of their data</b>.</p><p>Rangatahi turnout was a feature of the inaugural event, with attendees including <b>Tupono Pahi</b> (Ngāti Rereahu), a kaimahi at Te Taura Whiri, saying AI brings growing risks for Māori but also real opportunity as generative tools and language models develop. The summit will now become a <b>biennial event</b>, held every second year and alternating with the Matihiko Awards.</p>",
+      "lens": "This is the first time Aotearoa has staged a dedicated Indigenous Tech Summit, and the Hawke's Bay angle is more than proximity — it runs through whakapapa. Technologist Amber Craig, who carries Ngāti Kahungunu lines alongside Rangitāne o Wairarapa, Muaūpoko and Ngāi Tara whakapapa, used the Tākina stage to trace how neighbouring Wairarapa whānau have shifted from having their data extracted to repatriating and controlling it themselves — a template sitting right next door to the Bay, not a theory. With kaupapa Māori AI ventures like Sovata AI now calling nationally for Indigenous-run platforms that safeguard cultural data, and Te Hapori Matihiko building mentorship pathways for the next generation of Māori tech leaders, the Bay's iwi entities, EIT and the region's small but growing tech scene should be asking whether their own land, horticulture and whakapapa data sits under Māori-led governance or someone else's default settings — and whether local rangatahi are in the room, or just hearing about it, next time the summit comes around.",
+      "sources": [
+        {
+          "l": "RNZ",
+          "u": "https://www.rnz.co.nz/news/te-ao-maori/2805226/hundreds-of-tech-leaders-join-first-ever-indigenous-tech-summit-in-wellington"
+        },
+        {
+          "l": "Te Ao Māori News",
+          "u": "https://www.teaonews.co.nz/2026/11/26/rangatahi-voices-at-the-forefront-of-aotearoas-first-indigenous-tech-summit/"
+        },
+        {
+          "l": "Te Ao Māori News",
+          "u": "https://www.teaonews.co.nz/2026/11/27/maori-tech-expert-pushes-back-against-ais-grab-for-indigenous-knowledge/"
+        },
+        {
+          "l": "Briev",
+          "u": "https://briev.ai/story/indigenous-tech-leaders-gather-in-wellington-for-inaugural-ai-41729d30"
+        }
+      ]
+    },
+    {
       "date": "29 Nov 2026",
       "chipLabel": "Investment",
       "headline": "Meridian Pours US$30m Into Southland's Giant AI Data Centre, Joins Mercury as Second Gentailer Shareholder in Datagrid",
@@ -2715,20 +2729,6 @@
         {
           "l": "DealStreetAsia",
           "u": "https://www.dealstreetasia.com/stories/heidi-series-c-funding-round-495906"
-        }
-      ]
-    },
-    {
-      "date": "02 Oct 2026",
-      "chipLabel": "Tech Jobs",
-      "headline": "ANZ Looks to Cut 100+ NZ Tech Jobs as Bank Consolidates Software Testing Under One Partner",
-      "byline": "National · what a big bank's IT shake-up could mean for Hawke's Bay's tech workforce",
-      "brief": "<p>ANZ is <b>reportedly looking at cutting more than 100 jobs</b> from its New Zealand technology teams, according to the <i>Australian Financial Review</i>, which said <b>the bank told its NZ staff this week that it was cutting some of its 1500 permanent IT roles</b>. The AFR reported <b>more than 400 roles would be affected by the restructuring</b>, with <b>more than 100 workers expected to be made redundant</b>, and said ANZ was looking to <b>consolidate software testing under a single strategic partner</b>.</p><p>A spokesperson for ANZ NZ confirmed the bank was considering changes to its technology team, saying this included <b>bringing together related functions like data, AI and engineering for greater consistency, and to make the most of expertise across ANZ</b>. \"As part of our ongoing commitment to operate efficiently and deliver for customers, ANZ NZ regularly reviews how our business is structured,\" the spokesperson said, adding the proposed changes impacted non-customer facing roles and that \"our immediate priority is supporting our people through this process.\"</p><p>The IT restructuring follows an earlier shake-up this month, when <b>ANZ announced it was considering closing its Dunedin contact centre and moving jobs to offices in other parts of the country</b> — understood to involve cutting 15 customer-facing Dunedin roles to two, with affected staff offered transfers to Auckland, Wellington or Christchurch.</p>",
-      "lens": "There's no reported Hawke's Bay dimension to this one — ANZ's cuts are landing in its big-city tech hubs and in Dunedin, not here, so the honest line for the Bay is that this is a watch-and-learn story rather than a direct hit. But it's still worth the region's attention: every time a bank the size of ANZ strips 100-plus IT roles out of a 1500-strong permanent technology team and pushes software testing out to a single outside partner, it puts experienced, often remote-capable engineers, testers and data/AI specialists onto the market. Hawke's Bay doesn't have the corporate tech employers to absorb that talent locally, but it does have the lifestyle pitch — and if even a handful of displaced Auckland or Wellington tech workers are weighing where to land next, the Bay's economic development arms should be making sure fast connectivity, coworking space and a visible local tech community are easy to find, rather than leaving that pitch to chance.",
-      "sources": [
-        {
-          "l": "RNZ",
-          "u": "https://www.rnz.co.nz/news/business/1573453/anz-reportedly-considers-cutting-more-than-100-jobs-in-nz-it-teams"
         }
       ]
     }
