@@ -358,6 +358,26 @@
       "tag": "The renewable boom — and why the sunny, storm-hit Bay has more at stake than most.",
       "stories": [
         {
+          "date": "04 Dec 2026",
+          "headline": "Hawke's Bay Ranks Fifth in NZ for Household Solar, But 94% of Homes Still Have None",
+          "brief": "<p>New figures show Hawke's Bay has <b>4,423</b> residential solar connections as of August 2026 — <b>6.4%</b> of residential electricity connections, compared with <b>4.2%</b> nationally, putting the region fifth among New Zealand's sixteen regions. That number has grown <b>24%</b> since December 2024. Businesses are contributing too, with <b>259</b> commercial solar connections providing about <b>8.2 megawatts</b> of installed capacity, and industrial solar ranking first among network reporting areas on Unison's Hawke's Bay network.</p>",
+          "body": [
+            "\"Solar uptake in Hawke's Bay is growing. The challenge is making it accessible to more households and businesses,\" writes Uttam Floray, Community Lead at Electrify Hawke's Bay, in BayBuzz.",
+            "The Electricity Authority's August 2026 figures show 4,423 residential solar connections across Hawke's Bay, or 6.4% of residential electricity connections, compared with 4.2% nationally — putting the region fifth among the sixteen regions. The number has grown by 24% since December 2024.",
+            "Businesses are contributing too. Across the region, 259 commercial solar connections provide about 8.2 megawatts of installed capacity, and on Unison's Hawke's Bay network, industrial solar uptake ranks first among the network reporting areas in the Authority's data. Businesses in leased premises still need to agree with the building owner as to who pays for the system and who benefits. Since November 2025, Unison has also increased the maximum single-phase export limit available through its fast-track connection process from five to ten kilowatts — the maximum amount an individual solar-equipped home or business can return to the grid.",
+            "With 94% of residential connections still having no solar, Floray frames the live question as how to make solar possible for more ordinary households. Part of the answer lies in who owns the roof: the 2023 Census shows that nearly one in three Hawke's Bay households did not own their home or hold it in a family trust, which includes rent-free accommodation. Electrify Hawke's Bay co-lead Steve Charles heard a recurring concern from people approaching retirement — would solar pay for itself within their lifetime? Recent New Zealand research offers some reassurance, finding that homes with solar sold for an average premium of 1.34%.",
+            "Floray points to a proposed Ratepayer Assistance Scheme, which would offer lower-cost lending for improvements such as solar, saying he would like to see Hawke's Bay councils backing this approach and helping turn it into something households can actually use. He also suggests landlords and community housing providers could help extend solar's benefits, with arrangements that deliver savings to tenants — and argues new homes and commercial buildings should be designed with solar and future electricity needs in mind from the outset.",
+            "Electrify Hawke's Bay's volunteer team ran the region's first Electrify Hawke's Bay Expo in September, with around 800 people coming through. Floray says he wants more Hawke's Bay households to share in the savings the region's sunshine can offer, including those who do not own the roof above them, and was encouraged by conversations with Mayors Wendy Schollum and Richard McGrath about how solar on council assets could play a role in the region's energy transition."
+          ],
+          "lens": "The figures give Hawke's Bay a genuine, verified foundation to build from: fifth nationally on household solar, growing fast, and first among network areas for industrial uptake on Unison's lines. But Floray's own data points to where the region's effort now needs to go, and it isn't glamorous — it's structural. Nearly a third of Hawke's Bay households don't own the home they live in or hold it in a family trust, which puts solar's upfront cost and long payback squarely out of reach under current ownership models; that's the barrier councils and community groups should be solving for, not the ranking they should be celebrating. The proposed Ratepayer Assistance Scheme, offering lower-cost lending for improvements like solar, is the concrete lever Floray wants councils to pick up, and extending it (or landlord and community-housing arrangements that pass savings to tenants) would do more for equity than another marketing push. For people nearing retirement worried the payback won't outlast them, the resale-premium research Floray cites is a reasonable answer, but it needs saying plainly and often, not buried in an op-ed. On the supply side, Unison's move to double the fast-track export limit to ten kilowatts is a quiet but real enabler worth the network getting credit for, and building solar into new-home and commercial design from the start — rather than retrofitting later — is the cheapest way to keep the region's lead growing. None of this requires a greenfield pitch; it requires converting an 800-person Expo's worth of interest into financing and ownership models that work for the 94% who still have no solar.",
+          "sources": [
+            {
+              "l": "BayBuzz",
+              "u": "https://baybuzz.co.nz/solar-for-hawkes-bay-homes-and-businesses/"
+            }
+          ]
+        },
+        {
           "date": "26 Nov 2026",
           "headline": "Kiwi Households Pile Into Solar-Plus-Battery in 2026 — What It Means for Hawke's Bay Power Bills",
           "brief": "<p>New Zealand's residential solar market delivered what pv magazine Australia calls a milestone year in 2026, with <b>13,282</b> new installations already more than all of 2025, lifting the national total to <b>87,734</b> homes with solar (4.3% of homes), totalling <b>523 MW</b>. The average new system is now <b>8.7 kW</b>, up from 3.3 kW a decade ago, average prices held at $2.04 per watt, and about half of new installs now pair solar with a battery, with a typical package costing around <b>$33,000</b>.</p>",
@@ -641,31 +661,6 @@
               "u": "https://now.solar/2026/08/05/new-zealand-looks-to-legalize-plug-in-solar-pv-magazine-india/"
             }
           ]
-        },
-        {
-          "date": "29 Jul 2026",
-          "headline": "Hawke's Bay's first utility-scale solar farm breaks ground in Central Hawke's Bay",
-          "brief": "<p>Construction has begun on the region's first utility-scale solar farm, a <b>31.5 MWp</b> project on the Ruataniwha Plains in Central Hawke's Bay, built by Lodestone Energy in a joint venture with consumer-owned local lines company Centralines. The roughly <b>NZ$50 million</b>, 34-hectare development will use <b>49,168 panels</b> and generate about <b>50 GWh a year</b> — enough for around <b>7,000 households</b>.</p>",
-          "body": [
-            "A ceremonial groundbreaking on the Ruataniwha Plains has started work on what will be Hawke's Bay's first utility-scale solar farm. The project pairs national developer Lodestone Energy with Centralines, the consumer-owned lines company for Central Hawke's Bay, and the power it produces will feed directly into the Centralines network — local generation for local lines.",
-            "The numbers are substantial for the region: 31.5 MWp of capacity across about 34 hectares, 49,168 panels, and an expected output of roughly 50 GWh a year, enough to cover around 7,000 households. ASB reached financial close on the roughly NZ$50 million project on 10 July 2026, and it is expected to be operational by autumn 2027.",
-            "It is also an agrivoltaic build: sheep grazing will continue beneath the panels on land previously used for dry-stock grazing, so the site keeps earning as farmland while it generates electricity. Centralines chair Fenton Wilson called it a long-term investment in the region's future, and Lodestone managing director Gary Holden framed it as adding renewable capacity while delivering benefits closer to home."
-          ],
-          "lens": "This is exactly the kind of infrastructure a region exposed to cyclones, drought and volatile power prices should want: renewable generation owned partly by the community lines company and feeding the local network. The template it sets — agrivoltaics that keep grazing income while producing power — is well suited to Hawke's Bay's marginal and dry-stock land, and the Bay could deliberately pursue more of it: growers and packhouses partnering on generation to cut and stabilise their own energy costs, councils smoothing consenting for well-sited projects, and Centralines building on this first project to improve local resilience after weather events. The move from importing power to generating it locally is a concrete regional-resilience win, and the region should treat this as the first of many rather than a novelty.",
-          "sources": [
-            {
-              "l": "pv magazine Australia",
-              "u": "https://www.pv-magazine-australia.com/2026/07/17/31-mw-agrovoltaic-project-kicks-off-construction-in-new-zealand"
-            },
-            {
-              "l": "PV Tech",
-              "u": "https://www.pv-tech.org/lodestone-energy-begins-work-on-31-5mwp-solar-pv-plant-in-new-zealand/"
-            },
-            {
-              "l": "SolarBytes",
-              "u": "https://solarbytes.info/emea-bytes/asb-centralines-lodestone-reach-financial-close-hawkes-bay-solar-project-12150969"
-            }
-          ]
         }
       ]
     },
@@ -834,6 +829,32 @@
       "chip": "c-cloud",
       "tag": "The digital plumbing — and the power crunch that makes regional energy strategic.",
       "stories": [
+        {
+          "date": "04 Dec 2026",
+          "headline": "Microsoft's Second Auckland Data Centre Rises Quietly as NZ Arm Racks Up $800m Debt to Parent",
+          "brief": "<p>Microsoft is building a second Westgate data centre in Auckland, a two-storey, <b>10,880 square metre</b> facility expected to be finished in <b>2028</b> and support up to <b>500 jobs</b> during peak construction and about 40 permanent roles once operating &mdash; and the development was not publicly notified. Newly filed accounts show the local subsidiary funding the build, Microsoft 6399, has accumulated <b>$800 million</b> in related-party debt to its parent, with interest payments reaching <b>$68 million</b> in FY2026.</p>",
+          "body": [
+            "<p>A second Microsoft data centre is being built in Auckland's Westgate, but <span>the development was not publicly notified</span>. <span>Construction of the two-storey facility in Westgate began in September and is expected to be completed in 2028</span>. <span>The facility, at 7 Kakano Rd, will have a floor area of about 10,880 square metres and is expected to support up to 500 jobs during peak construction and about 40 permanent roles once operational</span>. <span>A new electricity substation is also being built to connect the facility to the grid</span>. <span>Auckland Council said the impact of the development had been assessed as being \"no more than minor\", placing it below the threshold for public notification</span>. <span>Microsoft already has a data centre nearby on Rotu Dr, which opened in December 2024</span>. <span>\"Access to local compute capacity is vital to the delivery of critical public services and to sustaining New Zealand's economy,\" a Microsoft spokesperson told Stuff</span>, adding that <span>\"the facility has been designed for New Zealand's unique climate, using air cooling to reduce energy use and eliminate water consumption for cooling\"</span>.</p>",
+            "<p><span>The build appears to be an expansion of Microsoft's existing cloud region in the country</span>. <span>First announced in May 2020 and receiving approval in September of that year, Microsoft's New Zealand cloud region launched in December 2024</span>. <span>In 2022, the company revealed that the cloud region would be powered by 100 percent renewable energy, later signing a 51.4MW ten-year geothermal PPA with Contact Energy for the Te Huka 3 power station</span>. <span>According to the global database Data Centre Map, there are 40 data centres in Auckland and 67 nationwide</span>.</p>",
+            "<p>Newly surfaced financial filings show how the expansion is being funded. <span>Microsoft's New Zealand data centre subsidiary, Microsoft 6399, has accumulated $800 million in related-party debt to its parent as it funds construction of its second Auckland facility, with total interest payments reaching $68 million in FY2026</span>. <span>The subsidiary, which opened its first Westgate data centre in December 2024 and began building a second in September, carries $600 million in lease liabilities against a $102 million capital contribution</span>. <span>Tax specialist Nick Miller suggests Inland Revenue's thin capitalisation rules may have increased the tax paid, while noting the debt could be recharacterised as equity in other jurisdictions</span>.</p>",
+            "<p><span>Microsoft New Zealand's broader service business reported net profit up 13.4% to $57.4 million on revenue of $1.7 billion, with purchases from related parties comprising 85% of turnover</span>. <span>Tax Justice Aotearoa argues these payments may include royalties subject to withholding tax, though Microsoft declined to provide a breakdown</span>.</p>"
+          ],
+          "lens": "There is no direct Hawke's Bay stake in this build: the land, the jobs and the new substation are all in Auckland's Westgate, and nothing in these filings points to any Bay business, grower or council benefiting from the construction spend or the local employment on offer. What does matter for the region is the capacity sitting behind this build: another Azure-class data hall adds to the national pool of 67 data centres the Data Centre Map records, meaning more local compute and storage for the cloud services Hawke's Bay orchards, wineries, councils and small firms already lean on for everything from irrigation and frost-monitoring systems to payroll and AI tools. Keeping that capacity onshore and committed to renewable power, as Microsoft has done with its Te Huka geothermal deal, is a genuine advantage for data residency and reliability that regional users can keep drawing on without having to host a facility themselves. The honest move for the Bay is not to chase a data centre of its own, since nothing here shows Westgate-scale grid capacity or hyperscale demand existing locally, but to make sure local IT providers, council digital teams and growers are actively using the resilient cloud capacity this investment creates, and to keep watching the debt and tax questions raised by Microsoft 6399's accounts, since how profit is taxed and reinvested by hyperscalers in New Zealand will shape how much of this boom ever flows back into regional economies like Hawke's Bay at all.",
+          "sources": [
+            {
+              "l": "Stuff",
+              "u": "https://www.stuff.co.nz/nz-news/361063431/public-werent-notified-new-microsoft-data-centre"
+            },
+            {
+              "l": "Data Centre Dynamics",
+              "u": "https://www.datacenterdynamics.com/en/news/microsoft-begins-work-on-westgate-data-center-in-new-zealand/"
+            },
+            {
+              "l": "NZ Herald (via Newsminimalist)",
+              "u": "https://www.newsminimalist.com/articles/microsofts-new-zealand-data-centre-arm-owes-parent-dollar800m-bef04405"
+            }
+          ]
+        },
         {
           "date": "29 Nov 2026",
           "headline": "AWS Quietly Wrote Off NZ$45m After Dropping Its Auckland Data Centre Build",
@@ -1099,29 +1120,6 @@
               "u": "https://www.datacenterdynamics.com/en/news/australias-cdc-mulls-new-data-center-in-new-zealand/"
             }
           ]
-        },
-        {
-          "date": "15 Aug 2026",
-          "headline": "NZ's biggest tech company admits data-centre secrecy is fuelling backlash",
-          "brief": "Datacom, New Zealand's biggest technology company, has admitted it needs to do better communicating its data-centre plans with the public, amid calls for a moratorium on new data centres and growing concern about energy and water use. Speaking on a panel at the Data Centre Leaders Summit in Auckland, Datacom's director of data centres Matt Neil acknowledged the industry is being criticised for a lack of transparency.",
-          "body": [
-            "<span index=\"1-1\">New Zealand's biggest technology company has admitted it needs to do better communicating its plans with the public, amid calls for a moratorium on new data centres and growing concern about usage of energy and water.</span> <span index=\"1-3,1-4\">Speaking on a panel about investment at the Data Centre Leaders Summit in Auckland, Datacom's director of data centres Matt Neil said the company is on a mission to grow and help establish a new export industry, while also recognising a growing opposition among communities.</span>",
-            "<span index=\"1-5\">\"The one thing I think that we need to do better at, and we're being criticised for, is transparency through the process, and I see both sides of that,\" Neil said.</span> <span index=\"1-7\">He added that if people can clearly see what a developer is doing and why, \"then we should have a more positive experience and not get so much pushback.\"</span> <span index=\"19-8\">Neil also made the case for the economic benefit: \"We've really got a chance to create an export industry for New Zealand and participate in the digital economy,\" he said, though opposition is growing around New Zealand — and globally — to the development of data centres.</span> <span index=\"19-9\">Science and technology writer Peter Griffin said he was noticing town hall-type meetings being held around the country, providing a forum for people to voice concerns about data companies' use of energy and water, and increasingly, ethics.</span>",
-            "<span index=\"19-10\">Neil pushed back on some of the criticism, saying he believed a portion of the backlash was down to misconceptions: when people said Datacom was using too much water at its Rosedale facility, he said he asked staff to \"pull me the stats on how much water we're using daily,\" and found the figure was 1136 litres a day.</span> <span index=\"19-3\">New Zealand has 63 data centres, five of which are owned by Datacom.</span> <span index=\"19-4\">AI data centres require far more power to run and typically need a large quantity of water to cool servers and other equipment.</span>",
-            "<span index=\"19-1\">Singapore-based company Datagrid has consent to build an AI data centre in Southland, a $3.5 billion centre expected to come online in 2028.</span> <span index=\"19-2\">Exactly how much energy it will require to run is still not clear.</span> <span index=\"19-7\">Supplier Mercury, which has agreed to partially power the centre, has called it a 360MW project while Datagrid itself says it will require 280 megawatts.</span>",
-            "The admission comes as industry figures gathered at the summit, which set out to explore <span index=\"27-2\">\"where power, planning & capital align to build New Zealand's digital future,\"</span> <span index=\"27-1\">and how cloud adoption, AI growth, sovereign data needs and new subsea cables are positioning New Zealand as a hub for resilient digital infrastructure in the Asia-Pacific.</span>"
-          ],
-          "lens": "There is no Hawke's Bay data-centre project in this story, and it would be dishonest to pretend otherwise — this is a Southland-and-Auckland story about a Singapore developer, a national tech company and a national summit. But the lesson for the Bay is transferable and worth banking now, before any operator comes calling here: Datacom's own director of data centres is on the record saying the industry has been too closed about its plans, and that opposition is growing because of it. Matt Neil's response to water-use criticism at Datacom's Rosedale site — going back to staff for the actual daily litre figure rather than letting the claim sit unanswered — is itself a small case study in what early, specific disclosure looks like, and what it doesn't cost. If Hawke's Bay's council planners, growers or investors ever engage with a data-centre or large-load proposal — whether for cloud storage, irrigation-data processing or agri-tech — the takeaway is to ask for real, dated numbers on megawatts and litres from day one, not after consent is granted. For now, the region's most useful move is simply to watch how the unresolved gap between Mercury's 360MW figure and Datagrid's own 280MW figure for the Southland project gets settled, since whatever standard of disclosure emerges from that fight is the one any future Hawke's Bay proposal will be judged against.",
-          "sources": [
-            {
-              "l": "Newsroom",
-              "u": "https://newsroom.co.nz/2026/08/13/datacom-we-need-to-be-more-transparent-about-data-centre-plans/"
-            },
-            {
-              "l": "Data Centre Leaders Summit NZ",
-              "u": "https://datacentreleadersnz.com/"
-            }
-          ]
         }
       ]
     },
@@ -1132,6 +1130,40 @@
       "chip": "c-space",
       "tag": "New Zealand’s launch industry — with its pad inside the Hawke’s Bay region.",
       "stories": [
+        {
+          "date": "04 Dec 2026",
+          "headline": "Rocket Lab's Neutron Rocket Passes 1 Million Flight Simulations as Debut Slips to 2027",
+          "brief": "<p>Rocket Lab says it has <b>completed 1 million flight simulations</b> for its next-generation Neutron rocket ahead of a now-delayed <b>2027 debut</b>, after engineers found a manufacturing flaw in a propellant tank. <span>The disclosure came as the company said it completed 1 million flight simulations for its Neutron rocket, whose first launch is now expected in 2027 following a propellant tank manufacturing flaw. Rocket Lab has 16 Neutron missions booked, including eight worth over $515 million signed in the third quarter, and a backlog near $3.6 billion.</span> The news landed the same week Rocket Lab's CFO filed to sell <b>140,157 shares worth about $7.6 million</b> &mdash; his fourth identical monthly sale under a June trading plan.</p>",
+          "body": [
+            "Rocket Lab was founded June 2006 in Auckland, New Zealand, by Peter Beck. The company said this week it had completed 1 million flight simulations for its Neutron rocket, whose first launch is now expected in 2027 following a propellant tank manufacturing flaw. Each simulation run tests the rocket's ascent, stage separation, payload deployment, reentry, and landing under different conditions, the company said.",
+            "The engineering milestone comes alongside a growing commercial book for the still-unflown rocket. Rocket Lab signed eight Neutron missions worth more than $515 million in the third quarter, bringing its total manifest to 16 flights. Customers include ICEYE, Muon Space, Starcloud, Kepler Communications and the U.S. Space Force. Muon Space booked Neutron for 2029 and 2030, and Starcloud reserved a 2029 flight for its data centers in orbit. Several customers agreed to a base launch price of $70 million, up 27.3% from the previous $55 million rate. The company said in November that its next available launch slots are in the 2030s. Rocket Lab's backlog, spanning Electron, Neutron, HASTE and its space-systems business, now sits near $3.6 billion. Beyond launch, Rocket Lab derives about half of past and projected revenue from satellite components and assembly services. Revenue reached $602 million last year and is on pace for roughly $980 million in 2026, against a backlog of nearly $3.6 billion, up more than 50% from under $2.4 billion in the second quarter.",
+            "The milestone landed the same week Rocket Lab's chief financial officer, Adam Spice, filed paperwork tied to a routine insider sale. Adam Spice filed to sell 140,157 shares worth about $7.6 million through Morgan Stanley Smith Barney, the fourth identical monthly sale under a June trading plan, sending the stock down nearly 2% overnight after a 7% regular-session gain to $58.19. CFO Adam Spice sold the same number of shares in September, October and November under his June trading plan, collecting $26.1 million across the three sales. RKLB stock closed Tuesday up 7% at $58.19, while SpaceX (SPCX) slipped 0.3% to end at $137.50.",
+            "Wall Street remains more bullish on SpaceX than on Rocket Lab for now. Analysts see more upside in SpaceX than in Rocket Lab. From current levels, their average 12-month targets point to gains of 86% for SpaceX and 55% for Rocket Lab, according to Koyfin. SpaceX had a consensus 'Strong Buy' rating, with 33 of 41 analysts rating it 'Buy' or 'Strong Buy'. Meanwhile, Rocket Lab had a consensus 'Buy' rating, with 17 of 22 analysts in those categories. Individual price targets ranged from $70 to $800 for SpaceX and $40 to $127 for Rocket Lab. Part of that gap reflects scale: SpaceX is valued at $1.8 trillion, about 49 times Rocket Lab's $37 billion market value."
+          ],
+          "lens": "Be honest about what this is: a US capital-markets and engineering-milestone story about Rocket Lab's Neutron program, its financing and its CFO's routine share sales — not about Electron, the vehicle that actually flies out of Māhia in our own backyard. Nothing in this story points to jobs, contracts or hardware touching Hawke's Bay directly, so there's no concrete local economic lever to pull here beyond general civic interest that a company tracing back to a Kiwi founder keeps growing its order book. What the Bay should take from it is strategic rather than immediate: Rocket Lab's swelling backlog and lengthening Neutron customer queue is evidence the wider small-satellite and launch-services market it serves keeps expanding and tightening — the same broad market Māhia's Launch Complex 1 plugs into through Electron. That's a reason for local councils and any aspiring aerospace suppliers in the region to keep watching Rocket Lab's fortunes, since a financially healthier parent company is generally steadying news for the launch site next door — even though the Neutron hardware and simulations in today's story never come near New Zealand soil, and the CFO's stock sales are a US securities-market footnote, not a signal about Rocket Lab's New Zealand operations.",
+          "sources": [
+            {
+              "l": "Yahoo Finance",
+              "u": "https://finance.yahoo.com/markets/stocks/articles/rklb-stock-slips-overnight-rocket-015632648.html"
+            },
+            {
+              "l": "TradingView News",
+              "u": "https://www.tradingview.com/news/stocktwits:942a88221094b:0-rklb-stock-slips-overnight-rocket-lab-cfo-files-to-sell-7-6m-in-shares-traders-weigh-upside-against-spacex/"
+            },
+            {
+              "l": "BigGo Finance",
+              "u": "https://finance.biggo.com/news/ac73cf68-9659-4c9b-a9ee-f6d3f4c93bb0"
+            },
+            {
+              "l": "Wikipedia",
+              "u": "https://en.wikipedia.org/wiki/Rocket_Lab"
+            },
+            {
+              "l": "Yahoo Finance (Neutron Orders)",
+              "u": "https://finance.yahoo.com/technology/articles/rocket-lab-secures-515-million-113935296.html"
+            }
+          ]
+        },
         {
           "date": "02 Nov 2026",
           "headline": "Rocket Lab's Next Māhia Launch Puts Electron One Flight From a World-First 100",
@@ -1430,32 +1462,6 @@
             {
               "l": "Yahoo Finance",
               "u": "https://finance.yahoo.com/markets/stocks/articles/spacex-falls-3-despite-trump-132448656.html"
-            }
-          ]
-        },
-        {
-          "date": "23 Aug 2026",
-          "headline": "Rocket Lab's 93rd Electron Lifts Off From Mahia, With Nine More iQPS Launches Booked Through 2030",
-          "brief": "<p>Rocket Lab launched its <b>93rd</b> Electron mission from Launch Complex 1 at Mahia at <b>1:04 a.m. NZST on August 21, 2026</b>, deploying another Earth-imaging satellite for Japan's iQPS into a <b>575km</b> orbit. <cite index=\"4-1\">The mission launched from Rocket Lab Launch Complex 1 in New Zealand and deployed the next QPS-SAR satellite in iQPS' synthetic aperture radar (SAR) imaging constellation to a 575km low Earth orbit.</cite> <cite index=\"8-1\">This was the ninth deployment of a QPS-SAR satellite with 100% mission success, reinforcing Electron's position as the primary launch vehicle for the iQPS constellation.</cite> <cite index=\"4-6\">With this mission complete, nine dedicated launches remain booked on Electron by iQPS to deliver their constellation to space by 2030.</cite></p>",
-          "body": [
-            "Rocket Lab's latest Electron mission, dubbed 'The Lightning God Defends', lifted off from Launch Complex 1 in Mahia, New Zealand. <cite index=\"4-1\">The mission launched at 1:04 a.m. NZST on August 21, 2026, and deployed the next QPS-SAR satellite in iQPS' synthetic aperture radar (SAR) imaging constellation to a 575km low Earth orbit, for the Institute for Q-shu Pioneers of Space, Inc. (iQPS).</cite>",
-            "<cite index=\"4-4\">This mission marked Rocket Lab's 93rd overall Electron launch and 14th launch of the year.</cite> <cite index=\"8-1\">This was also the ninth deployment of a QPS-SAR satellite with 100% mission success, reinforcing Electron's position as the primary launch vehicle for the iQPS constellation.</cite>",
-            "<cite index=\"4-6\">With this mission complete, nine dedicated launches remain booked on Electron by iQPS to deliver their constellation to space by 2030.</cite>",
-            "<cite index=\"6-6\">Following this news, RKLB has declined 4.29%, reflecting a moderate negative market reaction, according to StockTitan.</cite>"
-          ],
-          "lens": "Mahia sits in Wairoa District, inside the Hawke's Bay region, which means every one of these launches is technically happening in our own backyard rather than somewhere abstract on the map. The honest reality is that most of the economic upside — satellite manufacturing, mission control, the well-paid engineering jobs — sits with Rocket Lab's other operations, not with Wairoa or the wider Bay, and a launch every few weeks from a remote peninsula does not by itself build a regional industry. What the Bay could realistically do is stop treating LC-1 as a curiosity and start treating it as regional infrastructure: local tourism operators around Mahia and Wairoa could build proper launch-viewing and accommodation packages timed to the now-confirmed iQPS schedule — nine more dedicated launches booked through 2030 is a bookable calendar, not a one-off event. Hawke's Bay's engineering and precision-manufacturing firms, and polytechs or trade training providers, should also be actively courting subcontracting work and workforce pipelines connected to Rocket Lab's launch operations, since a pad launching more than a dozen missions a year needs consistent, reliable local logistics, transport and support services on its literal doorstep. What the region should not do is oversell this as a Hawke's Bay space industry — it is a space company operating a launch pad within our region, and the practical opportunity is in tourism, logistics and workforce feeder pipelines, not in claiming credit for satellites built and owned entirely offshore.",
-          "sources": [
-            {
-              "l": "Rocket Lab",
-              "u": "https://rocketlabcorp.com/updates/mission-success-rocket-lab-launches-93rd-electron-mission/"
-            },
-            {
-              "l": "GlobeNewswire",
-              "u": "https://www.globenewswire.com/news-release/2026/08/20/3348577/0/en/mission-success-rocket-lab-launches-93rd-electron-mission.html"
-            },
-            {
-              "l": "StockTitan",
-              "u": "https://www.stocktitan.net/news/RKLB/mission-success-rocket-lab-launches-93rd-electron-m3vcq1tm4k8j.html"
             }
           ]
         }
