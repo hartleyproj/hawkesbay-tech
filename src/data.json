@@ -1,17 +1,25 @@
 {
   "lead": {
     "chip": "c-econ",
-    "chipLabel": "Digital Govt",
+    "chipLabel": "Startups",
     "sector": "bay",
-    "date": "03 Dec 2026",
-    "headline": "Hawke's Bay's Four Councils Scoop National Tech Awards for Shared IT Venture",
-    "byline": "Hastings/Napier/Waipukurau · A homegrown Bay collaboration just became NZ local government's tech model to beat",
-    "brief": "<p><b>Hawke's Bay Regional Technology Services (HBRTS)</b>, a joint initiative between <b>Hastings District Council, Napier City Council, Central Hawke's Bay District Council and Hawke's Bay Regional Council</b>, has taken out the Excellence in IT Infrastructure award and the Collaboration Excellence award at the national ALGIM Awards. The ALGIM Awards recognise innovation and excellence in technology and digital services across New Zealand local government.</p><p>The savings come from the councils working together to buy and manage computer networks, cyber security systems, data storage and other technology, rather than each paying separately for much of the same equipment and services. The project is expected to deliver around $7.8 million in savings and other financial benefits over five years, with the first joint purchase already saving Hawke's Bay Regional Council about $250,000. Hastings District Council chief information officer and project lead Warren Perry says the two awards recognise the work that has gone into making the partnership a success. \"The savings are substantial, and that's money councils don't have to spend doing the same things four different ways,\" said Mr Perry.</p><p>As well as reducing costs, the shared approach will give councils better protection against cyber threats, more reliable backup systems and access to technical specialists who can work across the region. Mr Perry says the collaboration award is particularly pleasing. Each council remains independent and responsible for its own services, while sharing the cost of technology, equipment and specialist staff where it makes sense. Pictured at the awards were Robert Anderson (Central Hawke's Bay District Council), Rachele Dickey (Hastings District Council), Warren Perry (Hastings District Council), Nikos Skepetaris (category sponsor 2degrees general manager), Pip O'Connor (Hawke's Bay Regional Council), Aaron McWilliams (Hastings District Council), Mike Manson (ALGIM chief executive).</p>",
-    "lens": "This is Hawke's Bay tech news in its purest form — not a national story with a regional footnote, but a Bay-built model good enough to be named the best in the country. For ratepayers, the headline number is the projected $7.8 million in five-year savings, with $250,000 already banked from the very first joint purchase, proof that shared procurement of networks, cyber security and data storage beats four councils each buying their own. As Warren Perry put it, the savings are money councils don't have to spend doing the same things four different ways. The obvious next question for the region is whether HBRTS stays confined to IT infrastructure or becomes a template for pooling other expensive back-office functions across Hastings, Napier, Central Hawke's Bay and the regional council. Importantly, the model as designed keeps each council independent and responsible for its own services while only sharing cost where it makes sense — a useful guardrail if the Bay does decide to push the collaboration further, so efficiency gains don't come at the cost of any one council losing visibility over its own systems.",
+    "date": "05 Dec 2026",
+    "headline": "Napier-Founded Re-Leased Raises $220m — NZ's Biggest-Ever Series C",
+    "byline": "Napier · the region's own proptech unicorn-in-waiting just became the face of New Zealand's AI investment story",
+    "brief": "<p>A commercial property software company that started life in Napier has pulled off the largest capital raise in New Zealand startup history. <b>Re-Leased</b>, <b>founded in Napier in 2013</b>, has secured <b>$220 million</b> in Series C funding — <b>the country's largest publicly disclosed Series C funding round</b> by a New Zealand-founded company. The round was led by New York-based growth equity firm <b>FTV Capital</b>, with existing backers also following on.</p><p>Founder and chief executive <b>Tom Wallace said the company had spent about six months looking for an investor</b>, speaking to dozens around the world, and that this was <b>Re-Leased's first large institutional funding round</b>. The deal is a mix of fresh growth capital and a secondary sale, meaning <b>early shareholders and employees who had backed the company for more than a decade would be able to realise some of the value of their holdings</b>. Re-Leased now serves nearly 2,000 property businesses in more than 20 countries, manages over 500,000 leases and tenancies, and sits behind more than $19 billion in active rent roll, with 250 staff spread across Dallas, London, Auckland, Napier and Manila.</p><p>Crucially for the Bay, Wallace was explicit that the raise doesn't mean the centre of gravity shifts away from home. He <b>said Napier remained the company's \"spiritual home\" for technology development</b>, and told reporters: <b>\"It's very cool to build a company on a global scale, but doing it from the regions of New Zealand is something that we're really proud of.\"</b> Industry reporting confirms the product and engineering work stays anchored between Auckland and Napier even as the company chases US and UK growth with its AI system, Credia.</p>",
+    "lens": "This is about as good as a Hawke's Bay tech story gets without us renaming the awards category ourselves: a genuinely global, genuinely significant capital event — the biggest Series C any New Zealand-founded company has ever landed — with its engineering heart still beating in Napier. The honest takeaway for the region is that Re-Leased is already proof of concept for the thing every regional economic strategy promises and rarely delivers: a world-scale tech employer that didn't have to relocate to Auckland or Silicon Valley to grow. What the Bay could and should do is less about intervention and more about not getting in the way — backing the pipeline that keeps feeding a company like this with local engineering and product talent, making sure council and regional development agencies treat Re-Leased's continued Napier presence as the asset it is, and using Wallace's own framing — building globally from the regions — as the recruitment pitch for every other Hawke's Bay founder who assumes they need to leave to scale. There's genuinely little else to \"do\" here beyond that: the company's growth and expansion plans, as reported, are about North America and the UK, not about asking anything new of local government — which is exactly why this is the story to headline, not spin.",
     "sources": [
       {
-        "l": "Inside Government NZ",
-        "u": "https://insidegovernment.co.nz/hawkes-bay-councils-it-cost-saving-initiative-wins-national-honours/"
+        "l": "RNZ",
+        "u": "https://www.rnz.co.nz/news/business/2942069/re-leased-lands-220-million-capital-raise-to-expand-ai-platform"
+      },
+      {
+        "l": "NBR",
+        "u": "https://www.nbr.co.nz/deals/re-leased-raises-220m-in-nzs-largest-ever-series-c-round/"
+      },
+      {
+        "l": "IT Brief NZ",
+        "u": "https://itbrief.co.nz/story/re-leased-lands-nz-220-million-to-expand-ai-platform"
       }
     ]
   },
@@ -1475,6 +1483,32 @@
       "tag": "Robotics, AI and biotech remaking the primary sector the Bay lives on.",
       "stories": [
         {
+          "date": "05 Dec 2026",
+          "headline": "NZ Agritech Startup Paddock Launches Commission-Free Livestock Trading App",
+          "brief": "<p>New Zealand agritech startup <b>Paddock</b> has launched a digital marketplace letting farmers buy and sell sheep, cattle and deer directly, free of transaction commissions until <b>March 1, 2027</b>. Co-founded by South Canterbury farmers Sam Innes and Kim Savage, the platform is live nationwide with an initial commercial focus on the South Island, and had already signed up more than 100 people, 20 listings and four completed sales within days of launch.</p>",
+          "body": [
+            "A new digital livestock marketplace called Paddock has gone live across New Zealand, built to let farmers buy and sell sheep, cattle and deer directly rather than through traditional marketing channels. New Zealand-based agritech startup Paddock has launched a digital livestock marketplace that enables farmers to buy and sell sheep, cattle and deer directly without paying transaction commissions, co-founded by South Canterbury farmers Sam Innes and Kim Savage, with the platform available nationwide and an initial commercial focus on the South Island. The idea for a trading platform for farmers had been brewing for a while, and in mid-2026 South Canterbury neighbours Sam Innes and Kim Savage decided to team up to bring Paddock to life. Innes grew up on a high country station in Mackenzie and now flies helicopters and farms with his wife Annie and three sons in Levels Valley, South Canterbury, and came up with the idea for the platform after being \"bitten by a poor experience at the saleyards.\"",
+            "The app allows farmers to list livestock, negotiate prices, communicate with buyers, generate invoices and coordinate transportation through a single digital application, with payments settled directly between buyers and sellers, providing greater transparency and control over livestock transactions. Farmers pay a monthly subscription instead of a percentage commission, and sellers can price their stock per head or per kilo. Savage, a business journalist and part-time farmer, said building trust between farmers and the platform was their immediate focus: \"Farmers can rate a trading partner, so as the platform scales, a good reputation will become the key to getting top dollar for your stock.\"",
+            "Paddock is offering commission-free trading until March 1, 2027, after which subscription plans starting at NZ$50 per month will be introduced based on transaction volumes. It is completely free from launch until 1 March 2027, and anyone who joins in the last month before that still gets their first 30 days free, with unlimited trades for the whole free period. Innes, who farms near Pleasant Point, said the app launched on Tuesday and there were already more than 100 people signed up, 20 listings and four completed sales.",
+            "The co-founders of Paddock estimate $100 million a year is spent in commissions on sheep and beef sales in New Zealand, with typical commission rates of 4 to 6% amounting to more than $100 million a year in commission. The broader aim is to reduce farmers' dependence on traditional livestock marketing channels while improving flexibility in pricing and sales, and the company also plans to expand into grazing, agricultural leasing, grain, straw and second-hand farm machinery markets."
+          ],
+          "lens": "Sheep, beef and deer farming are the backbone of much of Hawke's Bay's hill country, from Central Hawke's Bay through to Wairoa, so anything that changes how livestock gets bought and sold here matters. A commission-free, farmer-to-farmer trading app with early traction -- more than 100 sign-ups, 20 listings and four completed sales within its first days -- is a genuinely interesting tool for Bay producers trying to protect margins, and the founders' own estimate that commission costs New Zealand farmers upwards of $100 million a year on sheep and beef sales is the kind of number that should make any hill-country operation sit up. The honest caveat is that Paddock's initial commercial push is into the South Island, built by South Canterbury farmers who know that market first, so there's no guarantee of active promotion or support here yet, and a trading platform is only as useful as the buyers and sellers actually using it -- thin regional listings would blunt the benefit. What the Bay could do is not wait to be targeted: local farm discussion groups and rural professionals could trial the app now while it is genuinely free (with unlimited trades) right through to March 2027, test whether its invoicing, ratings and transport-coordination tools work for North Island conditions and volumes, and feed that experience back to the founders. For a region with plenty of smaller-scale and lifestyle-block livestock traders alongside its larger stations, a free, low-friction channel -- and the prospect of grazing, leasing and grain features to come -- is worth testing early rather than discovering it only once other regions have already built the user base the network effect depends on.",
+          "sources": [
+            {
+              "l": "GrowinAgri Daily",
+              "u": "https://growinagri.substack.com/p/1st-december-2026-growinagri-daily"
+            },
+            {
+              "l": "The Press / Timaru Herald",
+              "u": "https://www.thepress.co.nz/nz-news/361122742/south-canterbury-farmers-launch-commission-free-livestock-trading-platform"
+            },
+            {
+              "l": "Paddock (mypaddock.nz)",
+              "u": "https://mypaddock.nz/"
+            }
+          ]
+        },
+        {
           "date": "24 Nov 2026",
           "headline": "John Deere Buys Orchard AI's Tree-by-Tree Crop Vision Tech, Betting on 'Actionable Farm Data'",
           "brief": "John Deere announced on 19 November 2026 that it has acquired San Francisco agtech firm Orchard Robotics, which operates as Orchard AI, bolting its vehicle-mounted, AI-powered crop cameras onto Deere's precision agriculture and equipment business. Terms were not disclosed. The system gathers plant-level yield, fruit-count, size, colour, canopy, water-stress and disease data for individual trees, vines and plants throughout the growing season.",
@@ -1731,23 +1765,6 @@
             {
               "l": "Rural News",
               "u": "https://www.ruralnewsgroup.co.nz/rural-news/rural-agribusiness/halter-377m-funding-global-expansion"
-            }
-          ]
-        },
-        {
-          "date": "15 Jul 2026",
-          "headline": "The first real methane tools hit NZ farms in 2026/27 — here's the shortlist",
-          "brief": "<p>Several livestock methane tools are nearing market: Ruminant BioTech's rumen bolus (<b>up to 70%</b> cuts for up to six months), BioLumic's UV-treated seed, a methane vaccine (~2028) and Hoofprint's probiotic (<b>up to 80%</b>) — driven by buyers like <b>Tesco, Nestlé and McDonald's</b> demanding lower-emission supply.</p>",
-          "body": [
-            "After years in the lab, the first real tools to cut livestock methane are close to reaching New Zealand paddocks. AgriZeroNZ chief executive Wayne McNee expects several to be available to farmers in 2026/27: Ruminant BioTech's slow-release rumen bolus has shown up to a <b>70% methane reduction</b> for as long as six months, and BioLumic is using UV-treated seed to lift lipid levels in pasture and lower emissions per kilogram of milksolids.",
-            "Others sit a little further out. AgriZeroNZ is backing a methane vaccine — including through US startup ArkeaBio, potentially available around 2028 — US-founded Hoofprint Biome is beginning animal trials of a probiotic targeting reductions of up to 80%, and Agroceutical Products NZ is developing an inhibitor derived from daffodil extract. Breeding lower-methane animals through firms like LIC and CRV adds a slower gain of roughly 1% a year. Together they make New Zealand something of a global testing ground for climate-friendlier cattle.",
-            "The pressure driving it all is market access as much as regulation: major buyers including Tesco, Nestlé and McDonald's have ambitious Scope 3 emissions targets and increasingly demand lower-emission supply. Whichever tool clears commercial approval first will start reshaping farm practice — and the premiums attached to it — across sheep-and-beef and dairy country."
-          ],
-          "lens": "For Hawke's Bay's sheep-and-beef and dairy farmers, these tools are less about local invention than about being <em>ready to adopt</em> the first one approved — because the buyers setting the pace (Tesco, Nestlé, McDonald's) feed the same export chains the Bay supplies. The region can't speed up national regulatory approvals, so the honest play is preparation: growers and processors that get early access to a proven tool and can document lower-emission supply stand to protect and lift premiums, while those that wait risk being squeezed out of tightening low-carbon supply contracts. Watching Central Hawke's Bay trial sites and lining up with processors early is the practical move.",
-          "sources": [
-            {
-              "l": "Farmers Weekly",
-              "u": "https://www.farmersweekly.co.nz/technology/emissions-tools-coming-2026-27/"
             }
           ]
         }
@@ -2010,6 +2027,20 @@
     }
   ],
   "headlines": [
+    {
+      "date": "03 Dec 2026",
+      "chipLabel": "Digital Govt",
+      "headline": "Hawke's Bay's Four Councils Scoop National Tech Awards for Shared IT Venture",
+      "byline": "Hastings/Napier/Waipukurau · A homegrown Bay collaboration just became NZ local government's tech model to beat",
+      "brief": "<p><b>Hawke's Bay Regional Technology Services (HBRTS)</b>, a joint initiative between <b>Hastings District Council, Napier City Council, Central Hawke's Bay District Council and Hawke's Bay Regional Council</b>, has taken out the Excellence in IT Infrastructure award and the Collaboration Excellence award at the national ALGIM Awards. The ALGIM Awards recognise innovation and excellence in technology and digital services across New Zealand local government.</p><p>The savings come from the councils working together to buy and manage computer networks, cyber security systems, data storage and other technology, rather than each paying separately for much of the same equipment and services. The project is expected to deliver around $7.8 million in savings and other financial benefits over five years, with the first joint purchase already saving Hawke's Bay Regional Council about $250,000. Hastings District Council chief information officer and project lead Warren Perry says the two awards recognise the work that has gone into making the partnership a success. \"The savings are substantial, and that's money councils don't have to spend doing the same things four different ways,\" said Mr Perry.</p><p>As well as reducing costs, the shared approach will give councils better protection against cyber threats, more reliable backup systems and access to technical specialists who can work across the region. Mr Perry says the collaboration award is particularly pleasing. Each council remains independent and responsible for its own services, while sharing the cost of technology, equipment and specialist staff where it makes sense. Pictured at the awards were Robert Anderson (Central Hawke's Bay District Council), Rachele Dickey (Hastings District Council), Warren Perry (Hastings District Council), Nikos Skepetaris (category sponsor 2degrees general manager), Pip O'Connor (Hawke's Bay Regional Council), Aaron McWilliams (Hastings District Council), Mike Manson (ALGIM chief executive).</p>",
+      "lens": "This is Hawke's Bay tech news in its purest form — not a national story with a regional footnote, but a Bay-built model good enough to be named the best in the country. For ratepayers, the headline number is the projected $7.8 million in five-year savings, with $250,000 already banked from the very first joint purchase, proof that shared procurement of networks, cyber security and data storage beats four councils each buying their own. As Warren Perry put it, the savings are money councils don't have to spend doing the same things four different ways. The obvious next question for the region is whether HBRTS stays confined to IT infrastructure or becomes a template for pooling other expensive back-office functions across Hastings, Napier, Central Hawke's Bay and the regional council. Importantly, the model as designed keeps each council independent and responsible for its own services while only sharing cost where it makes sense — a useful guardrail if the Bay does decide to push the collaboration further, so efficiency gains don't come at the cost of any one council losing visibility over its own systems.",
+      "sources": [
+        {
+          "l": "Inside Government NZ",
+          "u": "https://insidegovernment.co.nz/hawkes-bay-councils-it-cost-saving-initiative-wins-national-honours/"
+        }
+      ]
+    },
     {
       "date": "01 Dec 2026",
       "chipLabel": "AI & Media",
@@ -2705,32 +2736,6 @@
         {
           "l": "RNZ",
           "u": "https://rnz.co.nz/news/science-and-technology/1786736/big-rockets-could-launch-a-dozen-times-a-year-in-initial-canterbury-plan"
-        }
-      ]
-    },
-    {
-      "date": "07 Oct 2026",
-      "chipLabel": "AgriTech",
-      "headline": "AgriZeroNZ's Methane-Tech War Chest Hits $308m as Alliance and Farmlands Join Up",
-      "byline": "National · what Hawke's Bay's sheep, beef and dairy farmers need to know about the tools heading for the paddock",
-      "brief": "<p>Government-industry partnership AgriZeroNZ has received a funding boost of $117 million, with two new industry partners coming aboard. The new funding is equally split across industry and government, taking the total funds raised to $308 million, on top of the $191 million previously committed. Red meat processor and exporter Alliance and rural supplies co-op Farmlands have joined the partnership, sitting alongside existing backers The a2 Milk Company, ANZ, ANZCO, ASB, BNZ, Fonterra, Rabobank, Ravensdown, Silver Fern Farms and Synlait, who jointly own half of AgriZero.</p><p>Board chair Rob Hewett said the expansion reflected both the scale of the challenge and the sector's growing commitment to address it, and said <b>\"many of our major export customers expect progress on emissions reductions across their supply chains, through to New Zealand farms.\"</b> He added that the collaboration was <b>\"too big for any one organisation to solve alone.\"</b> Hewett said farmers should expect <b>\"one to two products each year becoming available between now and 2030,\"</b> and that <b>\"by 2030, I would expect the farmers will have five to six products to choose from, depending on their farming system.\"</b> The first tool likely to reach farms is a methane-inhibiting bolus from Kiwi company Ruminant Biotech, currently undergoing regulatory approval.</p><p>Since being established in 2023, AgriZero has invested more than $80m across 21 projects to develop tools for reducing methane and nitrous oxide emissions, including inhibitors, probiotics, genetics, pasture, vaccines and wearables. Hewett described how these might be combined: <b>\"we could conceivably have a seed treatment solution that means the grasses the animals consume produce less methane, eaten by an animal that may have a bolus or vaccine to reduce the methanogens in the rumen, which may well be wearing a wearable that can deal with nitrous oxide as well.\"</b></p><p>BNZ separately confirmed it is investing a further $4.2 million in AgriZeroNZ, taking its total stake to $8.2 million, with CEO Dan Huggins saying the bank is <b>\"proud to continue supporting AgriZeroNZ and its critical work with government and industry partners to accelerate practical solutions for farmers that reduce agricultural emissions while maintaining productivity.\"</b></p>",
-      "lens": "This one lands close to Hawke's Bay dirt: Fonterra and Farmlands are everyday names on local dairy and mixed farms, and red meat processors like Alliance and Silver Fern Farms draw stock from sheep and beef country across the region, so the tools AgriZero is funding won't stay a distant Wellington or Waikato story. Rob Hewett's own timeline is realistic, not hype: one or two new products a year through to 2030, starting with a methane bolus still working through regulatory approval, not a sudden flood of gear into the shed. The honest job for Hawke's Bay farmers, vets and rural retailers now is patience paired with readiness, watching which of the boluses, vaccines, genetics and wearables actually clear approval and prove themselves on pasture like ours, so the region is positioned to adopt early rather than last, without pretending the science is further along than the funders themselves are claiming.",
-      "sources": [
-        {
-          "l": "RNZ",
-          "u": "https://www.rnz.co.nz/news/country/1736241/agrizero-nz-gets-funding-boost-of-117m-new-partners-come-on-board"
-        },
-        {
-          "l": "NZ Herald",
-          "u": "https://www.nzherald.co.nz/the-country/news/agrizero-nz-gets-funding-boost-of-117m-new-partners-come-on-board/QAIMETATY5DTTAJADFML2O4X4E/"
-        },
-        {
-          "l": "Farmers Weekly",
-          "u": "https://www.farmersweekly.co.nz/news/agrizeronz-secures-117m-funding-boost-as-partnership-expands/"
-        },
-        {
-          "l": "Business.Scoop",
-          "u": "https://business.scoop.co.nz/2026/10/05/bnz-invests-a-further-4-2-million-in-agrizeronz-to-help-accelerate-practical-solutions-to-reduce-agricultural-emissions/"
         }
       ]
     }
