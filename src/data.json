@@ -1,25 +1,29 @@
 {
   "lead": {
     "chip": "c-econ",
-    "chipLabel": "Startups",
+    "chipLabel": "Energy Tech",
     "sector": "bay",
-    "date": "05 Dec 2026",
-    "headline": "Napier-Founded Re-Leased Raises $220m — NZ's Biggest-Ever Series C",
-    "byline": "Napier · the region's own proptech unicorn-in-waiting just became the face of New Zealand's AI investment story",
-    "brief": "<p>A commercial property software company that started life in Napier has pulled off the largest capital raise in New Zealand startup history. <b>Re-Leased</b>, <b>founded in Napier in 2013</b>, has secured <b>$220 million</b> in Series C funding — <b>the country's largest publicly disclosed Series C funding round</b> by a New Zealand-founded company. The round was led by New York-based growth equity firm <b>FTV Capital</b>, with existing backers also following on.</p><p>Founder and chief executive <b>Tom Wallace said the company had spent about six months looking for an investor</b>, speaking to dozens around the world, and that this was <b>Re-Leased's first large institutional funding round</b>. The deal is a mix of fresh growth capital and a secondary sale, meaning <b>early shareholders and employees who had backed the company for more than a decade would be able to realise some of the value of their holdings</b>. Re-Leased now serves nearly 2,000 property businesses in more than 20 countries, manages over 500,000 leases and tenancies, and sits behind more than $19 billion in active rent roll, with 250 staff spread across Dallas, London, Auckland, Napier and Manila.</p><p>Crucially for the Bay, Wallace was explicit that the raise doesn't mean the centre of gravity shifts away from home. He <b>said Napier remained the company's \"spiritual home\" for technology development</b>, and told reporters: <b>\"It's very cool to build a company on a global scale, but doing it from the regions of New Zealand is something that we're really proud of.\"</b> Industry reporting confirms the product and engineering work stays anchored between Auckland and Napier even as the company chases US and UK growth with its AI system, Credia.</p>",
-    "lens": "This is about as good as a Hawke's Bay tech story gets without us renaming the awards category ourselves: a genuinely global, genuinely significant capital event — the biggest Series C any New Zealand-founded company has ever landed — with its engineering heart still beating in Napier. The honest takeaway for the region is that Re-Leased is already proof of concept for the thing every regional economic strategy promises and rarely delivers: a world-scale tech employer that didn't have to relocate to Auckland or Silicon Valley to grow. What the Bay could and should do is less about intervention and more about not getting in the way — backing the pipeline that keeps feeding a company like this with local engineering and product talent, making sure council and regional development agencies treat Re-Leased's continued Napier presence as the asset it is, and using Wallace's own framing — building globally from the regions — as the recruitment pitch for every other Hawke's Bay founder who assumes they need to leave to scale. There's genuinely little else to \"do\" here beyond that: the company's growth and expansion plans, as reported, are about North America and the UK, not about asking anything new of local government — which is exactly why this is the story to headline, not spin.",
+    "date": "06 Dec 2026",
+    "headline": "Christchurch Startup's 'Liquid Electricity' Wants to Kill Off Diesel",
+    "byline": "Christchurch · 06 Dec 2026 · a diesel-replacement bet built for exactly the off-grid, high-power jobs Hawke's Bay orchards and vineyards rely on",
+    "brief": "<p><b>Ternary Energy</b>, a Christchurch startup, <span>opened a new laboratory in Christchurch this week and came out of stealth mode to show off what it calls \"liquid electricity\"</span>, an ethanol-based system that can deliver power without combustion, at half the cost of diesel. The system treats ethanol as a rechargeable energy carrier: it discharges to release electricity, and the resulting acetic acid can be taken back to where there's low-cost electricity and electrochemically recharged back to ethanol, closing the energy loop. Co-founder Aaron Marshall says \"it's super easy to transport that liquid back to where we need the power through the existing diesel infrastructure\", with compatibility with tanks, pipelines and tanker trucks rather than with the excavator in your yard.</p><p>The company has opened a new clean-tech lab, 20 staff and $30 million of investor money, pitching an ethanol-based system as a replacement for diesel in the industries batteries have never quite cracked. Its founding trio brings serious pedigree: LanzaTech founder Dr Sean Simpson, chemical engineer and Avertana founder Sean Molloy, and Professor Aaron Marshall, an electrochemist who's Principal Investigator at the MacDiarmid Institute for Advanced Materials and Nanotechnology and is based at the University of Canterbury. Chief executive Sean Molloy describes the technology as one that \"moves electricity as a liquid\", using the same alcohol found in beer and wine, which \"we can treat as a rechargeable battery\" — claiming it is \"100th the cost of conventional lithium batteries but with 10 times the energy density\".</p><p>Marshall told RNZ the real advantage is being able to ship that energy from somewhere remote, low-cost to somewhere where you don't have a grid connection, have a very energy-intensive industry and, you know, don't want to run diesel generators. \"We keep the carbon in the tank, so the same number of carbon atoms are in ethanol and in acetic acid,\" he said, after saying Ternary ultimately wants to \"kill diesel\" — \"but I think we have to be ambitious to tackle the global energy crisis\".</p>",
+    "lens": "This is squarely the kind of technology Hawke's Bay should be watching closely rather than waiting to read about elsewhere. The region runs on diesel in exactly the ways Ternary is targeting - irrigation pumps across Heretaunga Plains orchards and vineyards, generators at remote packhouses and cool stores during harvest peaks, and backup power for rural properties still rebuilding resilience after Cyclone Gabrielle exposed how fragile grid-dependent systems can be. A liquid fuel pitched to move through existing tanks, pipelines and tanker trucks, rather than requiring new charging networks, is a far more realistic fit for a spread-out horticultural region than conventional battery storage. But this is still a 20-person startup running a pilot lab, and by the company's own account the science has a credible paper trail while the proof does not arrive until field trials in 2027. The cost and energy-density claims - the 50 percent diesel saving, the 10-times energy density - are self-reported and not yet independently demonstrated at scale. The honest response for the Bay is watchful interest rather than a rush to invest: regional growers' groups and the port could reasonably flag interest in being an early off-grid test site once Ternary moves from lab to construction, but there's nothing here yet that justifies spending ratepayer or grower money ahead of real-world validation.",
     "sources": [
       {
         "l": "RNZ",
-        "u": "https://www.rnz.co.nz/news/business/2942069/re-leased-lands-220-million-capital-raise-to-expand-ai-platform"
+        "u": "https://www.rnz.co.nz/news/science-and-technology/3030676/vodka-to-vinegar-kiwi-firm-s-liquid-battery-aims-to-kill-diesel"
       },
       {
-        "l": "NBR",
-        "u": "https://www.nbr.co.nz/deals/re-leased-raises-220m-in-nzs-largest-ever-series-c-round/"
+        "l": "RNZ Nine To Noon",
+        "u": "https://www.rnz.co.nz/national/programmes/ninetonoon"
       },
       {
-        "l": "IT Brief NZ",
-        "u": "https://itbrief.co.nz/story/re-leased-lands-nz-220-million-to-expand-ai-platform"
+        "l": "B2B News NZ",
+        "u": "https://b2bnews.co.nz/news/ternary-energys-30m-liquid-electricity-bet-faces-2027-test/"
+      },
+      {
+        "l": "Newswire NZ",
+        "u": "https://newswire.co.nz/2026/12/ternary-energy-christchurch-lab-liquid-electricity-ethanol-replace-diesel/"
       }
     ]
   },
@@ -1139,6 +1143,42 @@
       "tag": "New Zealand’s launch industry — with its pad inside the Hawke’s Bay region.",
       "stories": [
         {
+          "date": "06 Dec 2026",
+          "headline": "UK and New Zealand Detail Liability-Sharing Rules for Satellite-Servicing and Debris-Removal Missions",
+          "brief": "<p>On <b>December 4, 2026</b>, the UK Space Agency published a summary of its nonbinding arrangement with New Zealand — first signed in October 2024 — setting out how the two states will share liability during joint in-orbit servicing and active debris-removal missions.</p>",
+          "body": [
+            "The UK Space Agency published a summary on December 4, 2026 of its non-binding arrangement with New Zealand for assigning responsibility in joint in-orbit servicing and active debris-removal missions, seeking to reduce legal and regulatory uncertainty.",
+            "The two agencies originally signed the arrangement at the International Astronautical Congress in Milan in October 2024, when Iain Cossar, Head of the New Zealand Space Agency, and Dr Paul Bate, Chief Executive of the UK Space Agency, put their names to what Bate called <q>a world-first arrangement to help ease the way for future missions that can help keep space sustainable</q>.",
+            "Under the arrangement, a mission is considered across five stages: launch, intermediary operations, transfer of the servicing object, servicing, and disposal of the client object.",
+            "At the servicing stage, states tied to the servicing and client objects may split liability equally, with cross-waivers available where appropriate, and launching states can be excluded from liability for phases in which they have no direct interest or principal involvement.",
+            "The December 4 summary leaves the detailed terms of each mission to what it calls \"Joint Mission Instruments,\" which may cover approvals, registration, insurance, liability sharing, risk controls, fault attribution, third-party claims, transparency, information exchange and confidentiality.",
+            "Coverage can extend beyond the states associated with the servicing object and the client object to those connected with their launch vehicles or an intermediary orbital transport vehicle.",
+            "The arrangement operates within the Convention on International Liability for Damage Caused by Space Objects — the Liability Convention — and is designed to sit alongside, rather than replace, the states' existing international legal obligations; liability under that convention remains a distinct question from operator licensing.",
+            "Other states have been invited to engage with the UK Space Agency and the New Zealand Space Agency to discuss becoming co-signatories.",
+            "New Zealand assesses orbital-debris, security, stability, liability and insurance risks on a case-by-case basis, and its Ministry of Business, Innovation and Employment requires payload or overseas payload permits for active debris removal and on-orbit servicing, with applicants needing consent from the object's owner and potentially an agreement with the state that registered it.",
+            "The published summary does not name any specific spacecraft operator or mission-specific Joint Mission Instrument, and it gives no launch date for a mission under the arrangement."
+          ],
+          "lens": "This is regulatory plumbing, not a rocket story, and there is no immediate action item for growers, orchardists or local businesses in Hawke's Bay. But it is not irrelevant either: Māhia Peninsula, where Rocket Lab's Launch Complex 1 sits, is in the Hawke's Bay region, and it is the physical site where New Zealand's space-launch credibility is actually tested. New Zealand's standing to host or support ever more complex missions - including the kind of in-orbit servicing and debris-removal work this arrangement is built for - depends partly on exactly this sort of liability clarity between states, since no named operator or mission has yet signed up to use the framework. The practical move for the region is modest but real: Hawke's Bay's council and regional economic development arm should keep a watching brief on New Zealand Space Agency regulatory settings - including arrangements like this one, and the permit requirements it sits alongside - so the region understands the rules before, rather than after, a servicing or debris-removal mission seeks to use a Pacific launch or support base.",
+          "sources": [
+            {
+              "l": "New Space Economy",
+              "u": "https://newspaceeconomy.ca/2026/12/04/uk-new-zealand-orbital-servicing-liability-sharing-arrangement/"
+            },
+            {
+              "l": "EconoTimes",
+              "u": "https://econotimes.com/UK-Publishes-Summary-of-UK-New-Zealand-Satellite-Servicing-Liability-Framework-1783290"
+            },
+            {
+              "l": "GOV.UK",
+              "u": "https://gov.uk/government/news/uk-and-new-zealand-agree-blueprint-for-satellite-removal-and-servicing-missions"
+            },
+            {
+              "l": "UK Pulse",
+              "u": "https://ukpulse.co.uk/news/uk-and-new-zealand-develop-space-debris-removal-arrangement"
+            }
+          ]
+        },
+        {
           "date": "04 Dec 2026",
           "headline": "Rocket Lab's Neutron Rocket Passes 1 Million Flight Simulations as Debut Slips to 2027",
           "brief": "<p>Rocket Lab says it has <b>completed 1 million flight simulations</b> for its next-generation Neutron rocket ahead of a now-delayed <b>2027 debut</b>, after engineers found a manufacturing flaw in a propellant tank. <span>The disclosure came as the company said it completed 1 million flight simulations for its Neutron rocket, whose first launch is now expected in 2027 following a propellant tank manufacturing flaw. Rocket Lab has 16 Neutron missions booked, including eight worth over $515 million signed in the third quarter, and a backlog near $3.6 billion.</span> The news landed the same week Rocket Lab's CFO filed to sell <b>140,157 shares worth about $7.6 million</b> &mdash; his fourth identical monthly sale under a June trading plan.</p>",
@@ -1446,30 +1486,6 @@
             {
               "l": "Rocket Lab Corp (Owl Around The World mission page)",
               "u": "https://rocketlabcorp.com/missions/launches/owl-around-the-world/"
-            }
-          ]
-        },
-        {
-          "date": "29 Aug 2026",
-          "headline": "Rocket Lab CFO: A Successful Neutron Test Could Flip the Company to Positive Adjusted EBITDA",
-          "brief": "Rocket Lab CFO Adam Spice says a successful test launch of the company's new Neutron rocket could move Rocket Lab into positive adjusted EBITDA territory the following quarter, even without help from its pending Iridium acquisition. <cite index=\"2-8\">Rocket Lab continues to target Neutron's delivery to the launch pad in the fourth quarter of 2026, although CEO Peter Beck has cautioned that \"the window for an end-of-year launch is narrowing.\"</cite> CEO Peter Beck, not Spice, says demand for Neutron is now so strong the company must be selective about which new missions it takes on.",
-          "body": [
-            "Rocket Lab's stock drew fresh attention after <cite index=\"2-1,2-2\">CFO Adam Spice said that a successful Neutron test launch could move the company into positive adjusted operating territory the following quarter.</cite> <cite index=\"2-5,2-6,2-7\">\"The path to positive EBITDA is very clear,\" Spice said in an interview. \"It's really getting that first Neutron launch off.\" He added that Rocket Lab should \"flip meaningfully adjusted EBITDA positive\" in the quarter following a successful test flight, independent of its Iridium acquisition.</cite>",
-            "Spice was careful to distinguish that outlook from the company's pending Iridium deal. <cite index=\"2-13,2-14\">Spice said Neutron could move Rocket Lab into positive operating territory without Iridium, but also added that the acquisition would transform its finances. \"I don't think that the investors have really, really clued into that quite yet,\" he said.</cite> <cite index=\"2-15\">The combination would effectively double Rocket Lab's size, generate hundreds of millions of dollars in free cash flow and improve margins.</cite>",
-            "On the rocket itself, <cite index=\"2-8\">Rocket Lab continues to target Neutron's delivery to the launch pad in the fourth quarter of 2026, although CEO Peter Beck has cautioned that \"the window for an end-of-year launch is narrowing.\"</cite> <cite index=\"12-10\">The reusable medium-lift rocket can carry up to 13,000 kilograms to orbit, with its nine Archimedes engines expected to generate a combined 1.45 million pounds of thrust.</cite> <cite index=\"12-11\">Neutron would expand Rocket Lab beyond Electron's small-launch market and allow it to pursue larger commercial and national-security missions.</cite>",
-            "Hardware progress continues on Neutron's reusable fairing, nicknamed Hungry Hippo. <cite index=\"2-9,2-10\">The fairing completed qualification testing in December, withstanding 275,000 pounds of force and loads exceeding projected flight levels by 25%. It arrived in Virginia in January and has since received its thermal protection, control surfaces, avionics and fluid systems.</cite> <cite index=\"2-11,2-12\">After testing, Hungry Hippo will await integration with Neutron's interstage. Beck said it will then be \"essentially finished and ready for launch.\"</cite>",
-            "Demand for Neutron already outstrips supply. <cite index=\"12-12\">The U.S. Space Force and Kepler Communications have already booked dedicated flights.</cite> <cite index=\"12-13,12-14,12-15\">Beck said demand is so strong that Rocket Lab must carefully choose which Neutron missions to accept. \"I think the market has never been so constrained,\" he said. \"Especially around Neutron, we have to be extra selective about which projects we take on and which projects we don't take on.\"</cite>",
-            "The financial update landed against a choppy few days for Rocket Lab shares. <cite index=\"2-3\">RKLB stock fell 1% on Friday, marking its fourth consecutive session of losses, but shares are still up 12% for the month.</cite> <cite index=\"29-15\">Rocket Lab stock was up 75% over the past year through Friday's close, so a modest cooldown fits a stretched tape running into a critical hardware milestone.</cite> <cite index=\"29-6\">Rocket Lab stock fell for a fourth consecutive session Friday, and Stocktwits retail sentiment flipped to bearish from bullish a week earlier.</cite> The same reporting noted other recent Rocket Lab news: <cite index=\"29-7\">Rocket Lab completed Electron's 93rd flight last week, was selected by Viasat for its Lightning-GEO anti-jam Space Force communications satellite, and joined the $981 million-ceiling NITE-STAR program.</cite>"
-          ],
-          "lens": "This story is about Rocket Lab's balance sheet and its Neutron rocket program, not about Mahia, so there is no direct jobs or launch-cadence news for Hawke's Bay here — the Neutron fairing hardware discussed in this reporting has been undergoing final assembly in Virginia, not at the Māhia pad. But the region still has a real stake in the bigger picture: Rocket Lab is the company that keeps Electron flying out of our backyard, and whether it reaches positive adjusted EBITDA — on Spice's telling, tied squarely to a clean first Neutron flight — affects how much cash and management attention the company can keep directing toward Mahia's launch complex, staffing and upgrades over time. Beck's comments about surging, supply-constrained demand for Neutron are a reminder that Rocket Lab's growth story is increasingly a US medium-lift and constellation story rather than a small-launch-from-Mahia story, so the honest move for the Bay is to keep watching rather than chase a connection that isn't there. Regional economic development bodies and the aerospace-adjacent supply chain around Mahia and Nūhaka should track Rocket Lab's financial health and Neutron's schedule as leading indicators of continued investment in the local launch site, while resisting the temptation to spin a Neutron/Virginia story into a local jobs pitch the sources don't support.",
-          "sources": [
-            {
-              "l": "Yahoo Finance",
-              "u": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-ceo-says-successful-084740613.html"
-            },
-            {
-              "l": "Yahoo Finance",
-              "u": "https://finance.yahoo.com/markets/stocks/articles/spacex-falls-3-despite-trump-132448656.html"
             }
           ]
         }
@@ -2027,6 +2043,28 @@
     }
   ],
   "headlines": [
+    {
+      "date": "05 Dec 2026",
+      "chipLabel": "Startups",
+      "headline": "Napier-Founded Re-Leased Raises $220m — NZ's Biggest-Ever Series C",
+      "byline": "Napier · the region's own proptech unicorn-in-waiting just became the face of New Zealand's AI investment story",
+      "brief": "<p>A commercial property software company that started life in Napier has pulled off the largest capital raise in New Zealand startup history. <b>Re-Leased</b>, <b>founded in Napier in 2013</b>, has secured <b>$220 million</b> in Series C funding — <b>the country's largest publicly disclosed Series C funding round</b> by a New Zealand-founded company. The round was led by New York-based growth equity firm <b>FTV Capital</b>, with existing backers also following on.</p><p>Founder and chief executive <b>Tom Wallace said the company had spent about six months looking for an investor</b>, speaking to dozens around the world, and that this was <b>Re-Leased's first large institutional funding round</b>. The deal is a mix of fresh growth capital and a secondary sale, meaning <b>early shareholders and employees who had backed the company for more than a decade would be able to realise some of the value of their holdings</b>. Re-Leased now serves nearly 2,000 property businesses in more than 20 countries, manages over 500,000 leases and tenancies, and sits behind more than $19 billion in active rent roll, with 250 staff spread across Dallas, London, Auckland, Napier and Manila.</p><p>Crucially for the Bay, Wallace was explicit that the raise doesn't mean the centre of gravity shifts away from home. He <b>said Napier remained the company's \"spiritual home\" for technology development</b>, and told reporters: <b>\"It's very cool to build a company on a global scale, but doing it from the regions of New Zealand is something that we're really proud of.\"</b> Industry reporting confirms the product and engineering work stays anchored between Auckland and Napier even as the company chases US and UK growth with its AI system, Credia.</p>",
+      "lens": "This is about as good as a Hawke's Bay tech story gets without us renaming the awards category ourselves: a genuinely global, genuinely significant capital event — the biggest Series C any New Zealand-founded company has ever landed — with its engineering heart still beating in Napier. The honest takeaway for the region is that Re-Leased is already proof of concept for the thing every regional economic strategy promises and rarely delivers: a world-scale tech employer that didn't have to relocate to Auckland or Silicon Valley to grow. What the Bay could and should do is less about intervention and more about not getting in the way — backing the pipeline that keeps feeding a company like this with local engineering and product talent, making sure council and regional development agencies treat Re-Leased's continued Napier presence as the asset it is, and using Wallace's own framing — building globally from the regions — as the recruitment pitch for every other Hawke's Bay founder who assumes they need to leave to scale. There's genuinely little else to \"do\" here beyond that: the company's growth and expansion plans, as reported, are about North America and the UK, not about asking anything new of local government — which is exactly why this is the story to headline, not spin.",
+      "sources": [
+        {
+          "l": "RNZ",
+          "u": "https://www.rnz.co.nz/news/business/2942069/re-leased-lands-220-million-capital-raise-to-expand-ai-platform"
+        },
+        {
+          "l": "NBR",
+          "u": "https://www.nbr.co.nz/deals/re-leased-raises-220m-in-nzs-largest-ever-series-c-round/"
+        },
+        {
+          "l": "IT Brief NZ",
+          "u": "https://itbrief.co.nz/story/re-leased-lands-nz-220-million-to-expand-ai-platform"
+        }
+      ]
+    },
     {
       "date": "03 Dec 2026",
       "chipLabel": "Digital Govt",
@@ -2722,20 +2760,6 @@
         {
           "l": "RNZ",
           "u": "https://www.rnz.co.nz/news/business/825550/us-demand-for-apple-industry-robotics-driving-change-at-hawke-s-bay-manufacturer"
-        }
-      ]
-    },
-    {
-      "date": "08 Oct 2026",
-      "chipLabel": "Space",
-      "headline": "Canterbury Plots New Spaceport for 100-Tonne Rockets, Up to 12 Launches a Year",
-      "byline": "National · 08 Oct 2026 · a second NZ launch site emerges — what it means for Mahia",
-      "brief": "<p>New Zealand's space ambitions just got a lot bigger — literally. RNZ has revealed that <cite index=\"1-3\">large rockets weighing up to 100 tonnes each could be launched a dozen times a year from a planned national aerospace centre near Christchurch</cite>. <cite index=\"10-3\">Tāwhaki and a French company are now working on getting capital, consents and customers from Europe to build the spaceport.</cite> That French company is SpaceDreamS — <cite index=\"10-7,10-8\">the centre hooked up with SpaceDreamS at an international aerospace congress in Sydney last year, and the French visited the spit and signed a memorandum of understanding \"to investigate the feasibility of a collaborative spaceport.\"</cite> RNZ's executive summary noted <cite index=\"10-9\">the firm had staff who used to work for French commercial launch provider Ariane Space and had \"access to European launch operators and funded programmes.\"</cite></p><p>Details remain scarce — <cite index=\"1-4\">the few details of the attempt to tap the burgeoning world of the space launch market have been released to RNZ</cite>. But the scale is striking: an executive summary describes a <cite index=\"1-5\">\"launch facility to cater for up to 100-tonne launch vehicles, with an initial consent for up to 12 launches per year.\"</cite> The same document also <cite index=\"1-8\">\"Confirmed: Land-use, consents, utilities, infrastructure, airspace, commodities, logistics, security & supporting services,\"</cite> with <cite index=\"1-7\">\"collaboration between values-aligned organisations\"</cite> listed as a guideline. That's an entirely different class of vehicle to the small Electron rockets that have made Mahia famous: <cite index=\"1-6\">this is much bigger than 13-tonne Electron rockets that go up from Mahia - Rocket Lab is working on a new Neutron rocket that would be heavier than 100 tonne and launch from the US - but just a fifth the size of what Elon Musk's SpaceX launches.</cite> RNZ also noted that <cite index=\"1-9\">experts have said the fuel type of rockets matters.</cite></p>",
-      "lens": "This is the first serious sign that New Zealand's orbital launch industry could become a two-site story instead of a Mahia monopoly — and that's worth Hawke's Bay paying close attention to, not panicking about. The Canterbury plan as reported is aimed at a heavier class of rocket, up to 100 tonnes, than Rocket Lab's Electron, and is being built around French and European capital and customers rather than the smallsat and defence-linked work that has defined Mahia's growth — so on the facts available, this looks more like a complementary new category of launch activity than a head-on rival for Hawke's Bay's existing pad. What the region should do is resist complacency: use the decade of operational experience, consenting precedent and community relationships built around the Mahia launch complex as a selling point for the next wave of space-adjacent manufacturing, servicing and workforce investment, rather than assume first-mover advantage alone will hold. If Tāwhaki does land its SpaceDreamS-led European capital and a heavy-lift customer base, Hawke's Bay's edge will increasingly rest on deepening what it already does well — frequent, reliable small-satellite launch — rather than on being the only game in town.",
-      "sources": [
-        {
-          "l": "RNZ",
-          "u": "https://rnz.co.nz/news/science-and-technology/1786736/big-rockets-could-launch-a-dozen-times-a-year-in-initial-canterbury-plan"
         }
       ]
     }
