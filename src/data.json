@@ -684,6 +684,28 @@
       "tag": "Satellites and rural broadband lifting the ceiling on what the back-country can do.",
       "stories": [
         {
+          "date": "07 Dec 2026",
+          "headline": "AT&T Asks US Regulator to Scrutinise SpaceX's $8 Billion Spectrum Deal for Starlink Mobile",
+          "brief": "<b>AT&T</b> has asked the US Federal Communications Commission to take a closer look at Starlink Mobile's reported <b>$8 billion</b> purchase of <b>546 paired 800MHz spectrum licenses</b> from Grain Management, spectrum SpaceX needs to turn Starlink Mobile into a real carrier by early 2028. The FCC has accepted the application, starting a formal review that does not guarantee approval, while AT&T argues the deal's structure — routed through spectrum holder Grain — deserves closer scrutiny before any sign-off.",
+          "body": [
+            "AT&T is urging the FCC to closely scrutinize Starlink Mobile's $8 billion spectrum purchase, questioning SpaceX's buildout plans and its deal with Grain. SpaceX wants that spectrum to turn Starlink Mobile into a real carrier by early 2028, combining its satellites with ground-based cell towers. The FCC accepted the application last month, covering 546 paired 800MHz licenses, and accepting it starts the review process, but it doesn't mean the FCC will approve the deal.",
+            "At the heart of AT&T's objection is the deal's unusual shape: T-Mobile sold this spectrum to Grain, and Grain then agreed to sell it on to SpaceX shortly after. AT&T says the high price, the short gap between the two deals, and the flexible buildout requirements raise concerns that SpaceX used Grain as a 'stalking horse.' It wants the FCC to get records of the talks between SpaceX, Grain and T-Mobile.",
+            "The licenses at stake are held through Grain affiliates NewLevel IV and Prism License Co., and reporting and the FCC notice put the count at 546 paired licenses, with the proposed access covering approximately 100% of the US population. SpaceX's Gwynne Shotwell has said the spectrum purchase and FCC approval would pave the way for Starlink Mobile to become a major US mobile carrier, and Elon Musk has described the satellites and spectrum as making Starlink a 'major mobile carrier' — though neither statement is a launch announcement.",
+            "AT&T is not alone in signalling unease. AT&T, Verizon and T-Mobile have spent months telling investors that satellite is no real threat, yet their trade group CTIA has separately warned the FCC that expanded spectrum use could carry 'real consequences for consumers.' Carriers are due to file formal oppositions with the FCC by December 8, and the CTIA warning already points to the industry's line of attack, with concern centred on a well-funded rival holding national low-band spectrum."
+          ],
+          "lens": "There is no direct Hawke's Bay angle in this filing — it is a US regulatory fight over American spectrum licences between AT&T, SpaceX and Grain, playing out at the FCC, and the sources say nothing about New Zealand specifically. The honest answer for growers, orchardists, councils or local ISPs is that there is nothing to act on here today: this is a domestic US dispute over whether a satellite operator can also become a terrestrial carrier using repurposed low-band airwaves. What is worth tracking is the direction of travel. SpaceX's ambition to turn Starlink Mobile from a satellite-texting add-on into a full ground-and-space carrier by early 2028 is the kind of structural shift that, if it clears US regulators, will shape what SpaceX can eventually offer in smaller, satellite-reliant markets like ours. For Hawke's Bay, where rural connectivity already leans on satellite solutions, the sensible move is patience rather than action: there is no spectrum fight here, no MBIE process attached to this story, and no product on offer yet. The right posture is simply to keep an eye on how the US spectrum dispute resolves over the coming months, because a greenlit, carrier-grade Starlink Mobile would eventually reshape the menu of options available to a Pōrangahau farm or a Wairoa orchard — just not from this filing, and not yet.",
+          "sources": [
+            {
+              "l": "Android Headlines",
+              "u": "https://www.androidheadlines.com/2026/12/att-fcc-starlink-mobile-8-billion-spectrum.html"
+            },
+            {
+              "l": "Shattered.io",
+              "u": "https://shattered.io/starlink-mobile-546-licenses-att-verizon-t-mobile-dec-6/"
+            }
+          ]
+        },
+        {
           "date": "07 Nov 2026",
           "headline": "One NZ's $100m Mobile Network Push This Year Included New Work in Hawke's Bay",
           "brief": "<p>One New Zealand completed <b>28 mobile network upgrades and new site builds</b> between July and September 2026, including <b>six new Rural Connectivity Group towers</b> for rural coverage, as part of a year in which the telco spent roughly <b>$100 million</b> on its mobile network — with Hawke's Bay named among the regions that received new or improved infrastructure.</p>",
