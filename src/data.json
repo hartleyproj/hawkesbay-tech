@@ -1,29 +1,17 @@
 {
   "lead": {
     "chip": "c-econ",
-    "chipLabel": "Energy Tech",
+    "chipLabel": "Space",
     "sector": "bay",
-    "date": "06 Dec 2026",
-    "headline": "Christchurch Startup's 'Liquid Electricity' Wants to Kill Off Diesel",
-    "byline": "Christchurch · 06 Dec 2026 · a diesel-replacement bet built for exactly the off-grid, high-power jobs Hawke's Bay orchards and vineyards rely on",
-    "brief": "<p><b>Ternary Energy</b>, a Christchurch startup, <span>opened a new laboratory in Christchurch this week and came out of stealth mode to show off what it calls \"liquid electricity\"</span>, an ethanol-based system that can deliver power without combustion, at half the cost of diesel. The system treats ethanol as a rechargeable energy carrier: it discharges to release electricity, and the resulting acetic acid can be taken back to where there's low-cost electricity and electrochemically recharged back to ethanol, closing the energy loop. Co-founder Aaron Marshall says \"it's super easy to transport that liquid back to where we need the power through the existing diesel infrastructure\", with compatibility with tanks, pipelines and tanker trucks rather than with the excavator in your yard.</p><p>The company has opened a new clean-tech lab, 20 staff and $30 million of investor money, pitching an ethanol-based system as a replacement for diesel in the industries batteries have never quite cracked. Its founding trio brings serious pedigree: LanzaTech founder Dr Sean Simpson, chemical engineer and Avertana founder Sean Molloy, and Professor Aaron Marshall, an electrochemist who's Principal Investigator at the MacDiarmid Institute for Advanced Materials and Nanotechnology and is based at the University of Canterbury. Chief executive Sean Molloy describes the technology as one that \"moves electricity as a liquid\", using the same alcohol found in beer and wine, which \"we can treat as a rechargeable battery\" — claiming it is \"100th the cost of conventional lithium batteries but with 10 times the energy density\".</p><p>Marshall told RNZ the real advantage is being able to ship that energy from somewhere remote, low-cost to somewhere where you don't have a grid connection, have a very energy-intensive industry and, you know, don't want to run diesel generators. \"We keep the carbon in the tank, so the same number of carbon atoms are in ethanol and in acetic acid,\" he said, after saying Ternary ultimately wants to \"kill diesel\" — \"but I think we have to be ambitious to tackle the global energy crisis\".</p>",
-    "lens": "This is squarely the kind of technology Hawke's Bay should be watching closely rather than waiting to read about elsewhere. The region runs on diesel in exactly the ways Ternary is targeting - irrigation pumps across Heretaunga Plains orchards and vineyards, generators at remote packhouses and cool stores during harvest peaks, and backup power for rural properties still rebuilding resilience after Cyclone Gabrielle exposed how fragile grid-dependent systems can be. A liquid fuel pitched to move through existing tanks, pipelines and tanker trucks, rather than requiring new charging networks, is a far more realistic fit for a spread-out horticultural region than conventional battery storage. But this is still a 20-person startup running a pilot lab, and by the company's own account the science has a credible paper trail while the proof does not arrive until field trials in 2027. The cost and energy-density claims - the 50 percent diesel saving, the 10-times energy density - are self-reported and not yet independently demonstrated at scale. The honest response for the Bay is watchful interest rather than a rush to invest: regional growers' groups and the port could reasonably flag interest in being an early off-grid test site once Ternary moves from lab to construction, but there's nothing here yet that justifies spending ratepayer or grower money ahead of real-world validation.",
+    "date": "09 Dec 2026",
+    "headline": "Rocket Lab Wins NASA Contract to Launch Space-Weather Spacecraft From Māhia",
+    "byline": "Māhia, Hawke's Bay · a NASA heliophysics mission books Rocket Lab's Electron pad for a flight scheduled no earlier than late 2027",
+    "brief": "<p>Rocket Lab has won a NASA contract <b>worth up to $36.8 million</b> to design, build, launch and operate a spacecraft for the agency's Geospace Dynamics Constellation mission, scheduled to blast off on an Electron rocket from Launch Complex 1 in Mahia no earlier than late 2027. The spacecraft is designed to study space weather and protect power grids and communication networks, and will be launched from Hawke's Bay under the deal.</p><p>The mission will fly the company's first all-electric Photon spacecraft on an Electron rocket from Hawke's Bay no earlier than late 2027. Managed by NASA's Science Mission Directorate Heliophysics Division, the mission is split into two complementary projects named Sword and Shield. Solar activity in this region drives space weather that can disrupt GPS, radio communications and power grids, as well as increase drag on satellites in low Earth orbit, and instruments on board will measure electric and magnetic fields, plasma and neutral winds to help scientists understand solar energy movement and improve space weather forecasting. Rocket Lab founder and CEO Peter Beck said: \"GDC shows that a commercial production spacecraft can deliver the precision that world-class heliophysics science demands.\"</p><p>Rocket Lab was selected by NASA earlier in 2026 to develop mission concepts during a competitive study phase before this award. The win comes just days after Rocket Lab's Electron rocket blasted off from Māhia on Friday for the company's 101st mission overall, underlining how often the Hawke's Bay pad is now flying.</p>",
+    "lens": "For Hawke's Bay, this is another sign that Māhia has moved beyond novelty status and into NASA's regular supplier list for serious science missions, not just commercial payloads. The launch is pencilled in for no earlier than late 2027, and Rocket Lab's own GDC pipeline makes clear a second, constellation-scale phase called Shield will follow later still, so this is the start of a run rather than a one-off booking. That gives the region a genuine, if modest, planning window: Council, local contractors, logistics and hospitality operators, and the education and training providers that feed the aerospace pipeline all have real lead time to position around a dated, confirmed mission rather than reacting after the fact. The honest framing is that the Bay's role remains host site and support economy — the spacecraft engineering happens at Rocket Lab's California base, not on the Hawke's Bay coast — but hosting NASA science missions on a near-monthly launch cadence is still a meaningful economic and reputational asset worth actively working for, not just watching happen.",
     "sources": [
       {
-        "l": "RNZ",
-        "u": "https://www.rnz.co.nz/news/science-and-technology/3030676/vodka-to-vinegar-kiwi-firm-s-liquid-battery-aims-to-kill-diesel"
-      },
-      {
-        "l": "RNZ Nine To Noon",
-        "u": "https://www.rnz.co.nz/national/programmes/ninetonoon"
-      },
-      {
-        "l": "B2B News NZ",
-        "u": "https://b2bnews.co.nz/news/ternary-energys-30m-liquid-electricity-bet-faces-2027-test/"
-      },
-      {
-        "l": "Newswire NZ",
-        "u": "https://newswire.co.nz/2026/12/ternary-energy-christchurch-lab-liquid-electricity-ethanol-replace-diesel/"
+        "l": "Stuff",
+        "u": "https://www.stuff.co.nz/nz-news/361068924/rocket-lab-wins-368-million-nasa-contract-space-weather-mission"
       }
     ]
   },
@@ -1543,6 +1531,33 @@
       "tag": "Robotics, AI and biotech remaking the primary sector the Bay lives on.",
       "stories": [
         {
+          "date": "09 Dec 2026",
+          "headline": "Agricultural Drone Demand 'Lifts Off' as NZ Growers Turn to Aerial Spraying, Fertilising — and Even Roof Washing",
+          "brief": "Farmers Weekly reports booming demand for Bay of Plenty agri-drone operator Mike Visser's spraying and fertilising services, with greater lift capacity opening up new work such as washing commercial building roofs — and a separate Farmers Weekly piece on drone ownership shows the same XAG technology already at work in Hawke's Bay through operator Airborne Solutions.",
+          "body": [
+            "When he kicked off his agri-drone business four years ago, Mike Visser admits he may have been slightly ahead of the curve.",
+            "His business, Agrodrone, covers Waikato-Bay of Plenty. During Farmers Weekly's visit, Visser was applying SustaiN urea fertiliser to maize on Alison Plummer's dairy farm north of Tauranga. With the fertiliser easily scooped via bucket into its hopper, the drone quickly deals to its payload, tracking its pathway across the crop which has been locked in via Google Earth mapping. It flies the mapped route automatically, with Visser overseeing loading and launch before the machine returns to wherever it left off with the end of the last load.",
+            "With the job completed in under an hour, Plummer said she could see the benefit of using the drone for the tactical, well-timed application that she would never have considered commissioning a helicopter to do.",
+            "Agrodrone is quite a departure from Visser's roots back in the Netherlands, working as a carpenter; he arrived in New Zealand with some of his parent's family already well established in the Bay of Plenty, including his uncle Japie Jordaan, owner of agri-contractor Jordaan Contracting, one of the region's largest agricultural contracting businesses. Drone technology has advanced quickly over the four years, with Visser already on his second machine, designed and built by Chinese company XAG, which specialises in agricultural drones.",
+            "\"We have seen our business expand in what we can do, to the point it includes some broadacre forestry spraying, and being capable of spraying out larger areas of problem weeds including gorse and blackberry on some of the steeper country common in the Western BoP,\" Visser said.",
+            "Greater lift capability also means that carrying detergent mixes for washing commercial and industrial building roofs is now an emerging business.",
+            "Visser said getting qualified to operate the drone has not been cheap, taking over a year and $20,000 of investment.",
+            "From cleaning high-rise buildings to spraying an awkwardly small parcel of land, drones are making their mark in urban and rural landscapes.",
+            "The technology is not confined to Waikato-Bay of Plenty. A separate Farmers Weekly report on drone ownership found that Hawke's Bay-based Airborne Solutions owner Scotty Horgan noticed that XAG drones could be adapted for New Zealand use by changing the droplet size. That report put the cost of a full drone kit at up to $100,000, noting that could be worth it for larger farms, while drone operator Alex Owen-Cooper said drones are becoming increasingly competitive with helicopters for some spraying and spreading work, with lower exposure to fuel costs. On the ownership-versus-contracting question, one operator, Hartree, said a 500-hectare farm with many small jobs throughout the year could make ownership work well, particularly when farmers want to apply products when conditions are right rather than waiting for a contractor, while for farms under 300ha or those with infrequent spraying requirements, contracting is the more logical option."
+          ],
+          "lens": "This story isn't really about Hawke's Bay — it's a Waikato-Bay of Plenty dairy and maize story about Mike Visser's Agrodrone operation — and it would be wrong to force a local angle onto it that isn't there. But the sources themselves show the Bay is not watching this trend from the outside: Hawke's Bay already has its own operator, Airborne Solutions' Scotty Horgan, running the same XAG agricultural drones that Visser uses, adapted for New Zealand conditions by changing droplet size. That matters because Hawke's Bay's orchards and vineyards contain exactly the small, steep or awkwardly shaped blocks these machines are suited to, and the technology is reportedly closing the cost gap with helicopters on some jobs. The practical decision for local growers isn't whether to 'discover' drones — Horgan's business already proves the kit works here — but whether to own or contract. On the numbers reported, a roughly 500-hectare property with frequent, time-critical jobs might justify buying the roughly $100,000 kit outright, while anyone under about 300 hectares, or with only occasional spray or fertiliser needs, is better served hiring a contractor. For most Hawke's Bay orchard and vineyard blocks, that points squarely towards contracting rather than ownership for now — a cheap, low-risk way to test whether drone spraying beats existing aerial and ground application costs before committing capital.",
+          "sources": [
+            {
+              "l": "Farmers Weekly — Agricultural drone demand lifts off",
+              "u": "https://www.farmersweekly.co.nz/technology/agricultural-drones-gain-traction-on-new-zealand-farms/"
+            },
+            {
+              "l": "Farmers Weekly — An up, down and sideways look at drone ownership",
+              "u": "https://www.farmersweekly.co.nz/technology/an-up-down-and-sideways-look-at-drone-ownership/"
+            }
+          ]
+        },
+        {
           "date": "05 Dec 2026",
           "headline": "NZ Agritech Startup Paddock Launches Commission-Free Livestock Trading App",
           "brief": "<p>New Zealand agritech startup <b>Paddock</b> has launched a digital marketplace letting farmers buy and sell sheep, cattle and deer directly, free of transaction commissions until <b>March 1, 2027</b>. Co-founded by South Canterbury farmers Sam Innes and Kim Savage, the platform is live nationwide with an initial commercial focus on the South Island, and had already signed up more than 100 people, 20 listings and four completed sales within days of launch.</p>",
@@ -1806,27 +1821,6 @@
               "u": "https://www.rnz.co.nz/news/country/597616/ai-and-robots-help-hawke-s-bay-apple-exporter-double-processing-capacity"
             }
           ]
-        },
-        {
-          "date": "19 Jul 2026",
-          "headline": "Halter's cattle collars now talk to satellites — and that changes hill-country farming",
-          "brief": "<p>Halter's solar-powered smart collars can now connect <b>direct-to-satellite</b> via Starlink, through One NZ — a <b>world first for virtual fencing</b> — opening the technology to an estimated <b>20%+</b> more of New Zealand's beef farms in remote country. It caps a big year: a <b>NZ$377m</b> Series E raise, led by Founders Fund, to fund global expansion.</p>",
-          "body": [
-            "Halter, the New Zealand agritech company whose solar-powered collars let farmers herd and virtually fence cattle from a phone, has removed the one thing that limited where it could work: connectivity. Its collars can now connect direct-to-satellite via Starlink, through One NZ — which Halter says makes it the first company in the world to offer virtual fencing via satellite.",
-            "Until now the system needed farm radio towers to reach the collars; Northburn Station in Central Otago, running cattle and merino sheep across 13,000 hectares of high country, would have needed about 25 of them for full coverage. Beaming the link off satellites instead opens the technology to an estimated 20 percent or more of New Zealand's beef farms in remote, broken terrain, and makes Halter the country's largest non-mobile Starlink-connected device provider. \"It's not every day you're helping cows connect to satellites in space,\" said One NZ chief executive Jason Paris.",
-            "It caps a landmark year for the company, which in March 2026 raised <b>NZ$377 million</b> in a Series E led by US venture firm Founders Fund — a raise reported at a valuation of around NZ$3.4 billion. Halter already runs collars across New Zealand, Australia and the United States, has passed one million collars sold and 2,000-plus farmers, and is now pushing into the United Kingdom, Ireland and South America. For hill-country farming — long the hardest place to deploy precision tools — satellite is a genuine step change in how stock can be managed, moved and monitored."
-          ],
-          "lens": "Much of the Bay's sheep-and-beef country is exactly the steep, poorly-connected land that couldn't run collars before. Satellite connectivity puts virtual fencing, stock tracking and pasture data within reach of Central Hawke's Bay and the coastal stations — the sort of hill blocks precision farming has always skipped. The concrete opportunity for the region is adoption rather than invention: station owners can now trial virtual fencing without building tower networks, rural contractors and vets could add collar setup and stock-data services, and Gabrielle-damaged fencing lines become less of a barrier to running cattle on broken country.",
-          "sources": [
-            {
-              "l": "RNZ",
-              "u": "https://www.rnz.co.nz/news/business/593669/new-direct-to-satellite-technology-launched-to-help-farmers-manage-cattle-from-above"
-            },
-            {
-              "l": "Rural News",
-              "u": "https://www.ruralnewsgroup.co.nz/rural-news/rural-agribusiness/halter-377m-funding-global-expansion"
-            }
-          ]
         }
       ]
     },
@@ -2087,6 +2081,32 @@
     }
   ],
   "headlines": [
+    {
+      "date": "06 Dec 2026",
+      "chipLabel": "Energy Tech",
+      "headline": "Christchurch Startup's 'Liquid Electricity' Wants to Kill Off Diesel",
+      "byline": "Christchurch · 06 Dec 2026 · a diesel-replacement bet built for exactly the off-grid, high-power jobs Hawke's Bay orchards and vineyards rely on",
+      "brief": "<p><b>Ternary Energy</b>, a Christchurch startup, <span>opened a new laboratory in Christchurch this week and came out of stealth mode to show off what it calls \"liquid electricity\"</span>, an ethanol-based system that can deliver power without combustion, at half the cost of diesel. The system treats ethanol as a rechargeable energy carrier: it discharges to release electricity, and the resulting acetic acid can be taken back to where there's low-cost electricity and electrochemically recharged back to ethanol, closing the energy loop. Co-founder Aaron Marshall says \"it's super easy to transport that liquid back to where we need the power through the existing diesel infrastructure\", with compatibility with tanks, pipelines and tanker trucks rather than with the excavator in your yard.</p><p>The company has opened a new clean-tech lab, 20 staff and $30 million of investor money, pitching an ethanol-based system as a replacement for diesel in the industries batteries have never quite cracked. Its founding trio brings serious pedigree: LanzaTech founder Dr Sean Simpson, chemical engineer and Avertana founder Sean Molloy, and Professor Aaron Marshall, an electrochemist who's Principal Investigator at the MacDiarmid Institute for Advanced Materials and Nanotechnology and is based at the University of Canterbury. Chief executive Sean Molloy describes the technology as one that \"moves electricity as a liquid\", using the same alcohol found in beer and wine, which \"we can treat as a rechargeable battery\" — claiming it is \"100th the cost of conventional lithium batteries but with 10 times the energy density\".</p><p>Marshall told RNZ the real advantage is being able to ship that energy from somewhere remote, low-cost to somewhere where you don't have a grid connection, have a very energy-intensive industry and, you know, don't want to run diesel generators. \"We keep the carbon in the tank, so the same number of carbon atoms are in ethanol and in acetic acid,\" he said, after saying Ternary ultimately wants to \"kill diesel\" — \"but I think we have to be ambitious to tackle the global energy crisis\".</p>",
+      "lens": "This is squarely the kind of technology Hawke's Bay should be watching closely rather than waiting to read about elsewhere. The region runs on diesel in exactly the ways Ternary is targeting - irrigation pumps across Heretaunga Plains orchards and vineyards, generators at remote packhouses and cool stores during harvest peaks, and backup power for rural properties still rebuilding resilience after Cyclone Gabrielle exposed how fragile grid-dependent systems can be. A liquid fuel pitched to move through existing tanks, pipelines and tanker trucks, rather than requiring new charging networks, is a far more realistic fit for a spread-out horticultural region than conventional battery storage. But this is still a 20-person startup running a pilot lab, and by the company's own account the science has a credible paper trail while the proof does not arrive until field trials in 2027. The cost and energy-density claims - the 50 percent diesel saving, the 10-times energy density - are self-reported and not yet independently demonstrated at scale. The honest response for the Bay is watchful interest rather than a rush to invest: regional growers' groups and the port could reasonably flag interest in being an early off-grid test site once Ternary moves from lab to construction, but there's nothing here yet that justifies spending ratepayer or grower money ahead of real-world validation.",
+      "sources": [
+        {
+          "l": "RNZ",
+          "u": "https://www.rnz.co.nz/news/science-and-technology/3030676/vodka-to-vinegar-kiwi-firm-s-liquid-battery-aims-to-kill-diesel"
+        },
+        {
+          "l": "RNZ Nine To Noon",
+          "u": "https://www.rnz.co.nz/national/programmes/ninetonoon"
+        },
+        {
+          "l": "B2B News NZ",
+          "u": "https://b2bnews.co.nz/news/ternary-energys-30m-liquid-electricity-bet-faces-2027-test/"
+        },
+        {
+          "l": "Newswire NZ",
+          "u": "https://newswire.co.nz/2026/12/ternary-energy-christchurch-lab-liquid-electricity-ethanol-replace-diesel/"
+        }
+      ]
+    },
     {
       "date": "05 Dec 2026",
       "chipLabel": "Startups",
@@ -2778,32 +2798,6 @@
         {
           "l": "RNZ",
           "u": "https://www.rnz.co.nz/news/science-and-technology/1658875/south-island-spaceport-for-european-rocket-launches-found-to-be-feasible"
-        }
-      ]
-    },
-    {
-      "date": "09 Oct 2026",
-      "chipLabel": "AgriTech",
-      "headline": "NZ Farming's $15 Billion AI Gap — And Why Hawke's Bay Is Already Closing It",
-      "byline": "National research, 8 Oct 2026 · what it means for the Bay's orchards and packhouses",
-      "brief": "<p>New research has put a number on a gap in New Zealand's best-performing productivity sector. <b><cite index=\"1-3\">Primary industry workers produce 72% more per hour than they did in 1996</cite></b>, a record most of the economy can only envy. But on the next technology wave the sector is behind: <cite index=\"1-2\">AWS research reported by RNZ puts AI adoption across agriculture, forestry and fishing just under 40 percent, against 50 percent nationally, with most adopters stuck at the most basic stage</cite>. <cite index=\"1-4\">MPI warns a $15 billion prize could end up offshore</cite> if the gap isn't closed.</p><p>The payback for those who do adopt is already visible. <cite index=\"29-4\">AgriTechNZ chief executive Brendan O'Connell says AI \"has stopped being a future promise\" for farmers</cite>, and <cite index=\"29-3\">NZ Herald reporting cited in the research shows why: the average Halter farmer saves 27 to 28 hours a week, spray drones finish in an hour what took six hours by tractor on hill country, and Ballance's SpreadWise uses computer vision to map where fertiliser should not go</cite>.</p><p>Hawke's Bay already looks like the adoption story the rest of the sector is missing. <cite index=\"10-5\">A Hawke's Bay apple exporter has seen a doubling in what it can process due to artificial intelligence and robotics in his packhouse</cite>. <cite index=\"10-8\">The family owned business has been exporting apples for over 100 years, and fourth generation grower Cameron Taylor told RNZ a lot has changed since then, as these days the entire packing process is fully automated</cite>, now <cite index=\"10-7\">processing 12,000 to 14,000 cartons of apples a day, which is about 3000 apples a minute</cite>. Taylor says automation runs in the family: <cite index=\"10-10\">\"Grandad was the first to have hydraulics on a tractor in New Zealand so I think automation and all that is in our DNA\"</cite>. <cite index=\"10-12,10-13\">After Cyclone Gabrielle destroyed the packhouse in 2023, the family rebuilt the operation and upgraded many of the machines, resulting in the doubling of how many tonnes of apples can be processed, with AI a key tool in checking for blemishes</cite> — <cite index=\"10-14\">each apple is photographed about 500 times before it leaves the site, by an AI machine called 'Spectrim'</cite>, which <cite index=\"10-15\">can detect splits, stem punctures and black spot</cite>. Nearby, <cite index=\"19-2\">a surge in global demand for robotics and AI from the apple industry is driving big changes for a Hawke's Bay robot manufacturer</cite>, with <cite index=\"19-4\">Hawk Technology making the robots in Hastings, then shipping the machines to the US where apple packhouses in Washington DC are lining up to get them</cite>. <cite index=\"19-6\">The first 50 Gen 5 Apple Packers had been installed, with another 250 on order</cite>.</p>",
-      "lens": "The national data says agriculture is productivity's star performer but AI's laggard, with MPI warning a $15 billion prize could drift offshore — yet the two concrete New Zealand case studies cited in that very debate are both from Hawke's Bay: Taylor Corp's Napier packhouse and Hawk Technology's Hastings factory. That's not a coincidence Hawke's Bay should waste: the region already has working, exportable proof that AI and robotics can double throughput, and a local manufacturer good enough that packhouses on the other side of the Pacific are queuing for its machines. The honest move isn't to chase a flashy new initiative; it's to make sure every other grower, winery and packhouse in the Bay — not just the biggest exporters — gets exposure to what Taylor Corp and Hawk Technology have already proven on their own doorstep, and to make noise nationally about the fact that a serious part of the answer to MPI's $15 billion worry is already being built, right now, in Napier and Hastings.",
-      "sources": [
-        {
-          "l": "B2B News NZ",
-          "u": "https://b2bnews.co.nz/news/aws-nz-farm-ai-adoption-under-40-percent-vs-50-percent-nationally/"
-        },
-        {
-          "l": "RNZ",
-          "u": "https://www.rnz.co.nz/news/business/1787388/agriculture-industry-slow-to-take-up-new-ai-tech"
-        },
-        {
-          "l": "RNZ",
-          "u": "https://www.rnz.co.nz/news/country/597616/ai-and-robots-help-hawke-s-bay-apple-exporter-double-processing-capacity"
-        },
-        {
-          "l": "RNZ",
-          "u": "https://www.rnz.co.nz/news/business/825550/us-demand-for-apple-industry-robotics-driving-change-at-hawke-s-bay-manufacturer"
         }
       ]
     }
