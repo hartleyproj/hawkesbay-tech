@@ -24,6 +24,28 @@
       "tag": "The AI wave — and where a hands-on region can leap ahead of the dabblers.",
       "stories": [
         {
+          "date": "10 Dec 2026",
+          "headline": "John Deere Buys Orchard AI's Vision Cameras — a Sign of Where Orchard Tech Is Heading",
+          "brief": "<b>John Deere</b> has acquired <b>Orchard Robotics</b>, which operates as <b>Orchard AI</b>, a San Francisco-based agriculture technology company that develops crop intelligence solutions for high-value crop growers. Orchard AI builds vision camera systems about the size of a tissue box that mount atop any farm vehicle, using onboard computer vision to count fruit and spot disease.",
+          "body": [
+            "John Deere has announced the acquisition of Orchard Robotics, which operates as Orchard AI, a San Francisco-based agriculture technology company that develops crop intelligence solutions for high-value crop growers. Orchard AI builds vision camera systems about the size of a tissue box that mount atop any farm vehicle, and Deere's Orchard AI uses onboard computer vision to count fruit, spot disease and help farmers manage orchards more efficiently.",
+            "The technology is built on purpose-made computer vision rather than the generative AI systems making headlines elsewhere: generative AI agents, which can create text, images, video, audio and code, might make headlines, but physical AI systems are revolutionizing agriculture. Charlie Wu, founder and CEO of Orchard AI, explained that the AI models that run on board the camera system are fast, capable, purpose-built computer vision models, adding that these aren't like LLM-type large language models, which are slower to run onboard the camera's computer. To teach an AI to count apples, Orchard AI engineers review pictures of trees and draw circles around each fruit.",
+            "For John Deere, the deal strengthens its ability to help growers make more informed decisions throughout the growing season by combining Orchard AI's detailed, plant-level crop insights with its own expertise in precision agriculture, equipment and farm technology. John Deere aims to expand Orchard AI's capability across many different crops and farm tasks; as one example, disease pressure mapped with AI can trigger a variable-rate prescription that's sent to a sprayer, according to Tim Marquis, director of farm systems innovation at John Deere.",
+            "Tyler Klick of Redwood Empire Vineyard Management was an early user of Orchard AI's technology, using its crop scans to gain greater visibility into vineyard conditions, saying what impressed him most about Charlie and the Orchard AI team was their ability to listen to what growers need and put it into action. Justin Rose, President of John Deere's Worldwide Agriculture & Turf Division, Small Ag & Turf, said the company was excited to welcome the Orchard AI team and help accelerate the value they are already creating for growers, adding that Deere wants to preserve those strengths while bringing its scale and capabilities to help Orchard AI reach more growers, solve real challenges in agriculture, and help customers make the most of their resources."
+          ],
+          "lens": "Hawke's Bay's orchard and vineyard operators already run on-the-ground AI vision gear — packhouse grading cameras, robotic weeders, locally built sensor systems — so a John Deere-scale move into vehicle-mounted crop-vision cameras sits squarely in the Bay's lane, even though neither source reports Orchard AI or John Deere operating here. The honest read is that this is a signal, not a local event: it shows the world's biggest ag-equipment maker betting on purpose-built computer vision, not the generative AI dominating headlines elsewhere, to count fruit and spot disease, and on wiring that data straight into equipment like sprayers through automated prescriptions. That is exactly the kind of tool that could suit the Bay's orchard and vineyard blocks. What the region could do is watch how Deere rolls this out through its dealer network and ask early whether it, or something like it, reaches New Zealand distributors. What it should do now is keep backing the homegrown alternative already under construction here: growers, packhouses and council-linked innovation groups should treat this acquisition as evidence that crop-scouting AI is moving from startup curiosity to core farm equipment, and use that case to invest in, buy from, or partner with Hawke's Bay's own vision-and-sensor builders rather than wait for an overseas giant to decide when the Bay gets access to its tools.",
+          "sources": [
+            {
+              "l": "Farm Progress",
+              "u": "https://www.farmprogress.com/technology/inside-the-ai-vision-tech-reshaping-farming"
+            },
+            {
+              "l": "GamesBeat",
+              "u": "https://gamesbeat.com/john-deere-acquires-orchard-robotics-to-move-deeper-into-ai-agriculture/"
+            }
+          ]
+        },
+        {
           "date": "28 Nov 2026",
           "headline": "More Than Half of NZ Businesses Now Using AI, Survey Finds — Most Report Productivity Gains, But Some Experts Push Back",
           "brief": "<p>A new government survey shows <b>52%</b> of New Zealand businesses are using AI, with a further <b>18%</b> planning to, and most current users reporting real operational and productivity benefits. Small businesses can tap MBIE's free responsible AI guidance and a co-funded AI Advisory Pilot, delivered through the Regional Business Partner Network, which has since been expanded to support up to 150 firms.</p>",
@@ -328,25 +350,6 @@
               "u": "https://www.1news.co.nz/2026/09/18/meet-the-robot-serving-up-chips-in-less-than-three-minutes/"
             }
           ]
-        },
-        {
-          "date": "20 Aug 2026",
-          "headline": "619 participants, including 60 rangatahi, build 'AI for good' projects in nationwide challenge heading to Wellington summit",
-          "brief": "<p>A nationwide push to get young New Zealanders building practical AI tools has drawn <b>619 participants</b>, including <b>60 rangatahi</b>, working alongside <b>114 mentors</b> and <b>41 industry judges</b>. Nine venue-winning teams now go through to national judging, with four finalists set to pitch at the Aotearoa AI Summit at Tākina, Wellington, on 8–9 September for the 2026 TAIAO Prize.</p>",
-          "body": [
-            "Tech New Zealand's newsletter reports that <cite></cite> from Dunedin to Auckland, 619 participants, including 60 rangatahi, alongside 114 mentors and 41 industry judges joined forces to build AI for good.",
-            "<cite></cite> Over two days, teams developed practical AI solutions for challenges including food insecurity, digital accessibility, education, employment and kaitiakitanga.",
-            "<cite></cite> The nine venue-winning teams now progress to national judging, with four finalists set to pitch at the Aotearoa AI Summit at Tākina, Wellington, on 8–9 September, and the Summit audience will vote for the 2026 TAIAO Prize winner.",
-            "The same newsletter round-up covers other current Tech New Zealand activity. It notes that its Digital Trust Hui Taumata 2026 brought together leaders from government, industry and communities to explore a shared goal of universal trust, with speakers highlighting the need for people-first digital identity, open and interoperable systems, and governance reflecting community needs, and practical use cases discussed from age verification and payments to employment and public services.",
-            "Tech New Zealand also used the update to launch a new national community, Quantum & Photonics New Zealand, describing it as bringing together the people and organisations shaping Aotearoa New Zealand's next generation of advanced technologies, alongside news that DataCentres New Zealand has launched an industry-led strategy for the data centre and AI infrastructure the country needs for productivity, resilience and future growth. It also flagged that ShadowTech26 was continuing that week, giving more than 1,500 students across nine locations a first-hand look at technology careers through Tech Women's programme connecting Year 9–11 students with technology workplaces."
-          ],
-          "lens": "This is a genuinely national story rather than a Hawke's Bay one — the newsletter names venues only as running 'from Dunedin to Auckland', with no mention of a Hawke's Bay leg, so it would be dishonest to claim direct local involvement this time. What it does hand the Bay is a template and a deadline: a youth-facing, mentor-heavy AI challenge that pairs rangatahi with industry judges to solve real problems like food insecurity and education — exactly the kind of framing that could suit a region with a strong horticulture and growing sector and a polytechnic like EIT already teaching technology. The concrete, low-risk move for the region is to start asking Tech New Zealand directly what it would take to host or feed a venue into a future round, and for local firms with any AI capability to ask about joining the mentor or judging pool rather than only reading about other regions doing it after the fact. Sending even a small watching brief to the Aotearoa AI Summit in Wellington on 8–9 September, where the TAIAO Prize finalists pitch, would let Hawke's Bay people see firsthand what a winning 'AI for good' project actually looks like before the region decides whether — and how — to try to bring any version of the model home.",
-          "sources": [
-            {
-              "l": "Tech New Zealand",
-              "u": "https://technewzealand.org.nz/2026/08/17/ai-for-good-digital-infrastructure-and-talent/"
-            }
-          ]
         }
       ]
     },
@@ -357,6 +360,34 @@
       "chip": "c-solar",
       "tag": "The renewable boom — and why the sunny, storm-hit Bay has more at stake than most.",
       "stories": [
+        {
+          "date": "10 Dec 2026",
+          "headline": "NZ's Renewable Electricity Share Hits Record 96.6% as Solar Generation Jumps 76% in a Single Quarter",
+          "brief": "<p>MBIE reported on 10 December 2026 that <span><b>renewable sources generated a record 96.6% of New Zealand's electricity in the September 2026 quarter</b></span>, supported by strong hydro inflows and new wind and solar generation capacity. Wind generation increased <b>22%</b> and solar generation increased <b>76%</b> compared with the same quarter last year, with both reaching record levels, while total renewable generation hit a record <b>11,840 GWh</b> — the fourth consecutive quarter above 90% renewable.</p>",
+          "body": [
+            "The Ministry of Business, Innovation and Employment announced on 10 December 2026 that renewable sources generated a record 96.6% of New Zealand's electricity in the September 2026 quarter, supported by strong hydro inflows and new wind and solar generation capacity, MBIE Domains Manager Amapola Generosa said.",
+            "Generosa said this was made possible by strong inflows and above average storage levels in the hydro lakes, along with record quarterly generation for geothermal, wind, and solar. Wind generation increased 22% and solar generation increased 76% compared with the same quarter last year, with both reaching record levels. She noted the September quarter marks the fourth quarter in a row where renewable sources supplied over 90% of New Zealand's electricity.",
+            "The quarter produced a record 11,840 GWh of renewable electricity generation. Within that total, geothermal generation hit a record 2,704 GWh for the quarter, wind generation reached a record 1,218 GWh, and solar generation reached a record 382 GWh.",
+            "Coal generation also fell 59% to its lowest level for a September quarter since 1995, at 119 GWh, while gas generation fell to its lowest level for a September quarter since 1975, at 292 GWh. As a result, emissions from electricity generation fell 54%, to their lowest level for a September quarter on record at 323 kt CO2-e.",
+            "Electricity consumption also reached a record high this quarter, with a new record peak demand set in August 2026, and total electricity consumption the highest on record at 11,183 GWh.",
+            "The quarterly solar record comes on top of a rapidly expanding national base: as of the end of June 2026, New Zealand had 1,000 MW of solar power installations, not including those directly connected to the transmission grid, according to Wikipedia's tracking of the sector."
+          ],
+          "lens": "This is a national statistics release, and it's honest to say plainly that it contains no Hawke's Bay-specific numbers at all — MBIE's quarterly data isn't broken down by region, so nothing here can be claimed as a local result. But the region does have a real, verifiable stake in the trend. Hawke's Bay currently has no commercial-sized solar farms of its own, but that is set to change: Helios Energy has secured consent for a $150 million, roughly 204,400-panel solar farm at Ongaonga in Central Hawke's Bay, expected to generate enough electricity for about 29,000 homes a year, and it is the fourth solar farm in the wider region to receive consent. Hawke's Bay Airport, for its part, announced plans back in September 2020 for a 10 MW solar farm on unused airport land — but as of late 2025 it still had not lodged a resource consent application, a reminder that local projects can sit on the shelf long after national momentum builds. The honest regional takeaway from this report is therefore about timing and follow-through rather than a finished story: the national numbers show solar's economics and grid share are moving fast, which strengthens the case for Central Hawke's Bay's already-consented Ongaonga developments to actually reach construction and for stalled proposals like the airport's to be pushed through consenting rather than left announced-but-unbuilt. Councils and landowners weighing solar should treat the record national quarter as evidence the sector is maturing quickly — and as a prompt to ask why some locally announced projects have taken years longer to advance than the national curve would suggest.",
+          "sources": [
+            {
+              "l": "MBIE",
+              "u": "https://www.mbie.govt.nz/about/news/renewable-electricity-share-hits-record-high"
+            },
+            {
+              "l": "Wikipedia",
+              "u": "https://en.wikipedia.org/wiki/Solar_power_in_New_Zealand"
+            },
+            {
+              "l": "NZ Herald",
+              "u": "https://www.nzherald.co.nz/hawkes-bay-today/news/helios-energys-150-million-solar-farm-approved-for-hawkes-bay/6GY2JBNVU5AZNLMBRCFRWIMH5Q/"
+            }
+          ]
+        },
         {
           "date": "04 Dec 2026",
           "headline": "Hawke's Bay Ranks Fifth in NZ for Household Solar, But 94% of Homes Still Have None",
@@ -635,32 +666,6 @@
               "u": "https://www.nzherald.co.nz/hawkes-bay-today/news/central-hawkes-bay-50-million-utility-scale-solar-farm-to-be-built-on-the-ruataniwha-plains/GIWP3KP5QZDSPOS7JLAIC5AMSU/"
             }
           ]
-        },
-        {
-          "date": "20 Aug 2026",
-          "headline": "Government moves to slash solar consent times from three months to six days",
-          "brief": "<p>New Zealand's government has announced plans to simplify residential and small-to-medium scale solar approvals, cutting typical waiting times from <b>three months to six days</b> and costs from <b>NZ$640 to NZ$200</b>, according to Ministers Seymour and Brown. The move advances recommendations from a Ministry for Regulation sector review, which has also recommended legalising plug-in solar systems.</p>",
-          "body": [
-            "New Zealand's government has announced plans to simplify residential and small-to-medium scale solar approvals, pledging to cut waiting times from three months to six days and costs from NZ$640 to NZ$200, according to Ministers Seymour and Brown. The announcement advances the recommendations of the Ministry for Regulation's sector review report to simplify the installation of residential and small to medium scale solar panels, with the stated goal of making New Zealand the country where this process is simplest among developed economies.",
-            "The underlying review was ordered by the government, which described the existing approvals process as a \"red tape nightmare\" that can delay approvals for months, and set out to make New Zealand the \"simplest developed country for solar deployment\" by addressing barriers that currently require up to eight layers of sign-off and five separate site visits from four different entities before small-scale systems can be switched on. Regulation Minister David Seymour pointed to Victoria, Australia, as a potential model, where standard installations require just one layer of sign-off and can be approved within 24 hours, with installers managing the entire process and licensed electrical inspectors carrying out remote inspections using photographs unless non-compliance is identified. \"During installation, the installer often cannot turn off or reconnect the fuse, update the meter, or carry out the required independent electrical inspection,\" Seymour said. \"These tasks must be done by other entities, requiring additional site visits.\" Analysis by the Energy Efficiency and Conservation Authority cited in the review shows most New Zealand households could save more than NZ$1,000 annually on power bills by installing solar, with a typical small-to-medium system costing between NZ$8,500 and NZ$11,500 and paying for itself over about ten years. The push comes as New Zealand's distributed solar capacity increased 44% in 2025, with a record 258MW installed last year, according to data from Electricity Authority Te Mana Hiko.",
-            "As part of the same review, the Ministry for Regulation has also recommended legalising plug-in solar, alongside approving installations under 10kW by the next working day and allowing accredited installers to sign off installations under 100kW without an inspection. The report found that while demand for residential and business solar systems is increasing, prospective buyers face a time-consuming and frustrating customer journey due to the fragmented nature of existing regulations, and it suggests a series of changes to remove unnecessary barriers, reduce delays, speed up approvals and remove disproportionate requirements. \"The report recommends legalizing plug-in solar because there was no good reason for preventing Kiwis using it,\" Seymour said. \"Plug-in systems can be used by renters and people living in apartments who can't access traditional rooftop solar. If they're good enough for Germany and the UK, they're good enough for us.\" Energy Minister Simeon Brown welcomed the proposals, saying \"New Zealanders want more control over their power bills and want to harness the power of the sun,\" and that the changes \"will help give power back to the people by making solar uptake cheaper and faster.\"",
-            "On the numbers, once all the recommendations are implemented, the approval cost for a residential installation would fall from about NZ$640 over three months to NZ$200 over six days. For small-to-medium scale installations, such as panels installed on a farm milking shed, the cost would fall from up to NZ$11,000 over six months to NZ$1,300 over one month. The government also plans to shorten the processing times lines companies take to approve solar requests, with a standard residential request cut from ten working days to next-day processing. The Ministry estimates the recommendations could deliver net benefits of between NZ$28 million and NZ$50 million over ten years, through lower compliance costs, reduced delays and the use of plug-in solar."
-          ],
-          "lens": "This is a national process reform, not a local plant or investment, so there's no ribbon-cutting for Hawke's Bay here — but the practical effect lands directly on every Bay household, orchard, winery and small business weighing up rooftop or on-farm solar. If consent really does drop from three months and $640 to six days and $200, and lines companies start approving standard residential requests the next working day, that removes one of the biggest deterrents to going solar. The milking-shed example the Ministry itself uses — small-to-medium installations dropping from up to $11,000 and six months to $1,300 and one month — speaks directly to Hawke's Bay's orchards and wineries, many of which run exactly this kind of high daytime power draw for irrigation pumps, cool stores and processing sheds. The region could simply wait for the rules to filter through nationally; what it should do is get ahead of them. Local councils have limited ability to change electricity-network or building-consent rules themselves, since those sit with central government and lines companies, but they can make sure their own permitted-activity and building-consent processes aren't adding extra friction on top of the national reform once it lands. Local electricians and solar installers should also prepare for a possible jump in enquiries once the cost and wait-time barriers fall — and if plug-in solar is eventually legalised, that opens a cheaper entry point for the Bay's renters and apartment dwellers who currently have no realistic access to solar at all.",
-          "sources": [
-            {
-              "l": "energynews.pro",
-              "u": "https://energynews.pro/en/new-zealand-cuts-solar-installation-approval-times-from-3-months-to-6-days"
-            },
-            {
-              "l": "PV Tech",
-              "u": "https://www.pv-tech.org/new-zealand-launches-sector-review-to-streamline-residential-solar-approvals/"
-            },
-            {
-              "l": "Solar Now (pv magazine India)",
-              "u": "https://now.solar/2026/08/05/new-zealand-looks-to-legalize-plug-in-solar-pv-magazine-india/"
-            }
-          ]
         }
       ]
     },
@@ -873,6 +878,36 @@
       "chip": "c-cloud",
       "tag": "The digital plumbing — and the power crunch that makes regional energy strategic.",
       "stories": [
+        {
+          "date": "10 Dec 2026",
+          "headline": "Datagrid Pays Its Own Way Onto the Grid: Southland AI Campus Locks In 350MW Substation Deal With Transpower",
+          "brief": "<p>Southland AI data centre developer Datagrid has signed a development agreement with Transpower to build a new substation at Makarewa, securing <b>350MW</b> of power for its planned <b>300MW</b> AI data centre campus. Datagrid already covered the cost of the substation's major equipment — four high-voltage transformers that could cost <b>more than US$10 million each</b> — under a pre-purchase deal signed in July 2026.</p>",
+          "body": [
+            "On 8 December, Southland AI data centre developer Datagrid signed a development agreement with national grid operator Transpower to build a new substation connecting its planned data centre campus at Makarewa, near Invercargill, to the national power grid. Under the agreement Datagrid will secure 350MW of power from the substation, which will have a design capacity of 360MVA under N-1 redundancy, to serve a campus with about 300MW of IT load.",
+            "Datagrid founder and chief executive Remi Galasso was blunt about the stakes: \"Power is the single most important ingredient of a data centre,\" he said, adding that the agreement gives the campus \"the redundancy our future customers expect.\" The company had already covered the cost of the substation's major equipment — four high-voltage transformers built by Egypt's Elsewedy Electric that could cost more than US$10 million each — under a pre-purchase agreement signed in July 2026, with global data centre demand having made such transformers hard to source. The four 120MVA transformers will come online progressively as the campus grows, with the finished asset owned and operated by Transpower.",
+            "Transpower is now undertaking design work, with construction on site expected to begin in early 2027 and the full substation expected to be completed in 2028. Transpower will own and operate the 220/33kV substation, which will sit on the data centre site and connect to the existing Invercargill–North Makarewa transmission line. HEB Construction has been tapped to carry out site preparation, access road works, earthworks and substation platform foundations. Datagrid received approval to develop the campus in March, when Southland District Council granted land-use consent for the data centre and substation, on a 78,000 sqm (840,000 sq ft) plot. Datagrid's announcement did not disclose the cost of the new connection works, and it gave no date for when the campus itself would begin operating.",
+            "Datagrid describes Makarewa as a renewable-powered AI platform, noting the campus will draw on New Zealand's largely renewable electricity system, with South Island grid-connected generation sourced entirely from renewable energy. Independent power producer Mercury and Meridian Energy have each invested $30 million for minority stakes in the substation, and have each signed 15-year Power Purchase Option Agreements for 140MW with Datagrid to supply the campus with power — arrangements that still require regulatory sign-off. Datagrid said the project would bring international investment, construction activity and skilled jobs to Southland while supporting New Zealand's participation in the growing global AI infrastructure market. Even so, commentary around the deal has cautioned that what is actually contracted so far is a roughly 300MW campus: there is no confirmed second-stage development beyond the 360MVA connection now agreed, short of the full gigawatt-scale ambitions that have been floated publicly, and Datagrid still needs paying tenants to fill the facility."
+          ],
+          "lens": "This is a Southland story with no direct Hawke's Bay stake, and it would be dishonest to pretend otherwise — the Bay has no comparable 300MW-class AI campus in the pipeline, and nothing in these sources suggests one is coming. What it does show, usefully, is the emerging template for how these megaprojects actually get built in New Zealand: a developer pre-funding scarce grid hardware itself rather than waiting on Transpower or the Crown, generators taking minority equity stakes and power-purchase options rather than simple supply contracts, and large-scale AI compute binding itself tightly to renewable generation. The caution attached to the Southland deal — that what's actually contracted is a 300MW campus, not yet the gigawatt scale sometimes floated, and that tenants and regulatory sign-offs are still pending — is also worth Hawke's Bay noting before anyone gets carried away by AI-infrastructure hype generally. For the Bay, the realistic opportunity is at a much smaller scale and one step removed: Unison's local network and the region's existing renewable generation give it room to court edge or regional colocation facilities rather than hyperscale ones, and local construction, electrical and civil firms should watch for subcontracting opportunities as this kind of substation and transformer work ripples out to contractors beyond the South Island. Councils and Unison could usefully get ahead of the curve by mapping the Bay's own spare grid and renewable capacity now, so that if smaller AI-adjacent compute demand — from precision horticulture, cool-store automation or regional research computing — does arrive, the region isn't caught flat-footed by a project it didn't see coming.",
+          "sources": [
+            {
+              "l": "Data Centre Dynamics",
+              "u": "https://www.datacenterdynamics.com/en/news/datagrid-signs-deal-with-transpower-to-build-substation-for-planned-300mw-data-center-campus-in-southland-new-zealand/"
+            },
+            {
+              "l": "B2B News",
+              "u": "https://b2bnews.co.nz/news/datagrid-self-funds-360mva-grid-link-for-southland-ai-hub/"
+            },
+            {
+              "l": "Data Phoenix",
+              "u": "https://dataphoenix.info/news/datagrid-transpower-makarewa-substation-agreement"
+            },
+            {
+              "l": "Reseller",
+              "u": "https://www.reseller.co.nz/article/4258146/datagrid-secures-agreement-with-transpower-for-southland-ai-data-centre.html"
+            }
+          ]
+        },
         {
           "date": "04 Dec 2026",
           "headline": "Microsoft's Second Auckland Data Centre Rises Quietly as NZ Arm Racks Up $800m Debt to Parent",
@@ -1140,28 +1175,6 @@
             {
               "l": "People Matters ANZ",
               "u": "https://anz.peoplemattersglobal.com/amp/news/workforce-planning/new-zealand-data-centre-boom-could-create-5000-jobs-51570"
-            }
-          ]
-        },
-        {
-          "date": "20 Aug 2026",
-          "headline": "Australian data-centre firm CDC eyes a Taranaki site — with Contact Energy as partner",
-          "brief": "<p>Australian data-centre operator <b>CDC</b> has flagged interest in building a New Zealand data centre in partnership with <b>Contact Energy</b>, on land near Contact's former Taranaki Combined Cycle power station in Stratford. CDC says the site already has energy and high-capacity fibre connectivity, including subsea links, running through to Auckland, and that the project remains at an early 'exploration stage'.</p>",
-          "body": [
-            "Australian data center firm CDC has announced interest in a potential data center in New Zealand in partnership with Contact Energy.",
-            "The proposed site would be on the country's North Island in Stratford, Taranaki, based on land near Contact Energy's former Taranaki Combined Cycle power station.",
-            "CDC said the site has existing energy and connectivity infrastructure, including high-capacity fiber, both terrestrial and subsea, offering connection to Auckland, the location of New Zealand's international cables.",
-            "The potential facility would be focused on supporting critical and sovereign workloads in government and public sector systems, healthcare and emergency services, scientific and research computing, banking and payments, and emergency and critical communications networks.",
-            "Electricity to the facility would be supplied under a long-term contract and supported by Contact Energy's renewable development pipeline. CDC's other New Zealand data centers are powered by 100 percent renewable energy, and the facility would also feature a closed-loop cooling system, which CDC currently uses in its other facilities.",
-            "CDC said the project remains at \"exploration stage\" and any development will be subject to due diligence, consenting, and commercial requirements.",
-            "CDC founder and chief executive Greg Boorer said: \"CDC builds the infrastructure that governments, health systems, emergency services, researchers and financial institutions depend on. This is where sovereign data is held, where critical systems stay online, and where the most sensitive information stays in country.\" He added that Stratford has the potential to bring together renewable generation, grid connection, fiber and a skilled technical workforce in a way very few places can, and that this combination is why CDC is looking at it seriously.",
-            "Founded in 2007, Infratil-backed CDC has nearly 20 sites in operation and development across Sydney, Canberra, Melbourne, and Auckland, New Zealand, with more than 600MW of data center capacity in operation and development across those markets. The Stratford news came the week after CDC announced plans to develop a new campus in Sydney."
-          ],
-          "lens": "This is a Taranaki story, not a Hawke's Bay one, and it's worth being honest about why: CDC's interest in Stratford is built entirely around an asset the Bay doesn't have — a retired thermal power station site with existing grid connections and a fibre route that already runs to Auckland's international cable landings. Hawke's Bay doesn't have a mothballed power plant sitting idle with spare grid capacity and subsea fibre nearby, so chasing a hyperscaler campus of this kind would be forcing a fit that isn't there. The project is also still only at 'exploration stage', with CDC itself stressing that nothing is committed and any development depends on due diligence, consenting and commercial sign-off — a reminder that even Taranaki's advantages don't guarantee the facility gets built. What the region can realistically do is play to its actual strengths: if any decommissioned or under-used energy or industrial sites exist locally with genuine grid headroom, council and regional development agencies should be actively surveying and marketing them now, before other regions lock in every spare megawatt and fibre path. More practically, growers, wineries and local firms don't need a data centre next door to benefit from this wave — the real opportunity is making sure Hawke's Bay businesses are using the cloud and sovereign-data capacity being built elsewhere in the country, and that local IT and connectivity providers are ready to help them do it, rather than waiting for a CDC-scale project that is very unlikely to land here.",
-          "sources": [
-            {
-              "l": "DatacenterDynamics",
-              "u": "https://www.datacenterdynamics.com/en/news/australias-cdc-mulls-new-data-center-in-new-zealand/"
             }
           ]
         }
