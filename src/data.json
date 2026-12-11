@@ -24,6 +24,26 @@
       "tag": "The AI wave — and where a hands-on region can leap ahead of the dabblers.",
       "stories": [
         {
+          "date": "11 Dec 2026",
+          "headline": "Microsoft Warns NZ and Australian Businesses: AI Is Making Cyberattacks Faster Than Defences Can Keep Up",
+          "brief": "<b>Microsoft</b> has urged organisations in Australia and New Zealand to strengthen core cyber security practices in response to a rise in AI-enabled attacks, warning that cyber activity is outpacing many organisations' defences. Microsoft has urged organisations in Australia and New Zealand to strengthen core cyber security practices in response to a rise in AI-enabled attacks, warning that cyber activity is outpacing many organisations' defences. The warning came from <b>Mark Anderson</b>, National Security Officer at Microsoft Australia and New Zealand.",
+          "body": [
+            "Mark Anderson, National Security Officer at Microsoft Australia and New Zealand, said AI is changing how quickly attackers can identify and exploit weaknesses. Cyber agencies in Australia and New Zealand have both reported more attacks using AI to increase speed and scale. Anderson said that has sharpened the need for boards and executive teams to treat cyber security as a leadership issue, not just a technical one. In the 2025-26 financial year, the Australian Signals Directorate responded to more than 1,500 cyber incidents, up 20 per cent from the previous year, while New Zealand's National Cyber Security Centre handled 369 incidents of potential national significance, up from 331.",
+            "Anderson said three developments are moving \"at the speed of AI\": the pace of technological change, the faster exploitation of newly disclosed flaws, and early pressure on the encryption methods widely used today. Open-source AI-driven penetration testing frameworks are part of that shift. Anderson said attackers using automated tools can test systems continuously in ways human-led operations could not.",
+            "Summing up the change in threat, Anderson said: \"A human attacker has limited time and resources and may try a handful of doors, whereas AI tools don't sleep and try every door.\"",
+            "Microsoft research cited by Anderson found that attackers can typically turn a newly discovered flaw into a working exploit in well under 24 hours. Anderson said many attacks reported to Australian authorities were picked up by monitoring systems already in place, but containment lagged behind detection. \"A defence that runs at human speed will struggle to keep up with an attacker working at machine speed,\" Anderson said.",
+            "Microsoft is prioritising a faster approach to patching. Microsoft also urged organisations to improve how quickly they respond once suspicious activity is detected. Microsoft also wants organisations to begin moving towards post-quantum cryptography. Australia's cyber authorities have recommended moving away from traditional public-key encryption by the end of 2030, or earlier if AI speeds up quantum computing progress. Microsoft advises organisations to appoint a leader for that transition, identify where encryption is used, begin with sensitive long-life data and seek roadmaps from suppliers.",
+            "The final priority Anderson outlined was reducing older security weaknesses that remain common entry points. He pointed to default passwords, unsupported systems and weak sign-in methods as examples of unresolved technology debt. \"The foundations still matter: what's changed is the urgency of this moment and timelines we have to work with,\" Anderson said."
+          ],
+          "lens": "There's no Hawke's Bay angle in this story itself — it's a trans-Tasman warning aimed broadly at Australian and New Zealand organisations, not anything specific to the Bay. But the underlying point applies here as much as anywhere: any Hawke's Bay business, orchard, winery or council running cloud accounting, irrigation sensors, packhouse systems or basic email is exposed to the same AI-accelerated attack methods Anderson describes, often with far less dedicated security staff than a bank or a government department. Anderson's own four priorities — faster patching, faster detection-to-containment, early planning for post-quantum cryptography, and clearing out old technical debt like default passwords and unsupported systems — give the region a genuinely practical checklist rather than a vague scare. Smaller Hawke's Bay operators should treat this as a prompt to check the basics: how quickly would their IT provider actually patch a newly disclosed flaw, do they have a plan for encryption upgrades, and have they retired the default logins and unsupported kit that still sit in packhouses and back offices. Local IT and AI-services firms already operating in the region are well placed to turn this into a service offering — an AI-aware security check-up built around Microsoft's own priorities — rather than councils or growers waiting for a breach to force the issue. What the region should not do is treat this as someone else's problem because the warning didn't name Napier or Hastings; the whole point of the story is that AI tools don't discriminate by postcode.",
+          "sources": [
+            {
+              "l": "SecurityBrief",
+              "u": "https://securitybrief.com.au/story/microsoft-warns-australian-nz-firms-on-ai-cyber-risk"
+            }
+          ]
+        },
+        {
           "date": "10 Dec 2026",
           "headline": "John Deere Buys Orchard AI's Vision Cameras — a Sign of Where Orchard Tech Is Heading",
           "brief": "<b>John Deere</b> has acquired <b>Orchard Robotics</b>, which operates as <b>Orchard AI</b>, a San Francisco-based agriculture technology company that develops crop intelligence solutions for high-value crop growers. Orchard AI builds vision camera systems about the size of a tissue box that mount atop any farm vehicle, using onboard computer vision to count fruit and spot disease.",
@@ -329,25 +349,6 @@
             {
               "l": "RNZ",
               "u": "https://www.rnz.co.nz/news/politics_election-2026/1680618/act-leader-david-seymour-doesn-t-see-why-ai-shouldn-t-write-government-cabinet-papers"
-            }
-          ]
-        },
-        {
-          "date": "19 Sep 2026",
-          "headline": "Hawke's Bay food truck's robot arm 'Rosie' cooks and serves chips in three to four minutes",
-          "brief": "<b>Rosie</b>, the giant robotic arm behind Hawke's Bay-based food truck <b>Dr Bon Vons</b>, drew curious crowds at the New Zealand Tech Expo in Auckland, letting customers order and pay via a phone QR code before cooking chips to order in about <b>three to four minutes</b>. Founder <b>Bono Vossen-Chong</b> says the idea came from an AI conference in China where he saw over <b>100 robots</b> showcased, and he's already eyeing where the concept could go next — including unmanned petrol stations — believing automation will increasingly shape how food is made and sold in New Zealand.",
-          "body": [
-            "A robot that can cook and serve chips within minutes is offering a glimpse into what the future of takeaway food could look like in New Zealand. Rosie, the giant robotic arm behind Hawke's Bay-based food truck Dr Bon Vons, has been attracting curious crowds at the New Zealand Tech Expo in Auckland.",
-            "Customers could order and pay for food on their phones using a QR code, before the robot took over the rest of the job. Once an order had been placed, Rosie would grab chips from the freezer, lower them into hot oil and cook them twice before dropping the finished product into a cardboard box. Founder Bono Vossen-Chong told 1News the whole process took about three to four minutes.",
-            "Vossen-Chong said he came up with the idea after attending an AI conference in China last year, where more than 100 robots were being showcased.",
-            "He said he was already considering where the concept could go next, particularly in smaller communities where takeaway options were limited or businesses struggled to find staff. \"Imagine every unmanned gas station across the country with one of these. You would be able to grab something to eat within three minutes or four minutes,\" he said. He added that, unlike human staff, the robot wasn't constrained by opening hours.",
-            "While he didn't expect every food truck to swap its cooks for robotic arms, Vossen-Chong said he believed automation would increasingly become part of how food was made and sold in New Zealand. \"The future of food is changing very quickly,\" he said."
-          ],
-          "lens": "Strip away the novelty and this is a Hawke's Bay founder who went to an AI conference overseas, saw a wall of robots, and came home to build one into a working food truck — then took it to a national tech showcase in Auckland. That's the real story for this region: not a lab announcement or a council strategy, but a local operator turning AI-adjacent robotics into a functioning small business, tested in public. Vossen-Chong's own framing of where this goes next is worth taking seriously here — he explicitly points to smaller communities and unmanned locations where staffing is hard and hours are limited, which describes plenty of rural Hawke's Bay townships and stretches of state highway as much as anywhere else in the country. If a robotic arm can run unattended and isn't bound by rostering, that's a genuinely relevant proposition for a region with dispersed rural communities and seasonal labour pressure, not just a novelty act. What the Bay could do is straightforward: pay attention to this as a local proof-of-concept rather than filing it under 'quirky tech story,' and be open to Vossen-Chong or similar builders piloting the next iteration here rather than only in Auckland. What the Bay should be honest about is that, right now, this is one founder, one machine and one idea still being tested in public — impressive as a demonstration of what's possible, but not yet evidence of a local automation sector. The opportunity is real; turning a single working robot into repeatable regional advantage would take deliberate follow-through that hasn't happened yet.",
-          "sources": [
-            {
-              "l": "1News",
-              "u": "https://www.1news.co.nz/2026/09/18/meet-the-robot-serving-up-chips-in-less-than-three-minutes/"
             }
           ]
         }
