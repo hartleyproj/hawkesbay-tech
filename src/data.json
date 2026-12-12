@@ -1,17 +1,21 @@
 {
   "lead": {
     "chip": "c-econ",
-    "chipLabel": "Space",
+    "chipLabel": "Startups",
     "sector": "bay",
-    "date": "09 Dec 2026",
-    "headline": "Rocket Lab Wins NASA Contract to Launch Space-Weather Spacecraft From Māhia",
-    "byline": "Māhia, Hawke's Bay · a NASA heliophysics mission books Rocket Lab's Electron pad for a flight scheduled no earlier than late 2027",
-    "brief": "<p>Rocket Lab has won a NASA contract <b>worth up to $36.8 million</b> to design, build, launch and operate a spacecraft for the agency's Geospace Dynamics Constellation mission, scheduled to blast off on an Electron rocket from Launch Complex 1 in Mahia no earlier than late 2027. The spacecraft is designed to study space weather and protect power grids and communication networks, and will be launched from Hawke's Bay under the deal.</p><p>The mission will fly the company's first all-electric Photon spacecraft on an Electron rocket from Hawke's Bay no earlier than late 2027. Managed by NASA's Science Mission Directorate Heliophysics Division, the mission is split into two complementary projects named Sword and Shield. Solar activity in this region drives space weather that can disrupt GPS, radio communications and power grids, as well as increase drag on satellites in low Earth orbit, and instruments on board will measure electric and magnetic fields, plasma and neutral winds to help scientists understand solar energy movement and improve space weather forecasting. Rocket Lab founder and CEO Peter Beck said: \"GDC shows that a commercial production spacecraft can deliver the precision that world-class heliophysics science demands.\"</p><p>Rocket Lab was selected by NASA earlier in 2026 to develop mission concepts during a competitive study phase before this award. The win comes just days after Rocket Lab's Electron rocket blasted off from Māhia on Friday for the company's 101st mission overall, underlining how often the Hawke's Bay pad is now flying.</p>",
-    "lens": "For Hawke's Bay, this is another sign that Māhia has moved beyond novelty status and into NASA's regular supplier list for serious science missions, not just commercial payloads. The launch is pencilled in for no earlier than late 2027, and Rocket Lab's own GDC pipeline makes clear a second, constellation-scale phase called Shield will follow later still, so this is the start of a run rather than a one-off booking. That gives the region a genuine, if modest, planning window: Council, local contractors, logistics and hospitality operators, and the education and training providers that feed the aerospace pipeline all have real lead time to position around a dated, confirmed mission rather than reacting after the fact. The honest framing is that the Bay's role remains host site and support economy — the spacecraft engineering happens at Rocket Lab's California base, not on the Hawke's Bay coast — but hosting NASA science missions on a near-monthly launch cadence is still a meaningful economic and reputational asset worth actively working for, not just watching happen.",
+    "date": "12 Dec 2026",
+    "headline": "Napier-Founded Re-Leased Lands $220m in NZ's Largest Disclosed Series C Raise",
+    "byline": "Napier · A Hawke's Bay-founded proptech just became one of the country's largest-funded startups",
+    "brief": "<p>Commercial property software company Re-Leased has <b>raised $220 million</b> in what it says is <span>the country's largest publicly disclosed Series C funding round</span>. <b>Re-Leased, which was founded in Napier in 2013</b>, has secured the investment from New York-based growth equity firm FTV Capital. Founder and chief executive <b>Tom Wallace</b> said the company had spent about six months looking for an investor and had spoken to dozens around the world, and this was Re-Leased's first large institutional funding round. The $220m investment contains both primary and secondary funding, and some of the money would go into growing Re-Leased, while early shareholders and employees who had backed the company for more than a decade would be able to realise some of the value of their holdings. A companion Australian-market release from Re-Leased described the same round as A$183 million, or US$120 million, led by FTV Capital, with the funding earmarked to develop its agentic AI and to expand across Australia, North America, New Zealand and the UK, where the New Zealand-founded company counts more than 500 Australian property businesses among its customers, including clients such as Ray White, Beaumont and Pure Property Management.</p><p>The money will fund further development of Re-Leased's AI, built on its embedded assistant Credia, with the platform described as one that brings property, tenant, lease and financial data together, with Credia AI embedded across everyday work. Re-Leased has about 250 staff, with offices in Dallas, London, Auckland, Napier and Manila, as well as employees in Australia and Canada, and its platform is now used by nearly 2000 property businesses in more than 20 countries, supporting more than 500,000 leases and tenancies with an active rent roll of more than $19 billion. Despite the global footprint, Wallace said Napier remained the company's \"spiritual home\" for technology development, and in the Australian release he added, \"We're proud to be building a generational company, and we're building it from New Zealand with the exceptional talent we have available here.\"</p>",
+    "lens": "This is the most Hawke's Bay story in tech this week: a company that started in a Napier office in 2013 has just pulled off what its founder calls the country's largest publicly disclosed Series C, and the chief executive has gone on record saying Napier remains the \"spiritual home\" of its technology development while New Zealand as a whole, he says, is where the company is proud to be \"building a generational company.\" That's a powerful, concrete counter-narrative to the idea that serious tech only happens in Auckland or Wellington. It happened here, and apparently still does, with staff still based in Napier alongside Dallas, London, Auckland and Manila offices. The region's honest move now is modest but real: make sure local schools, polytechs and the council's economic-development arm are actively pointing to Re-Leased as proof that Hawke's Bay can help grow globally-scaled software companies, and lean on that credibility to attract the next wave of engineers who might otherwise assume they have to leave for the main centres. There's no need to oversell it with claims the sources don't support — the facts of a Napier-born company landing New Zealand's biggest disclosed Series C are compelling enough on their own.",
     "sources": [
       {
-        "l": "Stuff",
-        "u": "https://www.stuff.co.nz/nz-news/361068924/rocket-lab-wins-368-million-nasa-contract-space-weather-mission"
+        "l": "RNZ",
+        "u": "https://www.rnz.co.nz/news/business/2942069/re-leased-lands-220-million-capital-raise-to-expand-ai-platform"
+      },
+      {
+        "l": "PR Newswire",
+        "u": "https://www.prnewswire.com/apac/news-releases/property-software-firm-re-leased-raises-a183m-to-grow-its-ai-offering-302954558.html"
       }
     ]
   },
@@ -2096,6 +2100,20 @@
   ],
   "headlines": [
     {
+      "date": "09 Dec 2026",
+      "chipLabel": "Space",
+      "headline": "Rocket Lab Wins NASA Contract to Launch Space-Weather Spacecraft From Māhia",
+      "byline": "Māhia, Hawke's Bay · a NASA heliophysics mission books Rocket Lab's Electron pad for a flight scheduled no earlier than late 2027",
+      "brief": "<p>Rocket Lab has won a NASA contract <b>worth up to $36.8 million</b> to design, build, launch and operate a spacecraft for the agency's Geospace Dynamics Constellation mission, scheduled to blast off on an Electron rocket from Launch Complex 1 in Mahia no earlier than late 2027. The spacecraft is designed to study space weather and protect power grids and communication networks, and will be launched from Hawke's Bay under the deal.</p><p>The mission will fly the company's first all-electric Photon spacecraft on an Electron rocket from Hawke's Bay no earlier than late 2027. Managed by NASA's Science Mission Directorate Heliophysics Division, the mission is split into two complementary projects named Sword and Shield. Solar activity in this region drives space weather that can disrupt GPS, radio communications and power grids, as well as increase drag on satellites in low Earth orbit, and instruments on board will measure electric and magnetic fields, plasma and neutral winds to help scientists understand solar energy movement and improve space weather forecasting. Rocket Lab founder and CEO Peter Beck said: \"GDC shows that a commercial production spacecraft can deliver the precision that world-class heliophysics science demands.\"</p><p>Rocket Lab was selected by NASA earlier in 2026 to develop mission concepts during a competitive study phase before this award. The win comes just days after Rocket Lab's Electron rocket blasted off from Māhia on Friday for the company's 101st mission overall, underlining how often the Hawke's Bay pad is now flying.</p>",
+      "lens": "For Hawke's Bay, this is another sign that Māhia has moved beyond novelty status and into NASA's regular supplier list for serious science missions, not just commercial payloads. The launch is pencilled in for no earlier than late 2027, and Rocket Lab's own GDC pipeline makes clear a second, constellation-scale phase called Shield will follow later still, so this is the start of a run rather than a one-off booking. That gives the region a genuine, if modest, planning window: Council, local contractors, logistics and hospitality operators, and the education and training providers that feed the aerospace pipeline all have real lead time to position around a dated, confirmed mission rather than reacting after the fact. The honest framing is that the Bay's role remains host site and support economy — the spacecraft engineering happens at Rocket Lab's California base, not on the Hawke's Bay coast — but hosting NASA science missions on a near-monthly launch cadence is still a meaningful economic and reputational asset worth actively working for, not just watching happen.",
+      "sources": [
+        {
+          "l": "Stuff",
+          "u": "https://www.stuff.co.nz/nz-news/361068924/rocket-lab-wins-368-million-nasa-contract-space-weather-mission"
+        }
+      ]
+    },
+    {
       "date": "06 Dec 2026",
       "chipLabel": "Energy Tech",
       "headline": "Christchurch Startup's 'Liquid Electricity' Wants to Kill Off Diesel",
@@ -2790,28 +2808,6 @@
         {
           "l": "NZ Herald",
           "u": "https://www.nzherald.co.nz/technology/morrison-ceo-paul-newfield-urges-new-zealand-to-chase-us60b-ai-opportunity/premium/T5SRUTQCRFCZTBBQJ3UQUP4JFQ/"
-        }
-      ]
-    },
-    {
-      "date": "11 Oct 2026",
-      "chipLabel": "Space",
-      "headline": "A Second NZ Spaceport? French Study Backs Kaitorete Spit as a Gateway for Europe's Rockets",
-      "byline": "Christchurch · what a rival launch site means for Hawke's Bay's Māhia monopoly",
-      "brief": "<p>New reporting this week shows Canterbury's push for a rival launch site is gathering pace. <b>Tāwhaki national aerospace centre is working on plans for a spaceport to launch a dozen rockets of up to 100 tonnes each a year from Kaitorete Spit</b>, with University of Canterbury associate professor Michele Bannister, a rocket emissions expert, saying the launches as proposed would have a <b>'tiny' impact</b> on the skies, with the launcher's scale 'minute, compared to a single Starship launch happening over, say, in North America.' Promoters are hoping <b>Kaitorete's east coast location will make it an attractive launch site for European interests</b>.</p><p>That European interest is already concrete: <b>the Tāwhaki National Aerospace Centre at Kaitōrete and French company SpaceDreamS say a joint study has confirmed the site's viability as an international spaceport for vertical launches</b>, raising the prospect that Canterbury's rocket launch facility could become a spaceport for Europe's space industry. Tāwhaki's acting chief executive John Holt said the study highlights the significant role New Zealand can play in the global space industry and that Tāwhaki is 'ideally positioned.' Nothing is built yet — the study found Kaitorete technically and operationally suitable, but no cost, construction timetable or first launch date has been announced, and commercial arrangements, investment and regulatory approvals still need to be secured.</p><p>Context matters here: <b>Rocket Lab's Māhia is currently the only southern hemisphere launch site</b>, and a spaceport at Kaitōrete would be only the country's second. A functioning, multi-user Kaitorete spaceport would end Māhia's status as New Zealand's sole launch site and give the country its first genuinely open vertical launch option.</p>",
-      "lens": "For Hawke's Bay, this is a story to watch rather than panic about. Māhia's status as New Zealand's only launch site has been a quiet strategic asset for the region and for Rocket Lab specifically — a position a credible, European-backed Kaitorete spaceport would end if it is ever built. But the Canterbury project is still at the feasibility-study stage, with no cost, construction timetable or first launch date yet set, so the honest regional response is measured attention rather than alarm. Officials and the local aerospace-adjacent sector around Wairoa and Māhia should keep a close eye on Tāwhaki's progress with SpaceDreamS and any eventual investment decision, because a second launch site changes New Zealand's bargaining position with international space customers even before it fires a single rocket. Rather than treating this purely as competition, Hawke's Bay's best move is to make the case for complementarity — Māhia's proven operational track record and existing Rocket Lab relationship versus Kaitorete's unbuilt ambitions — while using any national conversation about a second spaceport to lobby for continued investment in the infrastructure, skills and supply chain that keep Māhia's advantage real, not assumed.",
-      "sources": [
-        {
-          "l": "NZ Herald (RNZ)",
-          "u": "https://www.nzherald.co.nz/nz/canterbury-launched-tawhaki-rockets-would-have-tiny-impact-on-skies-expert/4EZUDWXBHFG57IIDFQ4YSKAIII/"
-        },
-        {
-          "l": "The Press",
-          "u": "https://www.thepress.co.nz/nz-news/361093142/canterbury-rocket-launch-spot-poised-become-european-space-gateway"
-        },
-        {
-          "l": "RNZ",
-          "u": "https://www.rnz.co.nz/news/science-and-technology/1658875/south-island-spaceport-for-european-rocket-launches-found-to-be-feasible"
         }
       ]
     }
