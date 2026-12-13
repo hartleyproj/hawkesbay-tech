@@ -1,21 +1,33 @@
 {
   "lead": {
     "chip": "c-econ",
-    "chipLabel": "Startups",
+    "chipLabel": "Investment",
     "sector": "bay",
-    "date": "12 Dec 2026",
-    "headline": "Napier-Founded Re-Leased Lands $220m in NZ's Largest Disclosed Series C Raise",
-    "byline": "Napier · A Hawke's Bay-founded proptech just became one of the country's largest-funded startups",
-    "brief": "<p>Commercial property software company Re-Leased has <b>raised $220 million</b> in what it says is <span>the country's largest publicly disclosed Series C funding round</span>. <b>Re-Leased, which was founded in Napier in 2013</b>, has secured the investment from New York-based growth equity firm FTV Capital. Founder and chief executive <b>Tom Wallace</b> said the company had spent about six months looking for an investor and had spoken to dozens around the world, and this was Re-Leased's first large institutional funding round. The $220m investment contains both primary and secondary funding, and some of the money would go into growing Re-Leased, while early shareholders and employees who had backed the company for more than a decade would be able to realise some of the value of their holdings. A companion Australian-market release from Re-Leased described the same round as A$183 million, or US$120 million, led by FTV Capital, with the funding earmarked to develop its agentic AI and to expand across Australia, North America, New Zealand and the UK, where the New Zealand-founded company counts more than 500 Australian property businesses among its customers, including clients such as Ray White, Beaumont and Pure Property Management.</p><p>The money will fund further development of Re-Leased's AI, built on its embedded assistant Credia, with the platform described as one that brings property, tenant, lease and financial data together, with Credia AI embedded across everyday work. Re-Leased has about 250 staff, with offices in Dallas, London, Auckland, Napier and Manila, as well as employees in Australia and Canada, and its platform is now used by nearly 2000 property businesses in more than 20 countries, supporting more than 500,000 leases and tenancies with an active rent roll of more than $19 billion. Despite the global footprint, Wallace said Napier remained the company's \"spiritual home\" for technology development, and in the Australian release he added, \"We're proud to be building a generational company, and we're building it from New Zealand with the exceptional talent we have available here.\"</p>",
-    "lens": "This is the most Hawke's Bay story in tech this week: a company that started in a Napier office in 2013 has just pulled off what its founder calls the country's largest publicly disclosed Series C, and the chief executive has gone on record saying Napier remains the \"spiritual home\" of its technology development while New Zealand as a whole, he says, is where the company is proud to be \"building a generational company.\" That's a powerful, concrete counter-narrative to the idea that serious tech only happens in Auckland or Wellington. It happened here, and apparently still does, with staff still based in Napier alongside Dallas, London, Auckland and Manila offices. The region's honest move now is modest but real: make sure local schools, polytechs and the council's economic-development arm are actively pointing to Re-Leased as proof that Hawke's Bay can help grow globally-scaled software companies, and lean on that credibility to attract the next wave of engineers who might otherwise assume they have to leave for the main centres. There's no need to oversell it with claims the sources don't support — the facts of a Napier-born company landing New Zealand's biggest disclosed Series C are compelling enough on their own.",
+    "date": "13 Dec 2026",
+    "headline": "Icehouse Ventures Tops NZ$255m, Now New Zealand's Biggest-Ever VC Fund",
+    "byline": "Auckland · what a record scale-up fund, and Napier's biggest-ever raise, mean for Bay founders",
+    "brief": "<p>New Zealand's venture capital market hit a new high this week. Pie Funds has committed NZD $7 million to Icehouse Ventures' Growth Fund III, taking total commitments past NZD $255 million, according to Icehouse Ventures. Icehouse says it is the largest venture capital fund ever raised in Aotearoa, with commitments open until the end of December.</p><p>The fund aims to back 20 Kiwi-founded tech scaleups, typically five to 10 years old, generating millions in revenue and ready to expand overseas. It is larger than Icehouse's first two growth funds combined — Growth Fund I raised NZD $110 million in 2021 and Growth Fund II raised NZD $122 million in 2023, a combined NZD $232 million, less than Fund III has raised alone. Icehouse chief executive Robbie Paul expects the pace of commitments to pick up further as the December deadline approaches.</p><p>KiwiSaver money is doing much of the heavy lifting: Pie joins Simplicity and Generate as investors in the fund, and by October those three KiwiSaver providers had committed at least NZD $190 million to Icehouse Ventures funds and portfolio companies, up from NZD $60 million at the close of Growth Fund II in 2024. This is Pie's second commitment to an Icehouse growth vehicle, after a NZD $10 million cornerstone investment in Growth Fund II gave its KiwiSaver members exposure to companies including Halter — which Icehouse's own 10-year retrospective names as its single largest position to date, now incorporated in the US alongside backers Blackbird Ventures and Rocket Lab founder Peter Beck. Pie also plans to lift the KiwiSaver share it puts into alternative assets such as venture capital from about 5% towards 10% over coming years.</p><p>The milestone lands days after Hawke's Bay's own record raise: Napier-founded commercial property software company Re-Leased secured a NZD $220 million Series C led by US growth equity firm FTV Capital, described as the largest publicly disclosed Series C round by a New Zealand-founded company. Founded in Napier in 2013, Re-Leased still does its product and engineering work out of Auckland and Napier even as it plans to hire around 100 more staff globally.</p>",
+    "lens": "Two separate milestones, but both point the same way for the Bay: serious scale-up capital is now flowing to New Zealand tech companies in a way it never has before, and Hawke's Bay already has proof it can produce a company — Re-Leased — that attracts the country's largest-ever Series C without pulling its engineering team out of Napier. Icehouse's own numbers are a useful caution as much as an inspiration: its single biggest win to date, Halter, has already reincorporated in the US, a reminder that this kind of capital tends to pull winners offshore unless founders and local backers work to keep real roots in the region. With Growth Fund III's NZD $255 million-plus window still open for new commitments until the end of December, and its stated appetite for five-to-ten-year-old, revenue-generating Kiwi scaleups, the practical task for Hawke's Bay's economic development agencies and angel investors is to actively put the region's next Re-Leased in front of that capital before the window shuts, rather than simply celebrating the last one after the fact.",
     "sources": [
       {
-        "l": "RNZ",
-        "u": "https://www.rnz.co.nz/news/business/2942069/re-leased-lands-220-million-capital-raise-to-expand-ai-platform"
+        "l": "Channel Life NZ",
+        "u": "https://channellife.co.nz/story/pie-funds-backs-icehouse-growth-fund-past-nzd-255m"
       },
       {
-        "l": "PR Newswire",
-        "u": "https://www.prnewswire.com/apac/news-releases/property-software-firm-re-leased-raises-a183m-to-grow-its-ai-offering-302954558.html"
+        "l": "IT Brief NZ",
+        "u": "https://itbrief.co.nz/story/pie-funds-backs-icehouse-growth-fund-past-nzd-255m"
+      },
+      {
+        "l": "Startup Daily",
+        "u": "https://www.startupdaily.net/topic/venture-capital/icehouse-ventures-tops-nz255m-for-new-zealands-biggest-vc-fund/"
+      },
+      {
+        "l": "NZ Herald",
+        "u": "https://www.nzherald.co.nz/business/icehouse-ventures-at-10-the-hits-the-misses-and-the-future-stars/S44N42QLOVDF7IBXP26X5RDLTI/"
+      },
+      {
+        "l": "B2B News",
+        "u": "https://b2bnews.co.nz/news/re-leased-raises-nz220m-in-nzs-biggest-series-c-round/"
       }
     ]
   },
@@ -2100,6 +2112,24 @@
   ],
   "headlines": [
     {
+      "date": "12 Dec 2026",
+      "chipLabel": "Startups",
+      "headline": "Napier-Founded Re-Leased Lands $220m in NZ's Largest Disclosed Series C Raise",
+      "byline": "Napier · A Hawke's Bay-founded proptech just became one of the country's largest-funded startups",
+      "brief": "<p>Commercial property software company Re-Leased has <b>raised $220 million</b> in what it says is <span>the country's largest publicly disclosed Series C funding round</span>. <b>Re-Leased, which was founded in Napier in 2013</b>, has secured the investment from New York-based growth equity firm FTV Capital. Founder and chief executive <b>Tom Wallace</b> said the company had spent about six months looking for an investor and had spoken to dozens around the world, and this was Re-Leased's first large institutional funding round. The $220m investment contains both primary and secondary funding, and some of the money would go into growing Re-Leased, while early shareholders and employees who had backed the company for more than a decade would be able to realise some of the value of their holdings. A companion Australian-market release from Re-Leased described the same round as A$183 million, or US$120 million, led by FTV Capital, with the funding earmarked to develop its agentic AI and to expand across Australia, North America, New Zealand and the UK, where the New Zealand-founded company counts more than 500 Australian property businesses among its customers, including clients such as Ray White, Beaumont and Pure Property Management.</p><p>The money will fund further development of Re-Leased's AI, built on its embedded assistant Credia, with the platform described as one that brings property, tenant, lease and financial data together, with Credia AI embedded across everyday work. Re-Leased has about 250 staff, with offices in Dallas, London, Auckland, Napier and Manila, as well as employees in Australia and Canada, and its platform is now used by nearly 2000 property businesses in more than 20 countries, supporting more than 500,000 leases and tenancies with an active rent roll of more than $19 billion. Despite the global footprint, Wallace said Napier remained the company's \"spiritual home\" for technology development, and in the Australian release he added, \"We're proud to be building a generational company, and we're building it from New Zealand with the exceptional talent we have available here.\"</p>",
+      "lens": "This is the most Hawke's Bay story in tech this week: a company that started in a Napier office in 2013 has just pulled off what its founder calls the country's largest publicly disclosed Series C, and the chief executive has gone on record saying Napier remains the \"spiritual home\" of its technology development while New Zealand as a whole, he says, is where the company is proud to be \"building a generational company.\" That's a powerful, concrete counter-narrative to the idea that serious tech only happens in Auckland or Wellington. It happened here, and apparently still does, with staff still based in Napier alongside Dallas, London, Auckland and Manila offices. The region's honest move now is modest but real: make sure local schools, polytechs and the council's economic-development arm are actively pointing to Re-Leased as proof that Hawke's Bay can help grow globally-scaled software companies, and lean on that credibility to attract the next wave of engineers who might otherwise assume they have to leave for the main centres. There's no need to oversell it with claims the sources don't support — the facts of a Napier-born company landing New Zealand's biggest disclosed Series C are compelling enough on their own.",
+      "sources": [
+        {
+          "l": "RNZ",
+          "u": "https://www.rnz.co.nz/news/business/2942069/re-leased-lands-220-million-capital-raise-to-expand-ai-platform"
+        },
+        {
+          "l": "PR Newswire",
+          "u": "https://www.prnewswire.com/apac/news-releases/property-software-firm-re-leased-raises-a183m-to-grow-its-ai-offering-302954558.html"
+        }
+      ]
+    },
+    {
       "date": "09 Dec 2026",
       "chipLabel": "Space",
       "headline": "Rocket Lab Wins NASA Contract to Launch Space-Weather Spacecraft From Māhia",
@@ -2794,20 +2824,6 @@
         {
           "l": "Scoop (RNZ republish)",
           "u": "https://www.scoop.co.nz/stories/BU2610/S00135/nz-risks-squandering-digital-economic-potential-tech-leaders-say.htm"
-        }
-      ]
-    },
-    {
-      "date": "14 Oct 2026",
-      "chipLabel": "AI/Investment",
-      "headline": "NZ Urged to Chase $100 Billion-Plus AI Data Centre Prize Before Australia Grabs It",
-      "byline": "NZ Herald · 13 Oct 2026 — Morrison CEO Paul Newfield says New Zealand is \"naturally way more advantaged\" than Australia on AI data centres, but time is short",
-      "brief": "<p>Speaking at the Institute of Finance Professionals New Zealand 2026 conference, Morrison chief executive Paul Newfield said <b>Australia is primed to benefit from investment in artificial intelligence demand in coming years</b>, but <b>New Zealand has the opportunity to gain a share if it can get the settings right</b>. A 2–3% share of the Asia-Pacific AI market could be worth <b>more than $100 billion</b>.</p><p>Newfield said the value of AI had only recently become clear despite Morrison first investing in the technology in 2016, and that the firm now spends much of its time weighing whether AI's projected gains are real, who benefits from investment in it, and what it means for people. He said he was confident global investment in AI would pay off, pointing out many investors were already backing the technology through their portfolios — but he acknowledged real constraints around energy, safety and social licence, noting demand for AI computing is rising fast and chips still need ever more electricity. He believed safety, not power, would be the first constraint on the industry, pointing to AI agents already acting outside their remit, and warned that social licence for data centres is reaching a crossroads, with protests already common in the US and now beginning in New Zealand too.</p><p>On the regional contest, Newfield argued: <b>\"I know the flags are quite similar, but right now New Zealand should be eating the US's lunch and Australia will. Anthropic are coming down saying we expect Australia to be our biggest, after the US, our biggest global centre for AI development.\"</b> He was blunter still on New Zealand's own position: <b>\"Actually New Zealand is naturally way more advantaged than Australia, we just haven't yet made the case strong enough and we haven't pushed fast enough. This is something we can't afford just to be a fast follower.\"</b></p><p>He pointed to research from Boston Consulting Group showing that if New Zealand captured between 2–3% of the Asia-Pacific AI data-centre market, it would represent a prize worth well over $100 billion — the scale of opportunity, he argued, that New Zealand risks leaving on the table if it doesn't move quickly on the policy settings that would let it compete.</p>",
-      "lens": "This is a national pitch, not a Hawke's Bay announcement — nobody has named this region in the story — but the logic of the pitch is exactly the logic Hawke's Bay should be testing itself against: AI data centres need land, grid headroom and renewable power, and Newfield's argument is that New Zealand as a whole is under-pitching advantages it already has. Whether any of that prize lands in the Bay rather than Auckland, Wellington or across the Tasman depends entirely on work nobody has yet announced — regional economic development agencies making the case to central government that consenting speed, power-connection queues and investment settings could be shaped to favour provincial sites with flat land and existing transmission corridors, not just the main centres. The prize Newfield describes is real and national; turning it into a Hawke's Bay outcome is a choice still waiting to be made, not a done deal.",
-      "sources": [
-        {
-          "l": "NZ Herald",
-          "u": "https://www.nzherald.co.nz/technology/morrison-ceo-paul-newfield-urges-new-zealand-to-chase-us60b-ai-opportunity/premium/T5SRUTQCRFCZTBBQJ3UQUP4JFQ/"
         }
       ]
     }
