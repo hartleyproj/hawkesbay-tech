@@ -378,6 +378,25 @@
       "tag": "The renewable boom — and why the sunny, storm-hit Bay has more at stake than most.",
       "stories": [
         {
+          "date": "16 Dec 2026",
+          "headline": "Genesis Breaks Ground on 55MW Leeston Solar Farm, Part of $2 Billion Renewables Push",
+          "brief": "<p>Genesis Energy has officially broken ground on its <b>55 MW Leeston Solar Farm</b> on New Zealand's South Island. <span>Genesis said the 55 MW solar farm, being built on a leased 111-hectare site near the town of Leeston, will feature about 106,000 solar panels and once operational will generate about 110 GWh of renewable electricity each year.</span> Australia-headquartered Beon Energy Solutions has been contracted to design and construct the solar farm. Leeston is one of five solar projects Genesis either has operating or under development, part of what the company says is almost $2 billion in new renewable generation and battery storage by 2032.</p>",
+          "body": [
+            "New Zealand power company Genesis Energy has officially broken ground on its 55 MW Leeston Solar Farm project being built on the nation's South Island. Genesis said the 55 MW solar farm, being built on a leased 111-hectare site near the town of Leeston, will feature about 106,000 solar panels and once operational will generate about 110 GWh of renewable electricity each year. Australia-headquartered Beon Energy Solutions has been contracted to design and construct the solar farm.",
+            "Leeston is one of five solar projects Genesis either has operating or under development, a portfolio the company said reflects the growing role solar generation is playing in its future generation mix and investment plans.",
+            "Genesis Chief Operating Officer Tracey Hickman framed the project within the company's wider net-zero ambitions: \"For New Zealand to reach net zero 2050 the country's energy use must become 60% electric, 95% renewable and available 100% of the time. Solar has an important role to play in this transition, and Leeston is another step in our commitment to build 500 MW of solar capacity throughout New Zealand,\" Genesis Chief Operating Officer Tracey Hickman said.",
+            "Genesis plans to invest almost $2 billion in new renewable generation and battery storage by 2032 to support growing demand and strengthen security of electricity supply as New Zealand transitions to a lower-emissions energy future.",
+            "The start of construction at Leeston comes as renewables accounted for 96.6% of electricity generated in New Zealand in the September 2026 quarter, the highest share on record for any quarter."
+          ],
+          "lens": "This is a South Island story with no direct Hawke's Bay angle: Leeston sits near its namesake town on the South Island, built by Genesis Energy with Melbourne-headquartered contractor Beon Energy Solutions, and nothing in the reporting ties the project to the Bay. What it usefully signals for the region is the scale and pace of national capital deployment — Genesis's stated target of 500 MW of solar nationwide, a portfolio of five solar projects either operating or under development, and a near-$2 billion programme of renewable generation and battery investment through to 2032, landing as the country's electricity system posted its highest-ever quarterly renewables share. That's a real signal that utility-scale developers and EPC contractors are actively building New Zealand track records and deployment capacity right now. The honest caveat is equally important: nothing in this reporting mentions Hawke's Bay, and nothing here should be read as a sign that a local project is imminent. The practical takeaway is modest but real — keep grid-connection points, consented land and lines-company partnerships investment-ready, because national solar momentum can translate into opportunity quickly once a developer looks this way, but the region shouldn't mistake a South Island groundbreaking for momentum of its own.",
+          "sources": [
+            {
+              "l": "pv magazine Australia",
+              "u": "http://www.pv-magazine-australia.com/2026/12/15/genesis-launches-construction-of-new-zealand-solar-farm/"
+            }
+          ]
+        },
+        {
           "date": "10 Dec 2026",
           "headline": "NZ's Renewable Electricity Share Hits Record 96.6% as Solar Generation Jumps 76% in a Single Quarter",
           "brief": "<p>MBIE reported on 10 December 2026 that <span><b>renewable sources generated a record 96.6% of New Zealand's electricity in the September 2026 quarter</b></span>, supported by strong hydro inflows and new wind and solar generation capacity. Wind generation increased <b>22%</b> and solar generation increased <b>76%</b> compared with the same quarter last year, with both reaching record levels, while total renewable generation hit a record <b>11,840 GWh</b> — the fourth consecutive quarter above 90% renewable.</p>",
@@ -655,32 +674,6 @@
             {
               "l": "PV Tech",
               "u": "https://www.pv-tech.org/hawkes-bay-airport-in-new-zealand-opens-expression-of-interest-for-12-17mw-solar-pv-plant/"
-            }
-          ]
-        },
-        {
-          "date": "21 Aug 2026",
-          "headline": "NZ's solar generation surges 66% in a year as renewables hit a record 47.7% of energy supply",
-          "brief": "<p>MBIE's 2026 Energy in New Zealand report shows <cite index=\"1-1\">a 66% increase in solar generation over the past year to a new record, with several large utility-scale solar farms coming online</cite>, while <cite index=\"1-5\">the share of energy supply from renewable sources reached a new record high of 47.7%</cite> and <cite index=\"1-7\">88.5% of electricity was generated from renewable sources</cite> in 2025.</p>",
-          "body": [
-            "The Ministry of Business, Innovation and Employment's 2026 Energy in New Zealand report shows that <cite index=\"1-1\">solar generation rose 66% over the past year to a new record, with several large utility-scale solar farms coming online</cite>. <cite index=\"1-3\">Geothermal generation also hit a record high in 2025.</cite>",
-            "<cite index=\"1-4\">Solar generation is expected to continue increasing over the next few years, with many grid-connected solar plants currently under construction or in planning.</cite>",
-            "<cite index=\"1-5,1-6\">While New Zealand's total energy supply decreased in 2025, mainly due to reduced coal and gas production, the share of energy supply from renewable sources reached a new record high of 47.7%, and renewables' contribution to overall energy supply has been growing since 2020.</cite> <cite index=\"1-7\">In 2025, 88.5% of electricity was generated from renewable sources.</cite>",
-            "<cite index=\"12-9,12-10\">Energy consumption from renewable sources increased to a record 32% of total consumption, reflecting both an increase in renewable supply and lower industrial demand for energy, which is mainly met from non-renewable sources.</cite> <cite index=\"3-4\">Coal consumption fell to a record low in 2025, and natural gas consumption dropped to 2008 levels.</cite>"
-          ],
-          "lens": "This is a national scorecard, but it lands on top of a real, already-underway Hawke's Bay project that fits the exact pattern MBIE describes — a utility-scale solar farm moving from planning into construction. Centralines and Lodestone Energy are building a $50 million solar farm on the Ruataniwha Plains near Ongaonga, comprising 49,000 solar panels on 14ha of a 34ha block that was previously dry stock farmland, expected to generate about 50GWh of renewable electricity a year — enough to power about 7000 homes — and to feed directly into the Centralines network, reducing the district's reliance on power carried in from elsewhere. Lodestone has described the region as one blessed with strong solar resources but historically hit hard by power prices, and Centralines expects the build to create up to 80 construction jobs, including around 30 skilled roles, with the farm due to be operating by late summer 2027. Central Hawke's Bay's mayor has framed new local generation as important for the district given rising electricity demand and the shift away from fossil fuels. The honest picture, though, is that this is still one project: the national data shows a wave of utility-scale solar reaching financial close and construction right now, and Hawke's Bay's stake in that wave is this single Ruataniwha Plains development rather than a fleet of completed farms. What the region can sensibly do is make sure this project actually gets built to schedule and delivers the promised local jobs and network benefits, and treat it as the template — proof that Hawke's Bay's sunshine and existing grid connections can attract serious investment — for any further utility-scale proposals that follow, rather than assuming national solar records automatically translate into local generation without projects like this one reaching completion.",
-          "sources": [
-            {
-              "l": "MBIE",
-              "u": "https://www.mbie.govt.nz/about/news/solar-and-geothermal-generation-at-record-highs"
-            },
-            {
-              "l": "Xinhua",
-              "u": "https://english.news.cn/asiapacific/20260820/2aac6bf8179e4db3b37d4046b5803458/c.html"
-            },
-            {
-              "l": "NZ Herald",
-              "u": "https://www.nzherald.co.nz/hawkes-bay-today/news/central-hawkes-bay-50-million-utility-scale-solar-farm-to-be-built-on-the-ruataniwha-plains/GIWP3KP5QZDSPOS7JLAIC5AMSU/"
             }
           ]
         }
@@ -1561,6 +1554,34 @@
       "tag": "Robotics, AI and biotech remaking the primary sector the Bay lives on.",
       "stories": [
         {
+          "date": "16 Dec 2026",
+          "headline": "NZ Dairy-Tech Firm Herd-i Raises NZ$8m to Sharpen AI Lameness Detection, Eye US Expansion",
+          "brief": "<p>New Zealand agritech company Herd-i has raised <b>NZ$8 million</b> from existing shareholders to further develop its computer-vision herd-monitoring technology for dairy farmers, and to fund expansion into the <b>US</b>.</p>",
+          "body": [
+            "Herd-i has raised NZ$8 million from existing shareholders to further develop its herd monitoring technology for dairy farmers, with the funds also going toward streamlining installation for new customers and growing the company's customer success team.",
+            "Founded in 2019 and commercialised in 2021, Herd-i's computer-vision system analyses video footage captured as cows leave the milking shed. The company says its technology has produced more than 47 million lameness scores and 35 million body condition scores, and about 130 farms in New Zealand are currently using the system. Herd-i employs 25 people in New Zealand across machine learning, AI engineering, cloud infrastructure and on-farm installation, and is building its sales and marketing team across the country.",
+            "The new funding will refine the machine-learning models behind the lameness and body-condition scoring tools and expand the insights the company can draw from its video footage, while the agritech firm also pushes into the US market. The raise follows USD$2.5 million in overseas venture capital announced in 2025 to support that US expansion.",
+            "\"Kiwi farmers have played a huge part in shaping Herd-i. I'm proud of the way our team has worked alongside them, putting the technology to work on their farms and using their feedback to improve it,\" Mitchell said. \"Farmers tell us they're picking up lameness earlier and spotting young cows losing condition that they might have missed in the herd average. That gives them a chance to take a closer look and act sooner,\" he added.",
+            "Chief Technology Officer William Elliot said the company sees scope to extend its analysis beyond its current core measures. \"Computer vision is at the heart of Herd-i,\" Elliot said. \"Lameness and body condition are the foundation we're building on. If a camera can see it, we can train our models to analyse it, and we've built the data and cloud infrastructure to do that at scale. That guides what we develop next, and every dollar we spend has to create more value for farmers. Farmers will expect the systems on their farm to talk to each other, and they'll expect more from AI. This investment will allow us to innovate and advance what the Herd-i dashboard can do, taking on more of the heavy lifting and analysing herd information at pace, so farmers can focus on the cows that need attention.\"",
+            "Herd-i said the investment would help it bring the technology to more dairy farms in both New Zealand and the US, while continuing to invest in its technology and in the people who support farmers domestically."
+          ],
+          "lens": "Hawke's Bay is not one of New Zealand's dominant dairy regions, so Herd-i's camera-at-the-shed-exit model won't sweep through local farms the way it might in Waikato or Canterbury, and nothing in this story points to a Bay installation or partner — Herd-i's roughly 130 farms are not identified by region. But the underlying lesson is portable: Herd-i built a scalable, exportable business on a single, well-defined computer-vision problem (lameness and body condition) layered onto infrastructure farmers already have, rather than trying to solve everything at once, and it is now using that discipline to fund an offshore push into the US backed by earlier US venture capital. For Hawke's Bay's horticulture- and viticulture-heavy tech ventures, the honest takeaway is to watch how a narrowly-scoped, data-rich vision tool scaled from a 2019 startup to a 25-person, US-bound exporter, and to ask whether the Bay's orchard and vineyard tech ventures — which already generate scanning and sensor data — could follow the same path: pick one high-value, camera-solvable problem, prove it at scale locally with existing growers, then sell the model offshore rather than diluting effort across too many use cases. Given the region's crop mix, that is likely to mean adapting the approach rather than adopting Herd-i's product itself.",
+          "sources": [
+            {
+              "l": "itbrief.co.nz",
+              "u": "https://itbrief.co.nz/story/herd-i-raises-nz-8-million-to-boost-dairy-monitoring"
+            },
+            {
+              "l": "cfotech.news",
+              "u": "https://cfotech.news/story/herd-i-raises-nz-8-million-to-boost-dairy-monitoring"
+            },
+            {
+              "l": "channellife.news",
+              "u": "https://channellife.news/story/herd-i-raises-nz-8-million-to-boost-dairy-monitoring"
+            }
+          ]
+        },
+        {
           "date": "09 Dec 2026",
           "headline": "Agricultural Drone Demand 'Lifts Off' as NZ Growers Turn to Aerial Spraying, Fertilising — and Even Roof Washing",
           "brief": "Farmers Weekly reports booming demand for Bay of Plenty agri-drone operator Mike Visser's spraying and fertilising services, with greater lift capacity opening up new work such as washing commercial building roofs — and a separate Farmers Weekly piece on drone ownership shows the same XAG technology already at work in Hawke's Bay through operator Airborne Solutions.",
@@ -1831,24 +1852,6 @@
             {
               "l": "MBIE",
               "u": "https://www.mbie.govt.nz/science-and-technology/science-and-innovation/agencies-policies-and-budget-initiatives/gene-technology-regulation"
-            }
-          ]
-        },
-        {
-          "date": "22 Jul 2026",
-          "headline": "A Napier packhouse now runs on AI and robots — and kept all its people",
-          "brief": "<p><b>Taylor Corp</b>, a family-owned Napier apple grower more than a century old, rebuilt its packhouse after Cyclone Gabrielle with around <b>$30 million</b> of automation — an AI grader that photographs each apple about <b>500 times</b>, Aporo sorting robots and driverless forklifts — <b>doubling output</b> to 12,000–14,000 cartons a day while retraining, not replacing, its 80 packhouse staff.</p>",
-          "body": [
-            "When Cyclone Gabrielle tore through Hawke's Bay in early 2023, it destroyed Taylor Corp's Napier packhouse. Rather than rebuild it the way it was, the family-owned apple grower — in business for more than 100 years — spent around <b>$30 million</b> turning it into one of the most automated fruit-packing operations in the country.",
-            "At its heart is an AI grader that photographs every apple roughly <b>500 times</b> as it passes through, spotting splits, stem punctures, black spot and other defects faster and more consistently than a human eye, then sorting fruit by quality and how long it can be stored. Aporo robotic machines place the graded apples onto trays by size and colour, and autonomous mobile robots act as driverless forklifts, using sensors around the shed to learn when pallets are ready to move.",
-            "The payoff is scale. The packhouse now pushes out <b>12,000–14,000 cartons a day</b> — about 3,000 apples a minute, or roughly ten forty-foot shipping containers of export fruit daily — double what it managed before the rebuild. Part-owner Cameron Taylor puts the payback on the technology at about five years, while noting it \"goes so quick... it's outdated real quick.\"",
-            "The part Taylor is keenest to stress is what <i>didn't</i> happen: nobody lost their job. The roughly 80 packhouse staff — part of a seasonal workforce of about 400 — were retrained to run and maintain the machines rather than replaced by them. \"We've trained them to control the robots so we've actually upskilled them,\" he told RNZ, turning repetitive line roles into higher-value technical ones."
-          ],
-          "lens": "The template in miniature: import the technology, translate it to a local strength, keep the people and <em>upskill</em> them. It is exactly the kind of move that suits Hawke's Bay, where the bulk of New Zealand's apple crop still has to be graded and packed inside a narrow export window. Multiply Taylor Corp's approach across the Bay's packhouses, coolstores and wineries — pairing capital investment with retraining rather than redundancies — and you have the makings of a regional tech-growth strategy that lifts productivity without hollowing out the local workforce.",
-          "sources": [
-            {
-              "l": "RNZ",
-              "u": "https://www.rnz.co.nz/news/country/597616/ai-and-robots-help-hawke-s-bay-apple-exporter-double-processing-capacity"
             }
           ]
         }
