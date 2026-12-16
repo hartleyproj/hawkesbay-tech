@@ -1,33 +1,25 @@
 {
   "lead": {
     "chip": "c-econ",
-    "chipLabel": "Investment",
+    "chipLabel": "Agtech",
     "sector": "bay",
-    "date": "13 Dec 2026",
-    "headline": "Icehouse Ventures Tops NZ$255m, Now New Zealand's Biggest-Ever VC Fund",
-    "byline": "Auckland · what a record scale-up fund, and Napier's biggest-ever raise, mean for Bay founders",
-    "brief": "<p>New Zealand's venture capital market hit a new high this week. Pie Funds has committed NZD $7 million to Icehouse Ventures' Growth Fund III, taking total commitments past NZD $255 million, according to Icehouse Ventures. Icehouse says it is the largest venture capital fund ever raised in Aotearoa, with commitments open until the end of December.</p><p>The fund aims to back 20 Kiwi-founded tech scaleups, typically five to 10 years old, generating millions in revenue and ready to expand overseas. It is larger than Icehouse's first two growth funds combined — Growth Fund I raised NZD $110 million in 2021 and Growth Fund II raised NZD $122 million in 2023, a combined NZD $232 million, less than Fund III has raised alone. Icehouse chief executive Robbie Paul expects the pace of commitments to pick up further as the December deadline approaches.</p><p>KiwiSaver money is doing much of the heavy lifting: Pie joins Simplicity and Generate as investors in the fund, and by October those three KiwiSaver providers had committed at least NZD $190 million to Icehouse Ventures funds and portfolio companies, up from NZD $60 million at the close of Growth Fund II in 2024. This is Pie's second commitment to an Icehouse growth vehicle, after a NZD $10 million cornerstone investment in Growth Fund II gave its KiwiSaver members exposure to companies including Halter — which Icehouse's own 10-year retrospective names as its single largest position to date, now incorporated in the US alongside backers Blackbird Ventures and Rocket Lab founder Peter Beck. Pie also plans to lift the KiwiSaver share it puts into alternative assets such as venture capital from about 5% towards 10% over coming years.</p><p>The milestone lands days after Hawke's Bay's own record raise: Napier-founded commercial property software company Re-Leased secured a NZD $220 million Series C led by US growth equity firm FTV Capital, described as the largest publicly disclosed Series C round by a New Zealand-founded company. Founded in Napier in 2013, Re-Leased still does its product and engineering work out of Auckland and Napier even as it plans to hire around 100 more staff globally.</p>",
-    "lens": "Two separate milestones, but both point the same way for the Bay: serious scale-up capital is now flowing to New Zealand tech companies in a way it never has before, and Hawke's Bay already has proof it can produce a company — Re-Leased — that attracts the country's largest-ever Series C without pulling its engineering team out of Napier. Icehouse's own numbers are a useful caution as much as an inspiration: its single biggest win to date, Halter, has already reincorporated in the US, a reminder that this kind of capital tends to pull winners offshore unless founders and local backers work to keep real roots in the region. With Growth Fund III's NZD $255 million-plus window still open for new commitments until the end of December, and its stated appetite for five-to-ten-year-old, revenue-generating Kiwi scaleups, the practical task for Hawke's Bay's economic development agencies and angel investors is to actively put the region's next Re-Leased in front of that capital before the window shuts, rather than simply celebrating the last one after the fact.",
+    "date": "16 Dec 2026",
+    "headline": "Halter Nears $10 Billion Valuation After One of NZ's Biggest-Ever VC Raises",
+    "byline": "Auckland · 16 Dec 2026 · What the world's hottest cow-collar startup means for Hawke's Bay farms",
+    "brief": "<p>Kiwi agri-tech firm <b>Halter</b> has more than doubled in value to nearly $10 billion after completing what is likely to be one of the largest private venture capital funding rounds in New Zealand history, raising $470 million in a Series F capital raise. It's the second capital raise this year for the New Zealand founded and headquartered company, which also raised $377m in March, when the company was valued at $3.43b, however with the new capital raise Halter said its valuation had rocketed to $9.7b inside a year. Halter was founded by New Zealander Craig Piggott in 2016, and the company is headquartered in Auckland with around 500 staff across New Zealand and a total of 800 worldwide.</p><p>The round was led by Blackbird, alongside new investors ICONIQ and DST Global, with participation from Skip Capital, BOND, Founders Fund and Icehouse Ventures. Blackbird partner Sam Wong said the firm first invested when Halter had three customers and have doubled down every round since, calling the company more than just a product, a movement. Halter's New Zealand company director Josh Townsend said the capital raise was a great vote of confidence in the company and really exciting, while the company's announcement stated: \"We didn't start Halter to raise money, and we don't see this as a milestone.\"</p><p>The maker of solar-powered smart collars for cows that enable farmers to run virtual fencing has around 800 staff globally, with about 500 in New Zealand, and released its AI farming agent, Mav, earlier this year. Halter faced local competition from Gallagher's E-Shepherd virtual fencing product and was starting to see others emerge globally, and Townsend said he was not aware of any more capital raisings planned at this stage, but wasn't ruling out a public listing at some point.</p><p>Halter also ran its first employee share sale, with longer-term employees invited to sell a portion of vested shares to investors; every Halter employee is granted share options, and the vast majority of the team chose to keep 100% of their shares. Townsend said the capital raise allows Halter to push faster, bring forward product innovations and scale up New Zealand and global talent, adding the company's philosophy is to \"continue to innovate and push the product further\" as long as it keeps driving value for farmers.</p>",
+    "lens": "Halter is agri-tech, not Auckland tech — and that's exactly why it matters here. Hawke's Bay runs on sheep, beef and dairy country where virtual fencing and AI farm tools solve real, local problems: labour shortages, fencing costs after storm damage, and the daily grind of mustering hill country. With roughly 500 Halter jobs already in New Zealand and a company explicitly scaling up its global and domestic talent off the back of this raise, the practical question for the Bay isn't whether to admire Halter from afar, but whether local farmers become loud, early adopters and whether the region positions itself — through its ag-tech meetups, polytechs and grower groups — as a place Halter and companies like it want field, support and commercial staff based, rather than just customers. The billion-dollar story is Auckland's; the on-farm productivity story is ours to claim.",
     "sources": [
       {
-        "l": "Channel Life NZ",
-        "u": "https://channellife.co.nz/story/pie-funds-backs-icehouse-growth-fund-past-nzd-255m"
+        "l": "RNZ",
+        "u": "https://www.rnz.co.nz/news/business/3224548/agri-tech-firm-halter-nears-10b-value-after-another-big-capital-raise"
       },
       {
-        "l": "IT Brief NZ",
-        "u": "https://itbrief.co.nz/story/pie-funds-backs-icehouse-growth-fund-past-nzd-255m"
+        "l": "Farmers Weekly",
+        "u": "https://www.farmersweekly.co.nz/markets/business-as-usual-at-halter-after-470-million-capital-raise/"
       },
       {
-        "l": "Startup Daily",
-        "u": "https://www.startupdaily.net/topic/venture-capital/icehouse-ventures-tops-nz255m-for-new-zealands-biggest-vc-fund/"
-      },
-      {
-        "l": "NZ Herald",
-        "u": "https://www.nzherald.co.nz/business/icehouse-ventures-at-10-the-hits-the-misses-and-the-future-stars/S44N42QLOVDF7IBXP26X5RDLTI/"
-      },
-      {
-        "l": "B2B News",
-        "u": "https://b2bnews.co.nz/news/re-leased-raises-nz220m-in-nzs-biggest-series-c-round/"
+        "l": "Rural News Group",
+        "u": "https://ruralnewsgroup.co.nz/rural-news/rural-general-news/halter-series-f-funding-valuation-virtual-fencing"
       }
     ]
   },
@@ -39,6 +31,34 @@
       "chip": "c-ai",
       "tag": "The AI wave — and where a hands-on region can leap ahead of the dabblers.",
       "stories": [
+        {
+          "date": "16 Dec 2026",
+          "headline": "New Zealand Bans Fully AI-Generated Music From Official Charts",
+          "brief": "<p>New Zealand has followed Australia in cracking down on AI-generated music, with <b>Recorded Music NZ</b> introducing new eligibility rules for the Official Aotearoa Music Charts that take effect from <b>December 14</b>, less than four months after Australia's ARIA brought in a similar rule. Recordings made with generative AI must now be substantially human-made, comply with applicable laws and raise no concerns around streaming or chart manipulation to qualify for chart inclusion.</p>",
+          "body": [
+            "New Zealand has become the latest country to crack down on AI-generated music, with Recorded Music NZ introducing new eligibility rules for the Official Aotearoa Music Charts that take effect from December 14. The move comes less than four months after Australia's ARIA music industry body brought in a similar rule.",
+            "Under the new rules, recordings developed using generative AI must be substantially human-made, comply with applicable laws and raise no concerns around streaming or chart manipulation to qualify for chart inclusion. Recorded Music NZ will also have the power to retrospectively remove ineligible recordings from the charts, amend chart positions and withdraw accreditations.",
+            "Recorded Music NZ has emphasised the importance of recognising the people behind the music that resonates with audiences across Aotearoa, without stifling innovation or legitimate uses of AI.",
+            "The crackdown follows a string of controversies on both sides of the Tasman. In Australia, the push was informed by the success of Josh Fawaz's cover of Madonna's 'Like a Prayer', which became the most-played song on Australian radio and reached number four on two ARIA charts, after Fawaz updated the track's Spotify listing to disclose that its vocals and drums were AI-generated. ARIA chief executive Annabelle Herd backed the change, calling on 'all parties who have a role in deciding the music played and promoted to Australian audiences, particularly radio, to support human artistry and implement similar changes across their own code.'",
+            "New Zealand had its own flashpoint: in May, 'Celebrate Me', a track made with the AI tool Suno, went viral on TikTok and topped the iTunes charts in New Zealand, the US, the UK, France and Canada, fuelling debate over how AI-made tracks should be treated by official charts.",
+            "The move comes amid a wider industry reckoning with AI-generated content: music platform Tidal recently announced plans to ban AI-generated songs from its hub, consequently deleting all 29 million that are currently in the system."
+          ],
+          "lens": "There is no direct Hawke's Bay angle in this story, and it would be dishonest to pretend otherwise - this is a chart-eligibility rule set by Recorded Music NZ, not a regional tech or investment story. But it does land on every musician, producer and studio in the Bay, from Napier's recording spaces to Hastings and Havelock North artists building a streaming profile, because anyone releasing a track with AI-generated vocals, drums or instrumentation now needs to know where the 'substantially human-made' line sits before submitting for chart consideration. The practical move for the Bay is small but real: local arts organisations, tertiary creative-tech courses and any council-funded music programmes should make sure working musicians know these rules exist and understand the difference between using AI as a production tool and having AI generate the core performance, so nobody loses out on chart or awards eligibility through an avoidable compliance slip rather than a genuine creative choice.",
+          "sources": [
+            {
+              "l": "Far Out Magazine",
+              "u": "https://faroutmagazine.co.uk/new-zealand-latest-country-ban-ai-music-from-charts/"
+            },
+            {
+              "l": "Rolling Stone Australia",
+              "u": "https://au.rollingstone.com/music/music-news/new-zealand-bans-fully-ai-generated-music-from-charts-104280/"
+            },
+            {
+              "l": "Mubert",
+              "u": "https://mubert.com/blog/ai-music-chart-ban-new-zealand-australia"
+            }
+          ]
+        },
         {
           "date": "11 Dec 2026",
           "headline": "Microsoft Warns NZ and Australian Businesses: AI Is Making Cyberattacks Faster Than Defences Can Keep Up",
@@ -341,30 +361,6 @@
             {
               "l": "B2B News",
               "u": "https://b2bnews.co.nz/news/ghost-job-ads-and-ai-interviews-spark-nz-petition-for-ban/"
-            }
-          ]
-        },
-        {
-          "date": "04 Oct 2026",
-          "headline": "AI finally becomes an election issue, with ACT's Seymour leading the debate",
-          "brief": "<p>With New Zealand's 2026 election campaign under way, artificial intelligence has become a genuine talking point for the first time, with <b>Labour</b> publishing an AI policy and <b>Opportunity</b> outlining one of its own. ACT leader <b>David Seymour</b> told RNZ's Guyon Espiner his office had done <b>\"dummy runs\"</b> using AI for policy development, and said there should be <b>\"somebody in government\"</b> in charge of AI policy for New Zealand -- a position RNZ described as a near-enough endorsement of Labour's 'Office of AI' proposal.</p>",
-          "body": [
-            "New Zealand's political parties are only just starting to grapple publicly with how to manage the arrival of artificial intelligence, according to an RNZ analysis by John Hartevelt published on 3 October. Labour has published an AI policy and Opportunity has offered the outlines of one, and there was an attempt at a discussion on the issue during the first leaders' debate of the campaign.",
-            "The most interesting contribution so far, in RNZ's assessment, has come from ACT leader David Seymour. In an interview with RNZ's Guyon Espiner on Friday, Seymour reminded listeners of his background as an engineering graduate, and went on to engage with the issues AI presents for New Zealanders more thoughtfully and concretely than other politicians have managed to date.",
-            "Seymour said there should be \"somebody in government\" in charge of AI policy for New Zealand -- what RNZ called a near-enough endorsement of Labour's 'Office of AI' proposal. He also revealed that his office had used AI in a \"dummy run\" to cut through a lengthy policy development process in \"a very short space of time\", and said he had no issue with AI drafting Cabinet papers, provided the papers were still read and understood by ministers. RNZ noted the public service's resistance to adopting AI technologies for fear of being displaced was, in its assessment, misplaced.",
-            "The most controversial position Seymour took, however, was that it is unrealistic to think New Zealand can shape the way the global AI industry is regulated, though he said the country \"certainly could\" take a national position and regulate in its own context.",
-            "The Espiner interview was part of an RNZ Midday Report series questioning technology spokespeople from a range of parties about their hopes and fears for AI and the role of government in regulating it. In that conversation, Seymour pointed to the Ministry for Regulation's guidance that government should use AI but \"keep a human in the loop\", and argued the public sector had been too slow to adopt the technology, recalling the \"uproar\" that followed earlier, more minor uses of AI in government and in past campaign graphics. He raised the case of a man in Sydney who used AI to help develop a CAR-T therapy that cured his dog's cancer as an example of AI's potential, while warning of the risk that the technology could \"empower some lone wolf to do something truly awful\". On global rules, Seymour said New Zealand's government was \"probably not\" going to lead the world on AI, drew a comparison with social media regulation and the US Alabama v TikTok case, and said someone in government should be \"monitoring offshore developments\" to ensure the country remains \"a fast follower\".",
-            "Labour's spokesperson on the issue, Reuben Davidson, was separately interviewed by Espiner as part of the same analysis, RNZ reported."
-          ],
-          "lens": "There's no Hawke's Bay angle in this story directly -- it's a Wellington press-gallery piece about party positioning in the closing weeks of the campaign, not a regional development, so it would be dishonest to force a local connection. What it does signal for the Bay is indirect but real: whichever parties end up in government after the election will set the policy framework for things that do touch the region -- from any future 'Office of AI' of the kind Labour has proposed and Seymour appeared to endorse, to how fast or cautiously the public service is allowed to move in adopting AI tools, which could in time flow through to how EIT, the council or regional economic-development agencies access similar capability locally. The sensible move for Hawke's Bay business groups, the council and EIT is simply to watch this policy contest closely over the coming weeks rather than assume Wellington's AI debate is irrelevant -- and for local MPs and candidates to be asked directly, on the record, what an AI policy from their party would mean for provincial employers and growers, since right now that detail simply isn't part of the national conversation yet.",
-          "sources": [
-            {
-              "l": "RNZ",
-              "u": "https://www.rnz.co.nz/news/politics_election-2026/1687427/ai-has-finally-entered-the-election-campaign-arena"
-            },
-            {
-              "l": "RNZ",
-              "u": "https://www.rnz.co.nz/news/politics_election-2026/1680618/act-leader-david-seymour-doesn-t-see-why-ai-shouldn-t-write-government-cabinet-papers"
             }
           ]
         }
@@ -889,6 +885,28 @@
       "tag": "The digital plumbing — and the power crunch that makes regional energy strategic.",
       "stories": [
         {
+          "date": "16 Dec 2026",
+          "headline": "New Zealand's Data Centre Pipeline Hits Almost 6GW — and the Electricity Authority Has Already Leaned Toward Sharing the Grid Bill",
+          "brief": "<p>Transpower's connection pipeline lists <b>34 data centre enquiries totalling 5,995MW</b> — more than four-fifths of the country's record national peak demand of 7,415MW — while OIA documents show the Electricity Authority has already concluded that the transmission costs these projects trigger should mostly be <b>shared with other power customers on a \"benefit-basis,\"</b> rather than loaded entirely onto the data centres that cause them.</p>",
+          "body": [
+            "Transpower's load pipeline, updated 8 December 2026, lists 34 data centre connection enquiries totalling 5,995MW of requested grid capacity. Only 14 of those projects, adding up to 1,830MW, have reached a formal application or later, and five are in delivery. Transpower's own list warns that duplicates are possible, and separate MBIE figures show just 80MW of new data centre demand is actually expected to land in 2026/27. Against New Zealand's record national peak demand of 7,415MW, the 1,830MW of formal-stage enquiries amounts to about a quarter of that peak, and the full 5,995MW pipeline is more than four-fifths of it. MBIE's own projections have national data centre demand rising from 104MW in 2025 to over 400MW by 2035, while data centres' share of total electricity use is expected to grow from 0.6% in 2025 to between 1.6% and 2.2% by 2030.",
+            "New Zealand's dilemma is being read against overseas experience. Ireland's statistics office puts data centres at 22% of the country's metered electricity in 2024 and 23% in 2025, up from just 5% in 2015, and MBIE notes Ireland has had a de facto moratorium on new data centre connections since 2021; Ireland now makes new data centres bring their own power. In Australia, the market operator's 2026 electricity statement of opportunities lists 225 data centre projects with 67GW now in the connection process, up from 38GW previously — but about 36% of the projects on the 2025 list have since been cancelled. New Zealand has not settled its own rule, and the political backdrop remains unresolved: as of mid-December, the country's parties were still negotiating who would form the next government.",
+            "Separately, OIA documents obtained by Philip Crump show how the Electricity Authority itself has been weighing the cost question internally. Briefing notes prepared for the Authority's chief executive ahead of an RNZ interview in early 2026 recorded that new data centre enquiries showed <q>an expected load of 1140MW</q>. It is a question the Authority has been considering over the past year, and in one case it concluded that <q>Transmission costs would be shared with other customers on a benefit-basis</q>. The Authority also weighed the risk that treating data centres differently from other customers when charging for network services could invite disputes — including threats to leave if a company does not get a special deal, which could leave other customers paying for what the Authority calls <q>white elephants</q>. It confirmed that an AI data centre is <q>treated no different to any other transmission load customer (e.g. a dairy factory, a timber mill, a hospital, or an electricity distribution network that distributes power from the grid to households and businesses in rural or urban communities)</q>, and noted that a grid upgrade triggered by one customer may also improve reliability for others, so the benefits of new investment — not just its costs — can be shared. By contrast, the Authority's own note on a meeting with Australia's AEMO records that Australia is <q>Considering legislation to require data centres to pay for their own upstream network augmentation costs to facilitate their connection</q> — a stricter, cost-causer-pays approach New Zealand has not adopted.",
+            "Read together, the two sets of documents point the same way: whatever share of the 5,995MW pipeline is ultimately built, New Zealand's regulator has already leaned toward socialising at least part of the network investment data centres trigger across the wider customer base, on a benefit basis, rather than requiring each project to pay its own way in full."
+          ],
+          "lens": "None of the reporting behind this story places a data centre enquiry in Hawke's Bay, and nothing here suggests the region is in line to host one — the pipeline, the Ireland and Australia comparisons, and the Electricity Authority's cost-sharing deliberations are all playing out elsewhere. But the \"benefit-basis\" cost-sharing approach the Authority has already leaned toward matters here indirectly: if transmission costs triggered by data centres elsewhere in the country are spread across the customer base rather than charged solely to the companies that cause them, that is the kind of charging principle that flows through to every network's transmission bill, including the one Hawke's Bay's local lines company ultimately passes on to growers running cold-storage and irrigation pumps, wineries with energy-hungry processing, and ordinary households. The honest position is that Hawke's Bay has little direct lever over how the Authority finishes settling this question — it isn't a data centre location and isn't a party to the OIA documents or the AEMO comparison — so the sensible local response is to watch rather than lobby for a slice of the investment: council and the regional economic development agency should track how the Authority's benefit-basis approach is finalised and formalised, and be ready to make a submission if the eventual allocation methodology risks loading cost onto regions, like this one, that host none of the triggering load.",
+          "sources": [
+            {
+              "l": "Sulat AI & Tech News",
+              "u": "https://news.sulat.com/2026/12/14/transpower-data-centre-enquiries/"
+            },
+            {
+              "l": "Cranmer's Substack (Philip Crump)",
+              "u": "https://philipcrump.substack.com/p/who-will-pay-the-ai-power-bill"
+            }
+          ]
+        },
+        {
           "date": "10 Dec 2026",
           "headline": "Datagrid Pays Its Own Way Onto the Grid: Southland AI Campus Locks In 350MW Substation Deal With Transpower",
           "brief": "<p>Southland AI data centre developer Datagrid has signed a development agreement with Transpower to build a new substation at Makarewa, securing <b>350MW</b> of power for its planned <b>300MW</b> AI data centre campus. Datagrid already covered the cost of the substation's major equipment — four high-voltage transformers that could cost <b>more than US$10 million each</b> — under a pre-purchase deal signed in July 2026.</p>",
@@ -1163,28 +1181,6 @@
             {
               "l": "Datacom",
               "u": "https://datacom.com/nz/en/discover/press-release/new-office-a-signal-of-datacoms-commitment-to-hawkes-bay"
-            }
-          ]
-        },
-        {
-          "date": "27 Aug 2026",
-          "headline": "NZ's data-centre 'prize' just doubled to $120 billion — but so has the pushback",
-          "brief": "<p>Boston Consulting Group has almost doubled its estimate of what New Zealand's data-centre boom could be worth, with a report released on 20 August 2026 putting the prize at <b>$120 billion</b> in economic activity over the next decade, up from the <b>$70 billion</b> BCG modelled back in February 2026, on the back of a bigger modelled build of <b>1 gigawatt</b> of capacity. A construction programme of that scale could create about <b>3,500 jobs</b> at peak, but the boom is running into real friction: the Green Party wants a one-year moratorium over water and electricity worries, and engineers have raised their own water-consent concerns about the flagship Southland project.</p>",
-          "body": [
-            "<cite index=\"4-7,4-2\">Boston Consulting Group has almost doubled its estimate of what the data centre boom could be worth to New Zealand.</cite> <cite index=\"4-3\">Its latest report, released on 20 August 2026, puts the prize at $120 billion in economic activity over the next decade, up from the $70 billion BCG modelled back in February 2026.</cite> <cite index=\"4-5\">That jump reflects a larger modelled build of 1 gigawatt of capacity rather than the more modest scenario used earlier this year.</cite> <cite index=\"3-10\">BCG New Zealand managing director and partner Kelly Newton said: \"Between New Zealand's natural advantages, renewables development, stable political environment, and growing investor interest, it has the opportunity to move quickly to capture its slice of the global data centre pie, worth approximately $120 billion in economic activity.\"</cite>",
-            "The country is starting from a small base. <cite index=\"4-10\">Market research firm BMI reported in July 2026 that there is 172MW of capacity across 62 data centres, with another 89.1MW under construction and 313.4MW planned.</cite> <cite index=\"4-11\">BCG notes that around 80MW was added over five years, tripling the local market, with Microsoft and Amazon already running local cloud zones.</cite> <cite index=\"4-12\">A September 2025 NZTech report found the sector was already supporting $16.5 billion in ICT GDP and enabling $76.5 billion in knowledge-intensive services.</cite>",
-            "Two flagship projects show both the scale and the friction. <cite index=\"4-14\">Datagrid is preparing a 360MW facility at Makarewa north of Invercargill, which BMI calls the most transformative proposed development in the country.</cite> <cite index=\"17-14\">And earlier in August 2026, Contact Energy said it was exploring a potential 250MW data centre with CDC at Stratford in Taranaki.</cite> <cite index=\"17-15\">Contact chief executive Mike Fuge has called the wider opportunity a \"once-in-three-generations opportunity\", comparing it to frozen meat shipping in the 1870s and the wool boom of the 1950s.</cite> On jobs, <cite index=\"4-7\">BCG estimates a 1GW construction programme would create about 3,500 jobs at peak construction, with roughly 60% in electrical and mechanical trades and 21% in civil trades.</cite> <cite index=\"4-8\">Operational sites sustain about one role per megawatt, adding roughly 1,000 ongoing jobs and taking the total near 5,000.</cite>",
-            "The upside isn't going unquestioned. <cite index=\"17-1,17-4\">Engineers have raised water consent concerns over Datagrid, and Southlanders have pushed back on its promises.</cite> <cite index=\"17-2,17-5\">The Green Party wants a one-year moratorium on new builds over water and electricity worries.</cite> <cite index=\"17-6\">And public sentiment is soft: an Ipsos poll found only 35% of New Zealanders think AI's benefits outweigh its environmental costs, against a 49% global average.</cite> <cite index=\"17-8\">There's also a trades bottleneck: if 60% of construction jobs are electrical and mechanical — a sector already stretched thin — the build timeline itself is at risk.</cite> The clock is ticking for another reason too: <cite index=\"17-17\">traditional hubs like Singapore, Dublin and parts of the US are hitting hard limits on power, land and planning</cite>, which is part of what's driving the number up for challengers like New Zealand."
-          ],
-          "lens": "There is no data centre coming to Hawke's Bay in this story, and it would be dishonest to pretend otherwise — the flagship projects driving BCG's numbers are anchored in Southland and Taranaki, near existing generation and grid capacity the Bay doesn't have. Where the region genuinely intersects with this boom is the trades pipeline: BCG's own numbers show a 1GW build is overwhelmingly an electrical, mechanical and civil trades story, and the sector's warning that this workforce is 'already stretched thin' is exactly the kind of national skills shortage EIT and local apprenticeship schemes could train towards — with graduates able to work on projects nationwide rather than needing a centre on the doorstep. The honest move for Hawke's Bay is not to chase a data centre it's unlikely to win, nor to dismiss the Green Party's water and power concerns as someone else's problem, but to watch how Southland and Taranaki resolve those consenting fights, since any national rulebook that emerges will apply here too if the region's own growers, exporters or council services ever look to lean more heavily on domestic cloud and compute capacity.",
-          "sources": [
-            {
-              "l": "b2bnews.co.nz",
-              "u": "https://b2bnews.co.nz/news/nz-data-centres-a-120b-prize-bcg-report-says/"
-            },
-            {
-              "l": "People Matters ANZ",
-              "u": "https://anz.peoplemattersglobal.com/amp/news/workforce-planning/new-zealand-data-centre-boom-could-create-5000-jobs-51570"
             }
           ]
         }
@@ -2115,6 +2111,36 @@
   ],
   "headlines": [
     {
+      "date": "13 Dec 2026",
+      "chipLabel": "Investment",
+      "headline": "Icehouse Ventures Tops NZ$255m, Now New Zealand's Biggest-Ever VC Fund",
+      "byline": "Auckland · what a record scale-up fund, and Napier's biggest-ever raise, mean for Bay founders",
+      "brief": "<p>New Zealand's venture capital market hit a new high this week. Pie Funds has committed NZD $7 million to Icehouse Ventures' Growth Fund III, taking total commitments past NZD $255 million, according to Icehouse Ventures. Icehouse says it is the largest venture capital fund ever raised in Aotearoa, with commitments open until the end of December.</p><p>The fund aims to back 20 Kiwi-founded tech scaleups, typically five to 10 years old, generating millions in revenue and ready to expand overseas. It is larger than Icehouse's first two growth funds combined — Growth Fund I raised NZD $110 million in 2021 and Growth Fund II raised NZD $122 million in 2023, a combined NZD $232 million, less than Fund III has raised alone. Icehouse chief executive Robbie Paul expects the pace of commitments to pick up further as the December deadline approaches.</p><p>KiwiSaver money is doing much of the heavy lifting: Pie joins Simplicity and Generate as investors in the fund, and by October those three KiwiSaver providers had committed at least NZD $190 million to Icehouse Ventures funds and portfolio companies, up from NZD $60 million at the close of Growth Fund II in 2024. This is Pie's second commitment to an Icehouse growth vehicle, after a NZD $10 million cornerstone investment in Growth Fund II gave its KiwiSaver members exposure to companies including Halter — which Icehouse's own 10-year retrospective names as its single largest position to date, now incorporated in the US alongside backers Blackbird Ventures and Rocket Lab founder Peter Beck. Pie also plans to lift the KiwiSaver share it puts into alternative assets such as venture capital from about 5% towards 10% over coming years.</p><p>The milestone lands days after Hawke's Bay's own record raise: Napier-founded commercial property software company Re-Leased secured a NZD $220 million Series C led by US growth equity firm FTV Capital, described as the largest publicly disclosed Series C round by a New Zealand-founded company. Founded in Napier in 2013, Re-Leased still does its product and engineering work out of Auckland and Napier even as it plans to hire around 100 more staff globally.</p>",
+      "lens": "Two separate milestones, but both point the same way for the Bay: serious scale-up capital is now flowing to New Zealand tech companies in a way it never has before, and Hawke's Bay already has proof it can produce a company — Re-Leased — that attracts the country's largest-ever Series C without pulling its engineering team out of Napier. Icehouse's own numbers are a useful caution as much as an inspiration: its single biggest win to date, Halter, has already reincorporated in the US, a reminder that this kind of capital tends to pull winners offshore unless founders and local backers work to keep real roots in the region. With Growth Fund III's NZD $255 million-plus window still open for new commitments until the end of December, and its stated appetite for five-to-ten-year-old, revenue-generating Kiwi scaleups, the practical task for Hawke's Bay's economic development agencies and angel investors is to actively put the region's next Re-Leased in front of that capital before the window shuts, rather than simply celebrating the last one after the fact.",
+      "sources": [
+        {
+          "l": "Channel Life NZ",
+          "u": "https://channellife.co.nz/story/pie-funds-backs-icehouse-growth-fund-past-nzd-255m"
+        },
+        {
+          "l": "IT Brief NZ",
+          "u": "https://itbrief.co.nz/story/pie-funds-backs-icehouse-growth-fund-past-nzd-255m"
+        },
+        {
+          "l": "Startup Daily",
+          "u": "https://www.startupdaily.net/topic/venture-capital/icehouse-ventures-tops-nz255m-for-new-zealands-biggest-vc-fund/"
+        },
+        {
+          "l": "NZ Herald",
+          "u": "https://www.nzherald.co.nz/business/icehouse-ventures-at-10-the-hits-the-misses-and-the-future-stars/S44N42QLOVDF7IBXP26X5RDLTI/"
+        },
+        {
+          "l": "B2B News",
+          "u": "https://b2bnews.co.nz/news/re-leased-raises-nz220m-in-nzs-biggest-series-c-round/"
+        }
+      ]
+    },
+    {
       "date": "12 Dec 2026",
       "chipLabel": "Startups",
       "headline": "Napier-Founded Re-Leased Lands $220m in NZ's Largest Disclosed Series C Raise",
@@ -2809,24 +2835,6 @@
         {
           "l": "Startup Daily",
           "u": "https://www.startupdaily.net/topic/funding/kiwi-open-banking-fintech-qippay-pockets-nz5-million-for-25-stake/"
-        }
-      ]
-    },
-    {
-      "date": "16 Oct 2026",
-      "chipLabel": "Policy",
-      "headline": "Tech Leaders Warn NZ Risks Squandering $76 Billion Digital Prize Amid Political Short-Termism",
-      "byline": "National · 15 Oct 2026 — why Hawke's Bay's small firms and patchy rural broadband are exactly what this warning is about",
-      "brief": "<p>Technology leaders are <cite index=\"2-1\"><b>again warning New Zealand risks squandering its digital and economic potential</b> if political leaders continue to reset the nation's technological direction every three years</cite>. The warning came from the Tech Users Association (TUANZ), which <cite index=\"1-3\"><b>set out a strategic direction at this week's summit</b>, which needs investment, and long-term cross-party alignment</cite>. TUANZ chief executive Craig Young said: \"<cite index=\"1-4\"><b>What's urgently needed is certainty, coordination, and commitment across political lines to deliver a joined-up national strategy</b></cite>.\"</p><p>The numbers at stake are large: <cite index=\"1-5\"><b>digital services contributed about $17 billion in annual exports</b>, with <b>potential to generate $76 billion through artificial intelligence and other technologies</b></cite> — but that outlook is <cite index=\"1-6\"><b>severely constrained by fragmented, short-term political cycles and piecemeal party policies</b></cite>. TUANZ board member Haley Mortimer <cite index=\"1-7\">set out three strategic themes — empowering people, building resilience, and earning trust through innovation</cite> — but flagged serious gaps: <cite index=\"1-8\"><b>about one in 10 households lacking internet access</b></cite>, and <cite index=\"2-3\">New Zealanders <b>losing $200 million a year to online scams</b>, while <b>35 percent of small businesses</b> also suffered from insufficient cyber resilience</cite>.</p><p>Mortimer argued New Zealand's edge isn't scale: \"<cite index=\"2-4\"><b>While New Zealand will never be the largest tech market in the world, we can become one of the most trusted places in the world to innovate</b></cite>,\" she said, adding that \"<cite index=\"1-9\"><b>human oversight, data sovereignty, and digital inclusion must be designed into our systems</b> so that technology supports better decisions without removing human accountability</cite>.\" Young said <cite index=\"1-10\">technology was a driver of productivity, but needed a long-term view at the highest level of government</cite>, noting \"<cite index=\"1-14\"><b>we have to make the most of using every trick we have, and using every enabling technology that we can to boost our productivity</b></cite>.\"</p>",
-      "lens": "This is a warning tailor-made for a region like ours. The two numbers that should land hardest in Hawke's Bay are the one-in-ten households still without internet access, and the 35 percent of small businesses with insufficient cyber resilience — because this is a region built on exactly those small, often rural, horticulture- and tourism-dependent firms that TUANZ says are being left exposed while politicians restart the digital strategy every election cycle. The Bay won't move the $76 billion national AI opportunity on its own, but it can insist its own patch isn't the one left behind: local councils, growers' bodies and chambers of commerce could use this report as leverage to push for the connectivity and cyber-resilience basics — rural broadband gaps, basic cyber hygiene training for small exporters and packhouses — rather than waiting for a national strategy that TUANZ itself says keeps getting reset. Realistically, the region has little power over Wellington's political cycles, but it has every reason to make noise about being counted in whatever long-term plan eventually sticks.",
-      "sources": [
-        {
-          "l": "RNZ",
-          "u": "https://www.rnz.co.nz/news/business/1923469/nz-risks-squandering-digital-economic-potential-tech-leaders-say"
-        },
-        {
-          "l": "Scoop (RNZ republish)",
-          "u": "https://www.scoop.co.nz/stories/BU2610/S00135/nz-risks-squandering-digital-economic-potential-tech-leaders-say.htm"
         }
       ]
     }
