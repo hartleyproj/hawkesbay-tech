@@ -1,25 +1,25 @@
 {
   "lead": {
     "chip": "c-econ",
-    "chipLabel": "Agtech",
+    "chipLabel": "Cybersecurity",
     "sector": "bay",
-    "date": "16 Dec 2026",
-    "headline": "Halter Nears $10 Billion Valuation After One of NZ's Biggest-Ever VC Raises",
-    "byline": "Auckland · 16 Dec 2026 · What the world's hottest cow-collar startup means for Hawke's Bay farms",
-    "brief": "<p>Kiwi agri-tech firm <b>Halter</b> has more than doubled in value to nearly $10 billion after completing what is likely to be one of the largest private venture capital funding rounds in New Zealand history, raising $470 million in a Series F capital raise. It's the second capital raise this year for the New Zealand founded and headquartered company, which also raised $377m in March, when the company was valued at $3.43b, however with the new capital raise Halter said its valuation had rocketed to $9.7b inside a year. Halter was founded by New Zealander Craig Piggott in 2016, and the company is headquartered in Auckland with around 500 staff across New Zealand and a total of 800 worldwide.</p><p>The round was led by Blackbird, alongside new investors ICONIQ and DST Global, with participation from Skip Capital, BOND, Founders Fund and Icehouse Ventures. Blackbird partner Sam Wong said the firm first invested when Halter had three customers and have doubled down every round since, calling the company more than just a product, a movement. Halter's New Zealand company director Josh Townsend said the capital raise was a great vote of confidence in the company and really exciting, while the company's announcement stated: \"We didn't start Halter to raise money, and we don't see this as a milestone.\"</p><p>The maker of solar-powered smart collars for cows that enable farmers to run virtual fencing has around 800 staff globally, with about 500 in New Zealand, and released its AI farming agent, Mav, earlier this year. Halter faced local competition from Gallagher's E-Shepherd virtual fencing product and was starting to see others emerge globally, and Townsend said he was not aware of any more capital raisings planned at this stage, but wasn't ruling out a public listing at some point.</p><p>Halter also ran its first employee share sale, with longer-term employees invited to sell a portion of vested shares to investors; every Halter employee is granted share options, and the vast majority of the team chose to keep 100% of their shares. Townsend said the capital raise allows Halter to push faster, bring forward product innovations and scale up New Zealand and global talent, adding the company's philosophy is to \"continue to innovate and push the product further\" as long as it keeps driving value for farmers.</p>",
-    "lens": "Halter is agri-tech, not Auckland tech — and that's exactly why it matters here. Hawke's Bay runs on sheep, beef and dairy country where virtual fencing and AI farm tools solve real, local problems: labour shortages, fencing costs after storm damage, and the daily grind of mustering hill country. With roughly 500 Halter jobs already in New Zealand and a company explicitly scaling up its global and domestic talent off the back of this raise, the practical question for the Bay isn't whether to admire Halter from afar, but whether local farmers become loud, early adopters and whether the region positions itself — through its ag-tech meetups, polytechs and grower groups — as a place Halter and companies like it want field, support and commercial staff based, rather than just customers. The billion-dollar story is Auckland's; the on-farm productivity story is ours to claim.",
+    "date": "17 Dec 2026",
+    "headline": "NZ Cyber Rankings Slide to 73rd as Banks, Supermarkets and Media Reel From Attacks",
+    "byline": "Wellington, 16 Dec 2026 · what a national cyber slide means for Hawke's Bay councils, clinics and small business",
+    "brief": "<p>New Zealand is ranked low and going backwards in the latest globally recognised cybersecurity rankings. On the National Cyber Security Index, New Zealand ranked at 73rd with a score of <b>62.5 out of 100</b>, down from <b>65</b>. The discussion document in February referred to New Zealand's then-49th ranking as the lowest of the Five Eyes partners and said it ranked \"particularly poorly\" on cybersecurity of critical infrastructure and cyber crisis management. New Zealand was ranked next to Nigeria and alongside another 50 countries in a third tier for cybersecurity, behind 80 more advanced tier one and two countries, in 2024 UN rankings — a comparison Mitchell on Morning Report pushed back over. Associate National Security and Intelligence Minister Mark Mitchell told Morning Report on Wednesday, \"The government takes this extremely seriously and has been for a long time and has done an enormous amount of work to get us best prepared as a country.\"</p><p>The rankings land amid a genuine surge in incidents: banks, supermarkets, media organisations and public agencies have been dealing with major attacks in the past few weeks. New Zealand's National Cyber Security Centre is dealing with about one artificial intelligence-driven cyber attack a day, with its chief, Catriona Robinson, saying staff had been working at full capacity since November 2026 as attacks increased in scale and sophistication. New Zealand's Crown Law Office is investigating unauthorised access to one of its IT systems following a cyber attack late in November 2026, confirmed by a spokesperson for Acting Attorney-General Simeon Brown on Thursday, 10 December 2026. Woolworths, a major supermarket retailer, temporarily suspended online shopping in New Zealand and Australia this week following a further cyber security incident, RNZ also reported a potential breach of its own systems in late November 2026, while several regional New Zealand newspapers were affected by cyber attacks on 24 November 2026. The Reserve Bank of New Zealand has urged consumers to consider holding accounts with two separate banks as a safeguard against cyber attacks.</p><p>Despite the surge, the government won't say what, if any, extra resources it is committing. Phil Pennington has been trying to find out whether the Government is putting any extra resources into fighting the cyber attacks, and asked if anyone had sought or offered more at an urgent meeting of agency heads on 4 December — nobody would say. Mark Mitchell's two-line reply began, \"The incoming government will consider options and make decisions in the new term.\" The National Cyber Security Centre has had to fund its work on the Government's cyber action plan out of its existing budget, and a Cabinet paper from February admitted the plan wouldn't lift New Zealand's defences to the level of the threat, with the further work it described blanked out.</p>",
+    "lens": "This is a national story with an uncomfortable regional edge: the organisations taking hits — a public broadcaster, regional newspapers, a major supermarket chain, and the government's own legal office — are exactly the kind of resource-stretched entities Hawke's Bay's own councils, health providers, local media and SMEs resemble, and they are being targeted by attackers launching roughly one AI-driven assault a day nationally. With central government declining to say what extra resources it is committing and effectively punting firm decisions to \"the new term,\" the region cannot assume Wellington will move fast on its behalf. The sensible, low-drama response for Hawke's Bay is to not wait: councils and larger regional employers should use existing CERT NZ and NCSC guidance to pressure-test incident response plans now, local media and retailers should treat the Woolworths and regional-newspaper incidents as a direct warning rather than someone else's problem, and the region's business associations could usefully convene a plain-English cyber-readiness session before the holiday lull, when fewer staff are watching the systems and attackers know it.",
     "sources": [
       {
         "l": "RNZ",
-        "u": "https://www.rnz.co.nz/news/business/3224548/agri-tech-firm-halter-nears-10b-value-after-another-big-capital-raise"
+        "u": "https://www.rnz.co.nz/news/politics/3231941/new-zealand-slides-down-global-cybersecurity-rankings"
       },
       {
-        "l": "Farmers Weekly",
-        "u": "https://www.farmersweekly.co.nz/markets/business-as-usual-at-halter-after-470-million-capital-raise/"
+        "l": "Dimsum Daily",
+        "u": "https://www.dimsumdaily.hk/new-zealand-probes-cyber-attack-following-wave-of-breaches/"
       },
       {
-        "l": "Rural News Group",
-        "u": "https://ruralnewsgroup.co.nz/rural-news/rural-general-news/halter-series-f-funding-valuation-virtual-fencing"
+        "l": "The Democracy Project (News Briefing)",
+        "u": "https://www.democracyproject.org.nz/p/news-briefing-16-december-2026"
       }
     ]
   },
@@ -885,6 +885,26 @@
       "tag": "The digital plumbing — and the power crunch that makes regional energy strategic.",
       "stories": [
         {
+          "date": "17 Dec 2026",
+          "headline": "University of Auckland Academics Warn NZ Risks Becoming an 'Extraction Site' for Big Tech's AI Data Centres",
+          "brief": "<p>A commentary by three University of Auckland academics argues that New Zealand risks becoming an extraction site for Big Tech as AI data centre construction accelerates with little public consultation, pointing to Microsoft's second hyperscale build in Westgate, west Auckland, and a Datagrid AI data centre near Invercargill proposed at over <b>800,000 square feet</b>. The piece warns that national data centre power use, currently about <b>104MW</b>, could see newly proposed hyperscale AI facilities drive a <b>20x increase</b> in energy consumption, and calls for a national plan built on genuine engagement with mana whenua and local communities.</p>",
+          "body": [
+            "A commentary published by the University of Auckland, written by Dr Kerry McInerney, Dr Karly Burch and Dr Nicole Wegner, argues that debates about data centre development are about far more than the data centres themselves. The piece opens with the observation that No one likes a surprise new neighbour – least of all when that neighbour turns out to be a giant data centre. It notes that in September 2026, Microsoft began construction on a new hyperscale data centre in Westgate, west Auckland, its second in the area, with the first data centre built to \"power cloud-based software and AI tools\", and the second expected to do the same.",
+            "The authors are sharply critical of how little public scrutiny accompanied the new build: the new data centre's construction only came to public light because a journalist from the Herald happens to live in the local area and drove by the site. The company has a website providing information about construction plans and how they will affect traffic and pedestrian access to the area, on which it claims the company is committed to \"working closely with local communities as construction progresses\", but there was no public announcement when the project commenced. The authors contrast this with the political climate around the original deal, noting that in 2020, when Jacinda Ardern's Labour government first announced a lucrative data centre partnership with Microsoft, there was little public outcry in New Zealand, but since then hyperscale AI data centre development has become a contentious political issue, as the recent US midterm elections show, making Microsoft's lack of public consultation even more striking.",
+            "On scale, the piece explains that data centres themselves are not the problem — as Microsoft points out, they are an essential part of digital infrastructure, and what matters is their design, size, and scale. AI data centres are often large, occupying at least 10,000 square feet of space (approximately 929 square metres), or two basketball courts, and Microsoft's data centres are each over 100,000 square feet (10,000 square metres). The biggest proposal is further south: the Datagrid AI data centre in Makarewa near Invercargill is proposed to be over 800,000 square feet.",
+            "On power, the authors are stark: hyperscale AI data centres affect local communities and national energy grids. New Zealand uses about 104MW of power for all data centres, including Microsoft's first hyperscale data centre built in Westgate, but newly proposed hyperscale AI data centres, including the Datagrid AI centre in Southland, are expected to have a 20x increase in energy consumption. Because of this, they argue, given that this extra demand could drive up power prices, surely public consultation should be prioritised before new data centre projects are consented – let alone constructed.",
+            "The commentary pushes back on the industry's framing of the build-out as unavoidable: the drive to build massive data centres in New Zealand is often justified as an economic necessity — without them, we risk falling behind in the global economy — but the demand is being driven in large part by AI companies, who are happy to cover the world with data centres to achieve this. The authors frame the central question as who benefits from the building of data centres: average New Zealanders, or overseas tech billionaires and their company shareholders? They also flag an environmental caveat: not all proposed AI data centres built in New Zealand will use air cooling or power from sustainable energy sources, and focusing on individual data centres obscures the wider picture — without a clearly articulated national plan for responsible AI data centre development, New Zealand could end up locked into an unsustainable future that reflects the interests of technology companies.",
+            "The conclusion is a call to action: without a clear plan, development will continue in a haphazard fashion, leading to uneven results that could harm local communities, and the authors insist that data centre development must be handled responsibly and prioritise meaningful engagement with mana whenua and communities living nearby."
+          ],
+          "lens": "There is no Hawke's Bay data centre project in this story, and the honest answer is that the direct impact here is limited — the hyperscale build-out described is happening in Westgate and Southland, not Hastings or Napier, and nothing in this piece points to Bay land, power or investment being sought. What it does mean for the region is indirect but real: the national debate over who sets the rules for AI infrastructure — on power allocation, public consultation and whether mana whenua and communities get a genuine seat at the table before consent rather than after construction starts — will shape the electricity market and planning norms every region, including Hawke's Bay, operates within. The warning that Microsoft's Westgate build proceeded with a construction-hours website but no public announcement is a cautionary template local councils and iwi should note: if any future proposal ever eyed Hawke's Bay's grid capacity or land, the lesson from this commentary is that consultation has to be demanded up front, not assumed. For now, the more honest and useful move for the Bay is to stay a watchful bystander: local IT and cloud-services firms can keep serving growers, wineries and small business with the cloud-hosting work they already do, while council and regional voices weigh in on the national policy debate about who data centre growth should actually serve, rather than chasing a hyperscale project that, on this evidence, is not coming here.",
+          "sources": [
+            {
+              "l": "University of Auckland",
+              "u": "https://www.auckland.ac.nz/en/news/2026/12/10/nz-extraction-site-big-tech.html"
+            }
+          ]
+        },
+        {
           "date": "16 Dec 2026",
           "headline": "New Zealand's Data Centre Pipeline Hits Almost 6GW — and the Electricity Authority Has Already Leaned Toward Sharing the Grid Bill",
           "brief": "<p>Transpower's connection pipeline lists <b>34 data centre enquiries totalling 5,995MW</b> — more than four-fifths of the country's record national peak demand of 7,415MW — while OIA documents show the Electricity Authority has already concluded that the transmission costs these projects trigger should mostly be <b>shared with other power customers on a \"benefit-basis,\"</b> rather than loaded entirely onto the data centres that cause them.</p>",
@@ -1147,42 +1167,6 @@
               "u": "https://www.theprofit.co.nz/abb-napier-ai-data-centre-power-protection-hawkes-bay/"
             }
           ]
-        },
-        {
-          "date": "26 Sep 2026",
-          "headline": "Datacom pushes sovereign AI infrastructure past $200m with fifth NZ data centre",
-          "brief": "<p>Datacom has <b>acquired T4's Auckland data centre for an undisclosed sum</b>, expanding its sovereign New Zealand footprint to <b>five sites</b> and taking its committed local infrastructure investment past <b>$200m</b>. The <b>5,200sqm East Tāmaki facility</b>, with 1,500sqm of net usable raised floor space, will be upgraded for AI-ready, high-density workloads, including liquid cooling.</p>",
-          "body": [
-            "Datacom has acquired T4's Auckland data centre for an undisclosed sum, expanding its sovereign New Zealand footprint to five sites and strengthening in-country capability. Chief executive Greg Davidson said the deal, combined with Datacom's four existing New Zealand data centres and planned investment in the new site, means the company has committed more than $200m to building out its data-centre capability in New Zealand, adding that with greenfield data-centre investment opportunities being a focus, this investment level is expected to increase.",
-            "The acquired facility spans 5,200 square metres, including 1,500 square metres of net usable, column-free raised floor space, and is located in East Tāmaki, Auckland, supporting multiple public and private sector organisations. It joins Datacom's existing data centres in Auckland, Hamilton, Wellington and Christchurch, and Datacom did not disclose how much it paid for the site.",
-            "Datacom will invest in the site so it can support AI-ready and high-density workloads including liquid cooling, ensuring the facility can scale to meet evolving compute and performance demands. Datacom Director of Data Centres Matt Neil said the deal was \"a strong fit for our existing portfolio\" that lets the company keep delivering \"highly resilient, energy efficient facilities backed by local expertise and 24/7 support,\" and separately said the facility enables customers to \"access modern, AI-ready infrastructure without compromising on sustainability, security or local control.\" Davidson said sovereign infrastructure is now \"a critical priority for organisations that need certainty over where their data resides, how it is governed and how reliably it can be accessed,\" and framed the acquisition as building infrastructure that lets customers \"operate with confidence, with a strong local foundation and the ability to connect into global platforms when needed.\"",
-            "On the seller's side, T4 chief executive Dean Addie said the deal reflects T4's long-term strategy to focus investment on regional data-centre infrastructure across New Zealand, saying the transition \"allows us to accelerate our regional expansion while ensuring customers in major centers continue to be supported by a trusted local New Zealand operator.\" Founded in 2021, T4 already operates a data centre in Whangarei and is planning another on New Zealand's South Island; Futurum Group's analysis noted Addie framed the sale itself as \"strengthening New Zealand's sovereign data centre capability.\"",
-            "Futurum Group's analysis of the deal argues that Datacom's owned-and-operated model, rather than a partnership or resale arrangement, gives it direct control over sovereignty assurances at a time when hyperscaler commitments to local regions can shift with global capacity priorities, and that the transaction reinforces a broader pattern of organisations demanding in-country infrastructure backed by local expertise and round-the-clock support. It also notes Datacom's owned model, combined with its AirTrunk partnership for hyperscale access in Australia, gives customers a hybrid path without sacrificing sovereignty, and frames Datacom as signalling it intends to be \"the last operator standing in the sovereign NZ tier,\" since scale reduces per-unit operating costs, supports 24/7 local staffing, and enables the continuous capital reinvestment AI-era infrastructure demands.",
-            "The Futurum report flags several open questions: whether government agencies accelerate sovereign colocation commitments given the expanded five-site footprint; how rival New Zealand data-centre operators reposition on AI-readiness, pricing or partnerships over the next two quarters; and whether Datacom's expanded capacity feeds through into measurable growth in AI consulting and managed-services revenue, noting that Futurum's own 2H 2026 channel partner survey found 86.7% of channel partners cite AI consulting as a top growth driver."
-          ],
-          "lens": "This is an Auckland infrastructure deal, not a Hawke's Bay one — there is no Bay site, consent or investment attached to it, and it would be dishonest to pretend otherwise. But it matters here because Datacom is not a distant hyperscaler: it operates a Hastings office, and its own leaders describe the value to regional customers as the breadth of the company's national expertise, 'skills spanning a vast number of areas from security to AI, apps to cloud, networking to running our own data centres.' That means a fifth sovereign, AI-ready data centre strengthens the same national infrastructure Datacom's Hawke's Bay consultants already plug local clients into, whether that's councils, growers or processors wanting sovereign data storage or AI tools without sending workloads overseas. What the Bay could reasonably do is treat this as a prompt, not a windfall: local organisations already using Datacom, or considering it, should ask whether the expanded, liquid-cooled Auckland capacity changes pricing, latency or compliance options available to them, rather than assume anything changes automatically. What it should not do is read this as a signal that a data centre is coming to Hawke's Bay — nothing in the reporting suggests that, and the region's realistic position is as a well-served customer of national infrastructure, not a host site.",
-          "sources": [
-            {
-              "l": "Futurum Group",
-              "u": "https://futurumgroup.com/insights/datacom-bets-200m-on-sovereign-ai-infrastructure-in-new-zealand/"
-            },
-            {
-              "l": "Datacom",
-              "u": "https://datacom.com/nz/en/insights/press-release/datacom-acquires-t4-s-auckland-data-centre"
-            },
-            {
-              "l": "Reseller News",
-              "u": "https://www.reseller.co.nz/article/4152752/datacom-acquires-t4-groups-auckland-data-centre.html"
-            },
-            {
-              "l": "DataCenterDynamics",
-              "u": "https://www.datacenterdynamics.com/en/news/new-zealands-datacom-acquires-auckland-data-center-from-t4/"
-            },
-            {
-              "l": "Datacom",
-              "u": "https://datacom.com/nz/en/discover/press-release/new-office-a-signal-of-datacoms-commitment-to-hawkes-bay"
-            }
-          ]
         }
       ]
     },
@@ -1193,6 +1177,36 @@
       "chip": "c-space",
       "tag": "New Zealand’s launch industry — with its pad inside the Hawke’s Bay region.",
       "stories": [
+        {
+          "date": "17 Dec 2026",
+          "headline": "Rocket Lab's Secret Midnight Launch From Mahia Sparks BlackSky Satellite Guessing Game",
+          "brief": "<p>Rocket Lab fired an Electron rocket off Launch Complex 1 on the Mahia Peninsula at 1:34 a.m. NZDT on 15 December, only confirming the launch on social media after the satellite was already in orbit. The unannounced \"Insight In Shining Armor\" mission was Electron's 23rd launch of 2026 and the company's 102nd mission overall, and independent observers have linked the confidential payload to BlackSky's Gen-3 satellite fleet.</p>",
+          "body": [
+            "Rocket Lab pulled off a launch nobody saw coming from Launch Complex 1 on the Mahia Peninsula, with an Electron lifting off at 1:34 a.m. NZDT on 15 December on what Space.com described as a previously unannounced mission. The company only revealed what had happened afterwards, posting on X that the \"Insight In Shining Armor\" mission launched today at 1:34 a.m. NZDT with a single Earth-imaging satellite for a confidential customer.",
+            "According to Rocket Lab's own mission page, the rocket delivered its payload to a 470km orbit with an inclination of 42 degrees, and the mission used Rocket Lab's mission-proven Motorized Lightband separation system. Rocket Lab's investor relations team confirmed the flight was Rocket Lab's 102nd overall and 23rd launch of 2026, extending the Company's annual launch cadence record while maintaining a 100% mission success rate for the year.",
+            "True to the mission's secrecy, Rocket Lab has not named the customer. Space.com noted the company had been similarly secretive about a Sept. 10 launch, which it called \"Happily Ever Faster,\" and experts speculated that mission lofted a next-gen Earth-observation craft for the Virginia geospatial intelligence company BlackSky. Aerospace Global News drew the same comparison for the new flight, reporting that it was echoing a September mission linked to BlackSky's Gen-3 fleet, and noting that publicly available satellite records also list a Gen-3 launch coinciding with Rocket Lab's 'Happily Ever Faster' mission.",
+            "Rocket Lab's own release framed the launch as a showcase of its end-to-end model: beyond the ride to orbit, the company said supplying its own Motorized Lightband separation system to the customer was helping to reduce mission complexity and accelerate the timeline-to-orbit for their constellation. The release also pointed to Electron's growing track record, calling it the world's most frequently launched small-lift orbital rocket."
+          ],
+          "lens": "Every one of these launches, confidential or not, lifts off barely an hour's drive from Hastings and Napier - this was the 23rd Electron flight of 2026 and the 102nd overall from the same stretch of Mahia coastline. For Hawke's Bay that cuts two ways: there is real, if largely invisible, economic activity happening on the region's own doorstep, but a confidential-customer launch generates none of the local trade, tourism or supply-chain spending that a publicised mission with viewing parties and media attention does - nobody knew this one was happening until the satellite was already in orbit. The honest takeaway is that the Bay's leverage here is still mostly about proximity and workforce, not ownership of the activity itself: councils and tourism operators can keep promoting Space Coast viewing spots for the launches Rocket Lab does announce, while local schools, polytechs and employers should keep building the practical skills pipeline - technicians, range and logistics staff, engineers - that a pad launching more than twenty times a year genuinely needs, rather than waiting for Rocket Lab's secrecy to lift.",
+          "sources": [
+            {
+              "l": "Space.com",
+              "u": "https://www.space.com/space-exploration/launches-spacecraft/rocket-lab-electron-surprise-launch-confidential-customer-insight-in-shining-armor"
+            },
+            {
+              "l": "Rocket Lab",
+              "u": "https://rocketlabcorp.com/missions/launches/insight-in-shining-armor/"
+            },
+            {
+              "l": "Rocket Lab Investor Relations",
+              "u": "https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-launches-102nd-electron-mission-and"
+            },
+            {
+              "l": "Aerospace Global News",
+              "u": "https://aerospaceglobalnews.com/news/rocket-lab-secret-earth-observation-satellite-launch/"
+            }
+          ]
+        },
         {
           "date": "06 Dec 2026",
           "headline": "UK and New Zealand Detail Liability-Sharing Rules for Satellite-Servicing and Debris-Removal Missions",
@@ -1508,35 +1522,6 @@
             {
               "l": "The Motley Fool",
               "u": "https://www.fool.com/investing/2026/09/08/rocket-lab-s-next-neutron-milestone-is-a-pad-delivery-not-a-launch-i-d-hold-off-on-buying-the-stock/"
-            }
-          ]
-        },
-        {
-          "date": "03 Sep 2026",
-          "headline": "Another Japanese Radar Satellite Rises From Mahia as Rocket Lab Notches 94th Electron Launch",
-          "brief": "Rocket Lab successfully launched its 94th Electron rocket from Mahia at 12:01am NZST on 3 September 2026, deploying a StriX Earth-imaging satellite for Japan's Synspective into a 575km low Earth orbit. The mission, named 'Owl Around The World', was Rocket Lab's 15th launch of 2026, extended a 100% mission success record for Synspective, and left 16 further dedicated Synspective missions booked on Electron before 2030.",
-          "body": [
-            "Rocket Lab's 94th Electron rocket lifted off from Launch Complex 1 at Mahia at 12:01am NZST on 3 September 2026, in a mission named 'Owl Around The World'. Electron successfully deployed the latest StriX Earth-imaging satellite to a 575km low Earth orbit for Synspective, further building out the Japanese company's synthetic aperture radar (SAR) imaging constellation, which supplies data for urban development planning, construction and infrastructure monitoring, and disaster response.",
-            "The launch was Rocket Lab's 15th of the year and its 94th Electron mission overall, and the company noted Electron remains the world's most frequently launched small-lift orbital rocket. It was also Rocket Lab's 11th dedicated launch for Synspective, for which it has been the sole launch provider since 2020, and today's flawless delivery continued a 100% mission success record across all Synspective launches to date. As part of the partnership, a specially-configured Electron fairing was built to match the exact dimensions of the StriX satellite.",
-            "Synspective still has another 16 missions booked on Electron to deploy the remainder of its constellation before 2030, meaning Mahia's launch pad is set to keep firing regularly on the company's behalf for years to come. Commentary from Simply Wall St framed the repeat business as central to the debate over Rocket Lab's investment story, noting the mission 'tests how reliable, repeat business really looks in practice' as the company tries to show a high launch cadence plus in-house spacecraft and services can turn into durable, higher-margin space infrastructure revenue rather than one-off launches."
-          ],
-          "lens": "This is another routine but real reminder that the Bay hosts the only regularly firing orbital rocket pad in the Southern Hemisphere, on the Mahia Peninsula, and that pad's calendar is now booked for years just for one Japanese customer. The direct economic upside for the wider Bay beyond Mahia itself remains modest on what's in these sources: nothing here points to Hastings or Napier suppliers, jobs, or investment tied to this specific launch. What is notable is the purpose of the payload itself — this SAR constellation is built to feed disaster response and infrastructure monitoring, capabilities that matter to any region exposed to floods, storms and seismic risk. Hawke's Bay could reasonably ask whether it has any stake, now or later, in how such Earth-observation data gets used locally, rather than only hosting the launch pad that sends it skyward. What the region could do in the meantime is treat the predictable cadence as an asset rather than background noise — councils and tourism operators could build reliable launch-viewing and educational offerings around a schedule that now runs to 2030, and local schools could use the steady drumbeat of near-monthly launches as a hook for STEM engagement. What it should not do is oversell this single mission as a Bay economic story; the honest read is that Rocket Lab's Mahia pad is a strategic regional landmark and a source of civic pride, but the manufacturing, contracts and jobs described in these sources sit with Rocket Lab and Synspective, not with Hawke's Bay businesses.",
-          "sources": [
-            {
-              "l": "GlobeNewswire (Rocket Lab Corporation)",
-              "u": "https://www.globenewswire.com/news-release/2026/09/02/3355246/0/en/mission-success-rocket-lab-launches-94th-electron-mission.html"
-            },
-            {
-              "l": "StockTitan",
-              "u": "https://www.stocktitan.net/news/RKLB/mission-success-rocket-lab-launches-94th-electron-1jkddot4erkm.html"
-            },
-            {
-              "l": "Yahoo Finance / Simply Wall St",
-              "u": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-rklb-marks-94th-181026906.html"
-            },
-            {
-              "l": "Rocket Lab Corp (Owl Around The World mission page)",
-              "u": "https://rocketlabcorp.com/missions/launches/owl-around-the-world/"
             }
           ]
         }
@@ -2110,6 +2095,28 @@
     }
   ],
   "headlines": [
+    {
+      "date": "16 Dec 2026",
+      "chipLabel": "Agtech",
+      "headline": "Halter Nears $10 Billion Valuation After One of NZ's Biggest-Ever VC Raises",
+      "byline": "Auckland · 16 Dec 2026 · What the world's hottest cow-collar startup means for Hawke's Bay farms",
+      "brief": "<p>Kiwi agri-tech firm <b>Halter</b> has more than doubled in value to nearly $10 billion after completing what is likely to be one of the largest private venture capital funding rounds in New Zealand history, raising $470 million in a Series F capital raise. It's the second capital raise this year for the New Zealand founded and headquartered company, which also raised $377m in March, when the company was valued at $3.43b, however with the new capital raise Halter said its valuation had rocketed to $9.7b inside a year. Halter was founded by New Zealander Craig Piggott in 2016, and the company is headquartered in Auckland with around 500 staff across New Zealand and a total of 800 worldwide.</p><p>The round was led by Blackbird, alongside new investors ICONIQ and DST Global, with participation from Skip Capital, BOND, Founders Fund and Icehouse Ventures. Blackbird partner Sam Wong said the firm first invested when Halter had three customers and have doubled down every round since, calling the company more than just a product, a movement. Halter's New Zealand company director Josh Townsend said the capital raise was a great vote of confidence in the company and really exciting, while the company's announcement stated: \"We didn't start Halter to raise money, and we don't see this as a milestone.\"</p><p>The maker of solar-powered smart collars for cows that enable farmers to run virtual fencing has around 800 staff globally, with about 500 in New Zealand, and released its AI farming agent, Mav, earlier this year. Halter faced local competition from Gallagher's E-Shepherd virtual fencing product and was starting to see others emerge globally, and Townsend said he was not aware of any more capital raisings planned at this stage, but wasn't ruling out a public listing at some point.</p><p>Halter also ran its first employee share sale, with longer-term employees invited to sell a portion of vested shares to investors; every Halter employee is granted share options, and the vast majority of the team chose to keep 100% of their shares. Townsend said the capital raise allows Halter to push faster, bring forward product innovations and scale up New Zealand and global talent, adding the company's philosophy is to \"continue to innovate and push the product further\" as long as it keeps driving value for farmers.</p>",
+      "lens": "Halter is agri-tech, not Auckland tech — and that's exactly why it matters here. Hawke's Bay runs on sheep, beef and dairy country where virtual fencing and AI farm tools solve real, local problems: labour shortages, fencing costs after storm damage, and the daily grind of mustering hill country. With roughly 500 Halter jobs already in New Zealand and a company explicitly scaling up its global and domestic talent off the back of this raise, the practical question for the Bay isn't whether to admire Halter from afar, but whether local farmers become loud, early adopters and whether the region positions itself — through its ag-tech meetups, polytechs and grower groups — as a place Halter and companies like it want field, support and commercial staff based, rather than just customers. The billion-dollar story is Auckland's; the on-farm productivity story is ours to claim.",
+      "sources": [
+        {
+          "l": "RNZ",
+          "u": "https://www.rnz.co.nz/news/business/3224548/agri-tech-firm-halter-nears-10b-value-after-another-big-capital-raise"
+        },
+        {
+          "l": "Farmers Weekly",
+          "u": "https://www.farmersweekly.co.nz/markets/business-as-usual-at-halter-after-470-million-capital-raise/"
+        },
+        {
+          "l": "Rural News Group",
+          "u": "https://ruralnewsgroup.co.nz/rural-news/rural-general-news/halter-series-f-funding-valuation-virtual-fencing"
+        }
+      ]
+    },
     {
       "date": "13 Dec 2026",
       "chipLabel": "Investment",
@@ -2817,24 +2824,6 @@
         {
           "l": "BusinessDesk",
           "u": "https://www.businessdesk.co.nz/companies/startups/simplicity-kiwisaver-invests-50m-into-icehouse-ventures-growth-fund/22UYPSZ66BAK3FFAEPRAXMMYIA/"
-        }
-      ]
-    },
-    {
-      "date": "20 Oct 2026",
-      "chipLabel": "Fintech",
-      "headline": "Auckland Open-Banking Fintech Qippay Banks NZ$5m as Payments Funding Wave Hits ANZ",
-      "byline": "Auckland · what a fresh fintech raise means for Hawke's Bay's growers, wineries and small exporters",
-      "brief": "<p>Payments technology featured prominently in this week's startup funding activity across Australia and New Zealand, with payments-focused startups in Australia and New Zealand securing $20.3 million in equity funding this week. Auckland-based open banking fintech Qippay has raised NZ$5 million (A$4m), with Australian investor All Roads Wholesale Fund taking a 25% stake in parent business Qippay Group. The deal is expected to complete this week and will support Qippay's growth in New Zealand, including new financial and data infrastructure capabilities, as the fintech also explores a potential Australian expansion using the Consumer Data Right. Melbourne companies Archa and RedOwl raised $11 million and $5.3 million respectively alongside Qippay's raise, with Archa also securing a separate $50 million debt facility.</p><p>Qippay, founded in 2021 by Ashley Lake-Johns and Wayne Deas, builds open banking infrastructure that connects payments with Consumer Data Right services, helping businesses reduce payment costs, automate administrative work and access more current financial information. The startup is based at Auckland Council's GridAKL innovation hub, currently employs six full-time staff, and plans to grow its team to between 12 and 15. All Roads founder and managing director David Palmer will join the Qippay board, having identified commercial potential across the fund's wider financial services interests, including mortgage applications, financial advice, tax and accounting services. The three companies plan to use their funding to develop products, expand their customer bases and build financial infrastructure.</p>",
-      "lens": "Open banking is exactly the kind of plumbing that matters more in a region like Hawke's Bay than the funding headline suggests — wineries, orchards and packhouses live and die by cashflow timing, invoice reconciliation and getting paid on time across long, multi-party supply chains from grower to exporter to retailer. A better-capitalised Qippay building new 'financial and data infrastructure' is a reminder that the tools to fix that friction are being built now, mostly in Auckland, and local firms don't have to wait for a Hawke's Bay-based equivalent to benefit — Business Hawke's Bay, the Hi-Tech Hawke's Bay network and the region's accountants and banks could usefully road-test what open banking payments actually unlock for seasonal, export-heavy businesses. The harder, honest point is that Qippay's raise also underlines how modest and Auckland-centric NZ's fintech capital still is — six staff, a $5m cheque, one GridAKL desk — so the region's real opportunity isn't chasing this particular company, it's making sure Hawke's Bay's own fast-growing agritech and food-tech founders have the same easy path to a GridAKL-style hub and the same investor attention when their turn comes.",
-      "sources": [
-        {
-          "l": "nstartup",
-          "u": "https://nstartup.me/news/3734c38b-3cb6-4fa8-9991-e5432989dc6a"
-        },
-        {
-          "l": "Startup Daily",
-          "u": "https://www.startupdaily.net/topic/funding/kiwi-open-banking-fintech-qippay-pockets-nz5-million-for-25-stake/"
         }
       ]
     }
