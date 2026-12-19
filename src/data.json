@@ -360,6 +360,24 @@
       "tag": "The renewable boom — and why the sunny, storm-hit Bay has more at stake than most.",
       "stories": [
         {
+          "date": "20 Dec 2026",
+          "headline": "Rooftop Solar Boom Hits a Metering Wall as Complaints Pile Up",
+          "brief": "<p>New Zealand's rooftop solar fleet now stands at <b>88,151 residential installations and 526.6 MW of capacity</b> as at the end of October, up from <b>75,097 connections</b> at the end of 2025 &mdash; that's <b>13,054 new systems in ten months</b>, with the average new system now <b>8-9 kW</b>. But complaints to Utilities Disputes about solar have risen <b>14-fold</b>, from 58 in 2022/23 to about 830 in the most recent year, with metering the single biggest driver as installers cop the blame for delays outside their control.</p>",
+          "body": [
+            "The Electricity Authority counts 88,151 residential solar installations and 526.6 MW of capacity as at the end of October, up from 75,097 connections at the end of 2025. That is 13,054 new systems in ten months, and the average new system is now 8-9 kW. Rooftop solar has gone mainstream faster than anyone planned.",
+            "The problem is what happens after the panels go up. Complaints to Utilities Disputes about solar have gone from 58 in 2022/23 to about 830 in the most recent year, a 14-fold rise, and metering is the single biggest driver. Utilities Disputes' October report shows solar now makes up 5.2 percent of all electricity complaints, up from 3.7 percent a year earlier, with 18 percent of solar complaints reaching deadlock. Of the 219 solar metering complaints in the past year — a third of all solar complaints — 80 involved delays installing or activating import/export meters and 27 involved gaps between what the solar app showed and what actually landed on the bill. Customers also struggle to tell whether they need a new meter or just a remote reconfiguration, and installers are wearing reputational damage from meter delays they do not control.",
+            "SolarZero's collapse still looms over the sector. As Rewiring Aotearoa chief executive Mike Casey puts it, \"it's impossible to talk about residential rooftop solar in New Zealand without talking about the collapse of government-backed market leader SolarZero\". Its subscription model spared customers a $20,000-plus upfront bill in exchange for long contracts under which the company owned the gear. Professor Alex Sims says former SolarZero customers moved to a successor servicer faced \"radical term alterations\", including lost guaranteed pricing, and that 20-year contracts could effectively restart on a house move. Utilities Disputes Commissioner Neil Mallon has flagged the risks of such deals, including lost roof warranty cover and steep exit costs.",
+            "The sales pitch is part of the problem too: Utilities Disputes says 86 percent of solar marketing complaints relate to promised returns not materialising, echoing Stuff's accounts of households whose systems fell short of projections. The smart move, as the industry itself concedes, is for retailers, metering providers and installers to agree on clear timelines, shared data and honest savings projections now."
+          ],
+          "lens": "Hawke's Bay has been one of New Zealand's keenest regions for rooftop solar uptake, so this metering friction is not a distant problem — it is a preview of what the Bay's own, fast-growing household fleet is likely to hit next. With 88,151 residential solar installations now connected nationwide and 13,054 systems added in just ten months, the gap between installation and activation is no longer a rounding error: it is already driving a 14-fold rise in complaints, with metering the single biggest cause. The practical risk for the Bay is that local installers end up absorbing blame for meter and connection delays that are actually a nationwide bottleneck, turning what should be a good-news story about households cutting their power bills into a trust problem. What the region could do is get ahead of it: local lines companies and retailers serving Napier and Hastings could publish clear, specific timeframes and criteria for when a new meter versus a remote reconfiguration is needed, so households aren't left guessing after they've already paid for a system. What it should do is treat this as a consumer-protection issue as much as a technical one — making sure any Bay households who signed up with SolarZero or similar subscription providers understand the lost warranty cover and steep exit costs Utilities Disputes has flagged, and pushing, through industry bodies, for the regulatory clarity on meters and connections that the rest of the country is clearly still missing.",
+          "sources": [
+            {
+              "l": "B2B News",
+              "u": "https://b2bnews.co.nz/news/solar-complaints-up-14-fold-as-metering-trips-up-savings/"
+            }
+          ]
+        },
+        {
           "date": "16 Dec 2026",
           "headline": "Genesis Breaks Ground on 55MW Leeston Solar Farm, Part of $2 Billion Renewables Push",
           "brief": "<p>Genesis Energy has officially broken ground on its <b>55 MW Leeston Solar Farm</b> on New Zealand's South Island. <span>Genesis said the 55 MW solar farm, being built on a leased 111-hectare site near the town of Leeston, will feature about 106,000 solar panels and once operational will generate about 110 GWh of renewable electricity each year.</span> Australia-headquartered Beon Energy Solutions has been contracted to design and construct the solar farm. Leeston is one of five solar projects Genesis either has operating or under development, part of what the company says is almost $2 billion in new renewable generation and battery storage by 2032.</p>",
@@ -629,33 +647,6 @@
             {
               "l": "pv magazine Australia (Karioi consent)",
               "u": "https://www.pv-magazine-australia.com/2025/03/05/nz-developer-lands-council-consent-for-110-mw-solar-project/"
-            }
-          ]
-        },
-        {
-          "date": "29 Aug 2026",
-          "headline": "Hawke's Bay Airport opens the books on a 12-17MW solar farm beside the runway",
-          "brief": "<p>Hawke's Bay Airport has opened an Expression of Interest process seeking delivery and co-investment partners for a proposed <b>12-17MW</b> solar farm on a <b>24-hectare</b> site northwest of its runways, serving the Napier and Hastings region, with generation equivalent to the annual electricity consumption of about <b>3,000</b> Hawke's Bay households. It follows an earlier mutual decision by the airport and Manawa Energy, now owned by Contact Energy, not to pursue a much larger 45MW solar development.</p>",
-          "body": [
-            "Hawke's Bay Airport Limited's proposed solar farm has reached what it calls an important milestone, with an Expression of Interest (EOI) process now open for delivery and co-investment partners on a proposed 12-17MW solar PV power plant. The project would be built on a 24-hectare parcel of airport land northwest of the runways, serving the Napier and Hastings region, with estimated generation capability equivalent to the annual electricity consumption of approximately 3,000 Hawke's Bay households.",
-            "Airport chief executive Nick Flack said the project would establish an important infrastructure foundation for an aviation future expected to rely more heavily on renewable electricity, as much as 20 times greater than it is today by 2050. \"The solar farm will enable the airport and the region's sustainable growth and ensure we can continue to serve the changing needs of airlines flying people in and out of our region. And in the meantime, it will support our region's transition to a more resilient energy future,\" Flack said.",
-            "The EOI announcement follows an earlier mutual decision by Hawke's Bay Airport and Manawa Energy, now owned by Contact Energy, not to pursue a much larger 45MW solar development. Flack said infrastructure projects of this nature often go through several iterations as feasibility, commercial viability, technical requirements and business priorities are tested. \"After exploring the options with Manawa, both parties agreed the best path forward was for the airport to continue developing plans for a smaller, fit-for-purpose solar farm that better aligns with our long-term requirements,\" he said.",
-            "Flack said no final investment decision has been made, but feasibility work supports progressing the project to the EOI stage to inform the airport's preferred delivery, ownership and investment model. That work is expected to happen over the next 12 months, alongside consenting, engineering, cultural and community engagement workstreams, with the project remaining subject to cultural, aeronautical and environmental consents and feasibility. Flack singled out engagement with local stakeholders: \"We want to acknowledge the constructive input and ongoing engagement we've received from a number of local stakeholders, including Mana Ahuriri Trust, Unison and other regional entities.\"",
-            "The airport's EOI sits within a wider run of solar activity in and around Hawke's Bay. Lodestone Energy and Centralines began construction on the 31.5MWp Central Hawke's Bay solar plant in July 2026, a 50:50 joint venture with the local lines company expected to reach commercial operation by autumn 2027. Further north, Aquila Clean Energy has energised its 38MW solar PV plant in the Bay of Plenty, part of a national utility-scale solar pipeline that has expanded quickly in New Zealand."
-          ],
-          "lens": "This is about as direct a Hawke's Bay story as the sector gets: regionally owned airport land, a regionally sized project, and a CEO explicitly framing it as building resilience for the region's energy future rather than just the airport's balance sheet. But it's worth being clear-eyed about where this actually sits: there is no final investment decision, the airport itself says the next 12 months are about testing delivery, ownership and investment models alongside consenting and engineering work, and this is already the second, scaled-down version of the project after a 45MW plan with Manawa Energy was mutually dropped. The near-term opportunity is narrow but real, an EOI, not a build, so it's a moment for Hawke's Bay and wider New Zealand contractors, electricians, civil firms and engineering consultancies to get in early on delivery and operations-and-maintenance tenders, and for local investors, including the iwi and lines-company interests the airport has already been engaging, to weigh a co-investment stake rather than see it go entirely to an outside fund. Hastings and Napier councils, as joint owners of the airport, and regional business groups have a direct stake in making sure that engagement translates into local involvement, given the project could still change shape again before a shovel goes in the ground. Set against the Central Hawke's Bay and Bay of Plenty projects also under way, it is one more piece of a genuinely growing regional solar pipeline, but for now it remains a foundation for future decisions rather than a committed build.",
-          "sources": [
-            {
-              "l": "Scoop",
-              "u": "https://www.scoop.co.nz/stories/BU2608/S00293/hawkes-bay-airport-advances-solar-farm-plans.htm"
-            },
-            {
-              "l": "BayBuzz",
-              "u": "https://baybuzz.co.nz/airport-solar-farm-now-boarding/"
-            },
-            {
-              "l": "PV Tech",
-              "u": "https://www.pv-tech.org/hawkes-bay-airport-in-new-zealand-opens-expression-of-interest-for-12-17mw-solar-pv-plant/"
             }
           ]
         }
@@ -1527,6 +1518,28 @@
       "tag": "Robotics, AI and biotech remaking the primary sector the Bay lives on.",
       "stories": [
         {
+          "date": "20 Dec 2026",
+          "headline": "Halter Hits $9.7b Valuation as Kiwi Cattle-Collar Firm Raises $470m",
+          "brief": "<p>Auckland agritech company Halter has raised <b>$470 million</b> in its latest funding round, taking its valuation to <b>$9.7 billion</b> — more than double what it was worth at the start of the year. The company has now sold more than <b>2.5 million</b> solar-powered cattle collars worldwide, with more than <b>1 million</b> sold in New Zealand, and is putting fresh capital into new farming tools, hiring, and expansion into South America and Canada.</p>",
+          "body": [
+            "Halter, the Auckland-based maker of GPS-enabled, solar-powered cattle collars, has raised $470 million in its latest funding round, taking its valuation to $9.7 billion — more than double what it was worth at the start of the year. Venture capital firm Blackbird led the latest funding round, joined by two new investors, ICONIQ and DST Global.",
+            "Halter was founded in 2016 by Craig Piggott, with the idea of giving farmers the ability to move cattle and put up virtual fences from their phones. The Auckland-based company has now sold more than 2.5 million of its solar-powered cattle collars worldwide, with more than a million sold here in New Zealand, and to keep up with demand, Halter said it had manufactured more than a million collars in the past three months alone. To date, farmers have drawn more than 1.5 million kilometres of virtual fencing through the Halter app.",
+            "Some of the money will go towards developing new tools to help farmers manage pasture and animal health, as well as hiring more staff in New Zealand, Australia and the United States. Halter also has plans to expand into Argentina, Uruguay, Brazil and Canada. It also launched its own AI farming adviser, Mav, and a grazing tool specifically for beef farmers. Mav is currently available to New Zealand dairy farms on Halter's Pro and Unlimited plans during beta, connecting Halter's existing livestock, pasture, mating, health and grazing data into an assistant that can recommend action. Halter says changes require farmer approval and that Mav is designed to support, rather than replace, veterinarians and consultants. Separately, Halter has reported that its collars are now worn by approximately one million New Zealand dairy cows, or about 21% of the national dairy herd.",
+            "\"Halter was built on Kiwi farms, with Kiwi farmers telling us — pretty bluntly at times — what works and what doesn't,\" Piggott said. Blackbird partner Sam Wong said, \"We first invested when Halter had three customers and have doubled down every round since.\" \"Our team backed Halter before most people had heard of it, and plenty of startups promise that'll pay off one day,\" Piggott said."
+          ],
+          "lens": "Halter's growth story so far has been written in New Zealand's dairy country, not in Hawke's Bay, where the land and the headlines belong to apples, grapes and squash more than milking sheds. No Bay business or farm features in this funding story — this is Auckland capital, Blackbird, ICONIQ and DST Global money, flowing into a company built on dairy farms elsewhere. But two things are worth the region's attention. First, the beef-specific grazing tool Halter has now launched is a genuine point of relevance for Hawke's Bay's sheep-and-beef country inland from the plains: virtual fencing and herd-health monitoring are the kind of tools that could, in principle, matter on hill country the way they have on dairy platforms — though Halter itself frames its AI adviser Mav as a support for, not a replacement of, vets and consultants, and the real test of any of this technology is whether it holds up through a tough season on hard country, not just in a pitch deck. Local beef farmers and industry advisors have reason to watch for early access rather than wait for a sales call. Second, the scale of this raise — a Kiwi-founded agritech going from a phone-fencing idea to a $9.7 billion valuation in under a decade — is a proof point the Bay's own smaller agritech and horticultural data start-ups can point to when chasing investors. The honest move for local economic-development efforts isn't to chase a Halter-style unicorn directly — the Bay's advantage lies in orchard and vineyard-facing robotics and data tools, not pastoral dairy — but to keep backing that actual strength as the more realistic path to serious capital.",
+          "sources": [
+            {
+              "l": "1News",
+              "u": "https://www.1news.co.nz/2026/12/16/kiwi-agritech-company-halter-valued-at-97b-after-raising-470m/"
+            },
+            {
+              "l": "Living Whitepaper",
+              "u": "https://www.livingwhitepaper.com/whitepaper/agriculture/"
+            }
+          ]
+        },
+        {
           "date": "16 Dec 2026",
           "headline": "NZ Dairy-Tech Firm Herd-i Raises NZ$8m to Sharpen AI Lameness Detection, Eye US Expansion",
           "brief": "<p>New Zealand agritech company Herd-i has raised <b>NZ$8 million</b> from existing shareholders to further develop its computer-vision herd-monitoring technology for dairy farmers, and to fund expansion into the <b>US</b>.</p>",
@@ -1803,28 +1816,6 @@
             {
               "l": "NZ Herald",
               "u": "https://www.nzherald.co.nz/nz/us-demand-for-apple-industry-robotics-driving-change-at-hawkes-bay-manufacturer/VPEQRWGRGRH6ZF6IMCWFWMTF7E/"
-            }
-          ]
-        },
-        {
-          "date": "25 Jul 2026",
-          "headline": "NZ's Gene Tech Bill grinds through Parliament — and Hawke's Bay's orchards and vineyards are watching closely",
-          "brief": "<p>New Zealand's <b>Gene Technology Bill</b> — which would loosen a near-30-year regime that has effectively kept gene editing out of the field — is grinding through Parliament, but it <b>stalled ahead of its second reading</b> amid coalition negotiations, with New Zealand First withholding support until it is satisfied the rules are safe. Around <b>15,000 people</b> submitted on the bill, most of them opposed, and the outcome will shape whether fruit, wine and dairy breeders here can use gene-editing tools already embraced in Australia, Japan, the EU and England.</p>",
-          "body": [
-            "New Zealand's gene technology framework is being rewritten for the first time in a generation. Genetically modified organisms are currently regulated under the Hazardous Substances and New Organisms (HSNO) Act 1996, which has effectively confined gene editing to the laboratory, and the replacement Gene Technology Bill — first proposed in late 2024 and written into National's coalition agreements with ACT and New Zealand First — would set up a dedicated regulator to allow wider, controlled use.",
-            "That regulator would sit inside the Environmental Protection Authority as a single decision-maker, backed by an administrative office, a Technical Advisory Committee and a Māori Advisory Committee. The Health Select Committee reported the bill back on 10 October 2025, recommending changes before it advances — but progress then stalled ahead of the second reading. Originally intended to pass by the end of 2025, the bill has been held up by coalition negotiations, with New Zealand First's Winston Peters telling supporters it was \"going nowhere\" unless the party was satisfied it posed no danger.",
-            "The debate cuts both ways. ACT wants gene technology liberalised and has objected to the proposed Māori advisory role; Labour's Reuben Davidson warned the bill bundles widely accepted uses like medical research with \"far riskier outdoor uses\" in a \"rushed approach\"; and the Greens' Steve Abel cast it as \"radical de-regulation\" that threatens the GMO-free status New Zealand markets overseas. The organic sector — worth about $1.2 billion — warned that once GMOs are \"released there is no containment, no co-existence.\"",
-            "For the primary sector the appeal is faster breeding. The government argues modern gene-editing tools — already used in places like Australia, Japan, the EU and England — could speed the development of disease-resistant, drought-tolerant or higher-yielding plant varieties, precisely the kind of innovation orchards, packhouses and wineries are chasing as climate pressure and labour costs bite. The question the bill has not yet resolved is how to unlock that upside without forfeiting the premium some export buyers pay for GM-free New Zealand produce."
-          ],
-          "lens": "If a workable Gene Technology Bill eventually passes, Hawke's Bay's apple, pear, stonefruit and grape programmes — already leaning on AI and robotics for grading and disease detection — could pair that data with faster, locally bred genetics instead of importing overseas varieties. But the honest picture is unsettled: the bill has <em>stalled</em>, the Māori advisory role and the country's GMO-free marketing edge are still being fought over, and much of the region's export premium rests on a clean, natural story that gene editing could complicate. The practical move for the Bay is to engage now — growers, iwi land trusts and councils should be in the consultation shaping the regulator, and exporters should weigh gene-edited yield gains against the buyers who pay extra precisely because the fruit <em>isn't</em> modified.",
-          "sources": [
-            {
-              "l": "RNZ",
-              "u": "https://www.rnz.co.nz/news/political/594873/political-parties-negotiate-controversial-gene-technology-bill-as-progress-stalls"
-            },
-            {
-              "l": "MBIE",
-              "u": "https://www.mbie.govt.nz/science-and-technology/science-and-innovation/agencies-policies-and-budget-initiatives/gene-technology-regulation"
             }
           ]
         }
