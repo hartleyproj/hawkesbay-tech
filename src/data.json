@@ -1,33 +1,25 @@
 {
   "lead": {
     "chip": "c-econ",
-    "chipLabel": "Agtech",
+    "chipLabel": "Cybersecurity",
     "sector": "bay",
-    "date": "21 Dec 2026",
-    "headline": "Kiwi Cow-Collar Giant Halter Hits $8 Billion Valuation After $385m Raise",
-    "byline": "Auckland · 16-18 Dec 2026 · what NZ's biggest agtech unicorn means for Hawke's Bay's pastoral farmers",
-    "brief": "<p>New Zealand startup Halter has ended 2026 with a bang, announcing on Wednesday that it had raised $385 million in a Series F at a valuation of $8 billion. The round was led by Blackbird alongside new investors ICONIQ and DST Global, with participation from Skip Capital, BOND, Founders Fund and Icehouse Ventures. Blackbird partner Sam Wong said: \"We first invested when Halter had three customers and have doubled down every round since. After beating every forecast for eight quarters in a row, with growth accelerating at scale across three continents, we are delighted to again lead this investment round.\"</p><p>It is a staggering run: in March, Peter Thiel's Founders Fund led Halter's $314.5 million Series E at a $2.86 billion valuation, making this Halter's second mega-raise of the year. Mechanical engineer Craig Piggott founded Halter in 2016, aged 22, with backing from his former boss, Rocket Lab founder Peter Beck. Halter develops solar-powered cow collars that allow farmers to manage their cattle's movements remotely, using sound and vibration to guide cows — first used to establish virtual fences and since expanded to grazing planning and even fertility tracking. The company manufactured more than a million collars in the past quarter alone, with global sales now topping 2.5 million collars, including more than 360,000 in Australia. This year Halter launched a collar that connects directly to satellite, so it doesn't need towers or cell coverage, as well as grazing and heat and calving detections, and an AI-powered advisor that turns data points into herd management recommendations.</p><p>The new funding will go into faster product development with deeper animal health and pasture tools, bigger commercial, field and support teams across the US, New Zealand and Australia, and expansion into new markets including Argentina, Uruguay, Brazil and Canada. Halter also held its first employee share sale, but the company says it is in no rush to go public and will focus on expanding and supporting farmers.</p>",
-    "lens": "Hawke's Bay is hill-country sheep, beef and dairy heartland — exactly the terrain virtual fencing was built to solve, replacing miles of wire with an app-drawn boundary and giving farmers real-time control over stock without quad bikes or helicopters. The fact that Halter's technology has leapt from three customers to a global, satellite-connected herd-management platform worth $8 billion in under a decade shows how fast agtech can scale out of New Zealand paddocks into world markets — and it's a live reminder to Hawke's Bay's farming sector that the next wave of productivity gains on the land will likely arrive as software and sensors, not just genetics and fertiliser. The region can't manufacture a unicorn overnight, but Hawke's Bay's farm advisory services, A&P shows and regional economic agencies could usefully treat Halter's expansion as a prompt to actively showcase and trial next-generation virtual fencing and herd-health tools with local sheep, beef and dairy operations, rather than waiting for the technology to arrive. Equally, Halter's funding list — Blackbird, Icehouse Ventures, Founders Fund — is a reminder of how concentrated serious venture capital still is in Auckland; if Hawke's Bay wants its own agtech ideas to get anywhere near that kind of backing, building visible links into those networks matters more than waiting for them to notice the regions.",
+    "date": "22 Dec 2026",
+    "headline": "PM Says Cyber Threat 'Gripped Up' as Hacks Cascade Through Woolworths, HEB Construction and David Jones",
+    "byline": "Wellington · 22 Dec 2026 — a month of national breaches lands just as the Bay's shops and builders head into the Christmas rush",
+    "brief": "<p>New Zealand has spent December tracking a wave of cyber incidents that has now reached the Prime Minister's desk. <b>Woolworths in New Zealand and Australia shut down its supermarkets' online shopping and Everyday Rewards services on 8 December after it identified potential unauthorised activity by cyber criminals</b>, and <b>by 15 December there were reports of some empty shelves at Woolworths stores across the country due to the technological issues</b>. On <b>18 December it was confirmed NZ customers' Everyday Rewards data may have been accessed as part of the cyberattack after all</b>.</p><p>Woolworths wasn't alone. <b>HEB Construction emailed former staff on 15 December to say it has had a cyber incident and their personal information is affected</b>, with the email stating <b>\"HEB Construction recently detected unauthorised access by an unknown third party to an external system we use for employee management.\"</b> Days later, <b>on 17 December David Jones sent an email to customers saying it was continuing to manage a cybersecurity incident that had impacted customer information</b>.</p><p>Today, <b>with Australia holding national crisis meetings over the recent cyber attacks, caretaker Prime Minister Christopher Luxon said the government has been \"monitoring and actively all over this threat for a number of months now\"</b>, describing it as <b>\"old-school classic denial of server attacks and phishing expeditions that actually are creating vulnerabilities,\"</b> and <b>urging people to check the National Cyber Security Centre website</b>. He said <b>the government was \"very well coordinated\" and there was \"heavy engagement\" from senior ministers</b>, adding: <b>\"Doesn't mean that we're not going to encounter attacks, but we have very good visibility of what's happening, and more importantly, we have good action in the sense of, and good connection, because as soon as we hear something, we're sharing it with other parts of the system.\"</b> \"You know, we've got this,\" Luxon said. \"<b>We've got it gripped up.</b>\"</p><p>The run of breaches has also prompted questions about whether New Zealand's rules are keeping up: <b>Auckland University senior law lecturer Nikki Chamberlain says New Zealand's privacy laws are not strong enough to protect consumers in the face of global cyber breaches</b>, while commercial law professor <b>Gehan Gunasekara said New Zealand consumers were not in a strong position to seek redress for global data breaches</b>, arguing <b>New Zealand's legislation was playing catch-up with rapidly evolving online technologies</b>.</p>",
+    "lens": "None of the companies named are Hawke's Bay firms, but the exposure runs straight through the region: Woolworths' supermarkets and the Everyday Rewards app are how a large share of Napier and Hastings households do their weekly shop, so the empty-shelf disruption and the later confirmation that Kiwi loyalty data may have been accessed will have landed here exactly as everywhere else. The honest take is that there's little new for the Bay to 'do' about a national retailer's breach beyond what any customer should — watch for Woolworths' own notifications, change any reused passwords, and treat unexpected emails about rewards accounts or vouchers with suspicion. Where local agency actually exists is with the region's own small and medium employers — from packhouses to construction firms in HEB's own sector — who hold the same kind of staff and customer records that were exposed this month, often with far less dedicated IT support than a listed retailer. The Prime Minister's advice today, to check the NCSC site and lean on basic cyber hygiene rather than wait for an incident, is as relevant to a Hastings employer as to a supermarket chain, and legal experts now warning that NZ's privacy law only requires 'reasonable steps' rather than guaranteed protection is a reminder that compliance alone won't keep a local business off the next list. With Christmas trading at its peak, now is the moment for Bay businesses to quietly confirm their own systems, and their third-party suppliers, aren't the next name added.",
     "sources": [
       {
-        "l": "Forbes Australia",
-        "u": "https://www.forbes.com.au/news/entrepreneurs/halter-8-billion-biggest-startup-raises-2026/"
+        "l": "RNZ",
+        "u": "https://www.rnz.co.nz/news/politics/3313723/luxon-says-nz-has-cyber-threat-gripped-up-amid-global-attacks"
       },
       {
-        "l": "SmartCompany",
-        "u": "https://www.smartcompany.com.au/startupsmart/kiwi-cattle-collar-startup-halter-valued-8-billion-after-385-million-capital-raise/"
+        "l": "RNZ",
+        "u": "https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks"
       },
       {
-        "l": "Startup Daily",
-        "u": "https://www.startupdaily.net/topic/funding/kiwi-cattle-collar-agtech-halter-hits-8-billion-valuation-after-385m-series-f/"
-      },
-      {
-        "l": "VIR (Vietnam Investment Review)",
-        "u": "https://vir.com.vn/halter-raises-au-385m-series-f-at-au-8b-valuation-167363.html"
-      },
-      {
-        "l": "Matrix News",
-        "u": "https://web.matrixnews.in/news/yzrpujrjcjkkm/halter-raises-385m-reaching-an-8bn-valuation"
+        "l": "RNZ",
+        "u": "https://www.rnz.co.nz/news/business/3278555/new-zealand-privacy-laws-lagging-behind-in-face-of-cyber-breaches-experts-say"
       }
     ]
   },
@@ -370,6 +362,25 @@
       "tag": "The renewable boom — and why the sunny, storm-hit Bay has more at stake than most.",
       "stories": [
         {
+          "date": "22 Dec 2026",
+          "headline": "Meridian Wins Consent for First South Island Solar Farm — 200MW Swannanoa Project Signals More Grid Growth Ahead",
+          "brief": "Meridian Energy, described as New Zealand's largest renewable electricity generator, has secured development consent to build the 200 MW Swannanoa Solar Farm in North Canterbury — what would be the gentailer's first solar farm on the South Island, with the design allowing for the potential addition of a battery energy storage system.",
+          "body": [
+            "Meridian Energy, New Zealand's largest renewable electricity generator, has secured consent to build a 200 MW solar farm on the country's South Island, adding to its growing pipeline of renewable energy developments. The company confirmed it has been granted development consent to construct the Swannanoa Solar Farm in North Canterbury, which would be the gen-tailer's first solar farm on New Zealand's South Island.",
+            "The proposed solar farm is planned for an approximately 252-hectare site about 12 kilometres northwest of Christchurch, and would feature about 415,000 solar panels, generating an estimated 355 GWh of renewable electricity each year once operational. The facility would connect to the national grid via existing high-voltage transmission lines that stretch across the property.",
+            "Meridian, which holds about 19% of New Zealand's retail connections, said the proposal also allows for the potential addition of a battery energy storage system (BESS), which would provide further flexibility to support the country's electricity system.",
+            "Meridian Chief Executive Mike Roan said securing consent for the Swannanoa project is an exciting milestone, and another example of the progress the company is making in building out a strong pipeline of renewable energy projects to help meet New Zealand's growing electricity needs. \"New Zealand needs much more renewable electricity to meet growing demand, and projects like Swannanoa could play an important role in delivering it,\" he said, adding that Meridian's growing pipeline of development projects offers \"huge potential\" to strengthen New Zealand's electricity supply.",
+            "Meridian said the projects it has delivered so far, and those planned over the next three years, will together deliver almost 2,500 GWh of new annual generation — a 6% increase to the electricity system. The Swannanoa Solar Farm project is still subject to a final investment decision by Meridian's board."
+          ],
+          "lens": "Swannanoa sits in North Canterbury and has no direct Hawke's Bay link — this is not a Bay story dressed up as one, and it would be dishonest to pretend otherwise. What it does confirm, on Meridian's own account, is the scale of the national build-out under way: the country's largest renewable generator says its delivered-and-planned pipeline will add almost 2,500 GWh of new annual generation, a 6% lift to the whole electricity system, and frames projects like Swannanoa as a direct response to growing demand. For the Bay, the honest takeaway is modest: this is evidence of the appetite and balance-sheet capacity that a major gentailer is currently deploying into large-scale solar-plus-battery sites with good grid access, not a signal of any specific investment heading this way. If local lines companies, council planners or landowners want a slice of that national pipeline, the lesson from Swannanoa is about what made the site attractive — flat, formerly productive land near existing high-voltage transmission — rather than any guarantee that capital is waiting for a Hawke's Bay address.",
+          "sources": [
+            {
+              "l": "pv magazine Australia",
+              "u": "http://www.pv-magazine-australia.com/2026/12/22/meridian-gets-green-light-for-south-island-solar-farm/"
+            }
+          ]
+        },
+        {
           "date": "20 Dec 2026",
           "headline": "Rooftop Solar Boom Hits a Metering Wall as Complaints Pile Up",
           "brief": "<p>New Zealand's rooftop solar fleet now stands at <b>88,151 residential installations and 526.6 MW of capacity</b> as at the end of October, up from <b>75,097 connections</b> at the end of 2025 &mdash; that's <b>13,054 new systems in ten months</b>, with the average new system now <b>8-9 kW</b>. But complaints to Utilities Disputes about solar have risen <b>14-fold</b>, from 58 in 2022/23 to about 830 in the most recent year, with metering the single biggest driver as installers cop the blame for delays outside their control.</p>",
@@ -626,37 +637,6 @@
             {
               "l": "Solar Quarter",
               "u": "https://solarquarter.com/2026/10/01/nzce-signs-long-term-ppa-with-mercury-for-118-mw-masterton-solar-project/"
-            }
-          ]
-        },
-        {
-          "date": "25 Sep 2026",
-          "headline": "Global infrastructure fund buys into Hawke's Bay's Ongaonga solar farm",
-          "brief": "<p>Anza Power, a renewable energy platform backed by global infrastructure investor I Squared Capital, has acquired the 95MWac Ongaonga solar farm in Hawke's Bay and the 110MWac Karioi solar farm near Ohakune from Auckland developer Helios Energy — a combined 205MWac of consented, construction-ready capacity. Once operational, the two projects are expected to generate about 411,400 MWh of clean electricity a year, enough to power around 58,000 New Zealand homes.</p>",
-          "body": [
-            "<p><cite index=\"1-1,1-2\">Anza Power has acquired the 110MWac Karioi and 95MWac Ongaonga solar PV power plants from Helios Energy, adding 205MWac of consented, construction-ready solar capacity across New Zealand's Ruapehu and Hawke's Bay regions.</cite> <cite index=\"30-6\">The 95 MW Ongaonga solar farm is on the North Island, approximately 250 kilometres northeast of Wellington, and will connect to Transpower's nearby Waipawa substation.</cite> <cite index=\"32-1,32-6\">The 110 MW Karioi Solar Farm, near Tangiwai in the central North Island, has resource consent from Ruapehu District Council</cite> and <cite index=\"30-3,30-8\">sits between Waiouru and Ohakune.</cite> <cite index=\"32-5\">Helios founder Jeff Schlichting has said \"good solar resource combined with cooler ambient air temperatures near an existing transmission network connection point at Transpower's Tangiwai substation make this an ideal location.\"</cite></p>",
-            "<p><cite index=\"2-3\">Once operational, the combined projects will deliver approximately 411,400 MWh of clean electricity annually – enough to power around 58,000 New Zealand homes.</cite> <cite index=\"1-5\">Neither company disclosed the financial terms of the transaction.</cite> <cite index=\"30-2\">Both projects have been shaped by consultation with mana whenua and other stakeholders.</cite> <cite index=\"30-3\">Anza Power Chief Executive Officer Carlo Frigerio said the projects add 205 MW to Anza's New Zealand pipeline.</cite> <cite index=\"20-4,20-5\">Helios Energy managing director Jeff Schlichting said Anza gives both projects the strongest possible pathway to construction and operation, adding: \"For the Helios team, seeing these projects built is an important milestone, and we couldn't ask for a better custodian to take them forward.\"</cite></p>",
-            "<p><cite index=\"1-3\">Anza Power is a renewable energy platform backed by global infrastructure investor I Squared Capital, formed in January 2026 with a US$300 million equity commitment through its ISQ Growth Markets Infrastructure Fund II.</cite> <cite index=\"1-4\">The seller, Helios Energy, is an Auckland-based utility-scale solar developer, co-founded in 2022 by Andrew Schlichting and Tim Derrick with backing from Google executive Urs Hölzle, and has developed a solar pipeline of close to 1GW across New Zealand.</cite> <cite index=\"20-1\">The Helios team has delivered over 600 MWac of consented development projects across the North and South Islands of New Zealand.</cite></p>",
-            "<p><cite index=\"30-4,30-5\">The purchase builds on Anza's existing New Zealand pipeline, which includes the 42 MWdc Somerton Solar Farm in Canterbury, where Anza signed its first New Zealand offtake agreement with Fonterra in June 2026, as well as the 100 MW Norwood Solar Farm and the 70 MW Highfield Solar Farm at Charing Cross, together a further 170 MW of solar capacity with BESS optionality at the Highfield site.</cite> <cite index=\"20-2\">Anza now holds a portfolio across Australia and New Zealand of approximately 1.5GW of solar PV and 3.5GWh of battery energy storage.</cite> <cite index=\"24-1\">The deal also extends a broader push by I Squared Capital into the Australia-New Zealand clean energy market, following the firm's launch of Anza Power through the acquisition of Japan-headquartered Bison Energy's Australian and New Zealand project portfolio, which added roughly 1.4GW of solar and 3.4GWh of battery storage capacity across both countries.</cite></p>",
-            "<p><cite index=\"24-2,24-3\">The Karioi and Ongaonga acquisition lands as New Zealand's utility-scale solar sector moves through a period of rapid growth: solar generation rose 56.2% year-on-year to a record 242GWh in the second quarter of 2026, according to the country's Ministry of Business, Innovation and Employment, with solar overtaking coal in the national generation mix on a rolling 12-month basis for the first time on record.</cite> <cite index=\"24-4\">Installed solar PV capacity is forecast to triple from 715MW in 2025 to 1,800MW by 2030, according to market research platform Mordor Intelligence.</cite></p>"
-          ],
-          "lens": "This is fundamentally a change-of-ownership story, not a new-build announcement — Ongaonga's solar farm was already consented and construction-ready under Helios; what has changed is who now stands behind it, and that new owner is a global infrastructure fund with a US$300 million equity commitment and a stated intent to keep buying in New Zealand. For Central Hawke's Bay, that's mostly good news for certainty: a well-capitalised owner backed by I Squared Capital is more likely to actually build the 95MW plant near Waipawa than a smaller developer juggling multiple sites at once, which matters to the farming families whose land is involved and to the local electricity network that will eventually need to absorb the output. But the region shouldn't mistake a corporate transaction for local economic development — the jobs, contracts and community-benefit arrangements attached to the project are still to be negotiated under new ownership, and that is exactly where Hawke's Bay actors should focus: the district council and the mana whenua partners already named in the consultation process should get in early with Anza to lock in construction-phase local hiring, contracting for Hawke's Bay-based civil and electrical firms, and any community benefit-sharing model before terms are set. For growers and landowners elsewhere in the district watching Ongaonga, the lesson is that international capital is now actively buying up consented, grid-connected solar sites in this region as part of a much larger pipeline stretching from Canterbury to the North Island — which raises the value of getting projects to construction-ready status, but also means locals negotiating land leases or community deals should assume the eventual owner may not be the company they first signed with.",
-          "sources": [
-            {
-              "l": "PV Tech",
-              "u": "https://www.pv-tech.org/anza-power-acquires-205mwac-construction-ready-solar-plants-from-helios-energy-in-new-zealand/"
-            },
-            {
-              "l": "Energy Global",
-              "u": "https://www.energyglobal.com/solar/17092026/anza-power-acquires-the-karioi-and-ongaonga-solar-farms-from-helios-energy-ltd/"
-            },
-            {
-              "l": "pv magazine Australia",
-              "u": "http://www.pv-magazine-australia.com/2026/09/17/anza-power-to-acquire-two-new-zealand-construction-ready-solar-farm-sites/"
-            },
-            {
-              "l": "pv magazine Australia (Karioi consent)",
-              "u": "https://www.pv-magazine-australia.com/2025/03/05/nz-developer-lands-council-consent-for-110-mw-solar-project/"
             }
           ]
         }
@@ -1833,6 +1813,29 @@
       "tag": "Tech and innovation happening right here in Hawke’s Bay.",
       "stories": [
         {
+          "date": "22 Dec 2026",
+          "headline": "MHM Automation to Create Up to 15 Skilled Jobs as It Builds New Hastings Engineering Centre",
+          "brief": "<p>New Zealand-founded, Christchurch-headquartered automation firm <b>MHM Automation</b> is relocating its Hastings operation into a new Centre of Excellence for Materials Handling Automation Systems, investing in specialist talent and technology as it builds on a record order book — with plans to create <b>up to 15 skilled jobs over the next two years</b>.</p>",
+          "body": [
+            "<p>Hastings is strengthening its position as a centre for global engineering and innovation, with MHM Automation investing in specialist talent and technology to develop world-class solutions for international markets, supporting growth plans that include the creation of up to 15 skilled jobs over the next two years, as the company builds on a record order book and growing international demand for its technology.</p>",
+            "<p>The company is currently in the process of relocating its local operations to a new facility in the heart of Hastings, with the new Centre of Excellence for Materials Handling Automation Systems marking a new chapter for its well-established Hawke's Bay operations and reinforcing its long-term commitment to the region. The Hastings team specialises in materials-handling automation, using advanced robotics, vision technology and automated systems to transform how products are handled, moved and packaged throughout production facilities, and the new centre will provide a modern working environment for the team to build on its existing engineering expertise with a focus on innovation and the development of new technology. MHM Automation employs more than 375 people globally, with more than 30 specialist staff based in Hastings.</p>",
+            "<p>MHM Automation CEO Richard Rookes says the investment reflects both the strength of the Hastings team and the company's confidence in its future. \"We're investing in Hastings because we believe in its future,\" he says. \"There is exceptional engineering talent here, and we see enormous potential in what this team can achieve.\" Rookes also says the strength of the company's forward order book creates an opportunity to invest with confidence.</p>",
+            "<p>MHM Automation is a New Zealand-founded engineering and technology company headquartered in Christchurch, designing and delivering automated solutions for food processors and other industrial businesses worldwide, with expertise spanning chilling and freezing, packaging and reverse packaging, and materials-handling automation. The company has completed more than 500 installations worldwide, with its technology supporting food processing operations across international markets, and as part of the global Fortifi Food Processing Solutions group, it is continuing to strengthen its engineering capability and invest in its future.</p>",
+            "<p>Rookes says the company's growth also presents an opportunity to attract the next generation of talent to Hawke's Bay. \"Some of the most exciting engineering work in the world is happening right here in New Zealand,\" he says. \"We know what this team is capable of, and we're backing them to help drive the next stage of MHM's global growth.\"</p>"
+          ],
+          "lens": "This is the kind of story the Bay should be shouting about: a genuine engineering employer with a global footprint choosing to build a new Centre of Excellence in Hastings rather than consolidate specialist design work in Christchurch or offshore. Up to 15 new skilled roles over two years is modest in national terms, but for Hastings it's a concrete signal that global food-processing automation design — robotics, vision technology, electrical and mechanical engineering — can be done from right here, competing for international orders against bigger centres. The honest caveat worth naming: MHM remains Christchurch-headquartered and is now part of the global Fortifi Food Processing Solutions group, so this isn't a purely local success story — it's a multinational group choosing to back its Hastings team specifically, which is still worth something but is a different proposition to a locally owned firm scaling up. The practical move for the region is to make sure this isn't a one-off: local schools and polytechs should flag electrical and mechanical design engineering as a viable, well-paid Hastings career path, and growers and food processors across Hawke's Bay — the natural customer base for a firm built on food-processing automation — are an obvious audience to keep talking to the engineering sector here, not less. Fifteen jobs over two years won't transform the local labour market on its own, but it is real, named investment in a Hastings facility, and that's worth banking.",
+          "sources": [
+            {
+              "l": "Business.Scoop",
+              "u": "https://business.scoop.co.nz/2026/12/15/hastings-playing-a-key-role-in-mhm-automations-global-growth/"
+            },
+            {
+              "l": "Food & Beverage Industry News (foodprocessing.com.au)",
+              "u": "https://www.foodprocessing.com.au/content/materials-handling-storage-and-supply-chain/news/mhm-automation-builds-new-facility-in-hastings-nz-176820101"
+            }
+          ]
+        },
+        {
           "date": "26 Nov 2026",
           "headline": "Four Bay Councils' Shared IT Project Scoops Two National Awards",
           "brief": "<p>Hawke's Bay Regional Technology Services (HBRTS) — a joint initiative between Hastings District, Napier City, Central Hawke's Bay District and Hawke's Bay Regional councils — has won the <b>Excellence in IT Infrastructure</b> and <b>Collaboration Excellence</b> awards at the national ALGIM Awards. The project is expected to deliver around <b>$7.8 million</b> in savings and other financial benefits over five years, with the first joint purchase already saving Hawke's Bay Regional Council about <b>$250,000</b>. Central Hawke's Bay District Council also picked up a nod for Most Improved Cyber Security.</p>",
@@ -2082,6 +2085,36 @@
     }
   ],
   "headlines": [
+    {
+      "date": "21 Dec 2026",
+      "chipLabel": "Agtech",
+      "headline": "Kiwi Cow-Collar Giant Halter Hits $8 Billion Valuation After $385m Raise",
+      "byline": "Auckland · 16-18 Dec 2026 · what NZ's biggest agtech unicorn means for Hawke's Bay's pastoral farmers",
+      "brief": "<p>New Zealand startup Halter has ended 2026 with a bang, announcing on Wednesday that it had raised $385 million in a Series F at a valuation of $8 billion. The round was led by Blackbird alongside new investors ICONIQ and DST Global, with participation from Skip Capital, BOND, Founders Fund and Icehouse Ventures. Blackbird partner Sam Wong said: \"We first invested when Halter had three customers and have doubled down every round since. After beating every forecast for eight quarters in a row, with growth accelerating at scale across three continents, we are delighted to again lead this investment round.\"</p><p>It is a staggering run: in March, Peter Thiel's Founders Fund led Halter's $314.5 million Series E at a $2.86 billion valuation, making this Halter's second mega-raise of the year. Mechanical engineer Craig Piggott founded Halter in 2016, aged 22, with backing from his former boss, Rocket Lab founder Peter Beck. Halter develops solar-powered cow collars that allow farmers to manage their cattle's movements remotely, using sound and vibration to guide cows — first used to establish virtual fences and since expanded to grazing planning and even fertility tracking. The company manufactured more than a million collars in the past quarter alone, with global sales now topping 2.5 million collars, including more than 360,000 in Australia. This year Halter launched a collar that connects directly to satellite, so it doesn't need towers or cell coverage, as well as grazing and heat and calving detections, and an AI-powered advisor that turns data points into herd management recommendations.</p><p>The new funding will go into faster product development with deeper animal health and pasture tools, bigger commercial, field and support teams across the US, New Zealand and Australia, and expansion into new markets including Argentina, Uruguay, Brazil and Canada. Halter also held its first employee share sale, but the company says it is in no rush to go public and will focus on expanding and supporting farmers.</p>",
+      "lens": "Hawke's Bay is hill-country sheep, beef and dairy heartland — exactly the terrain virtual fencing was built to solve, replacing miles of wire with an app-drawn boundary and giving farmers real-time control over stock without quad bikes or helicopters. The fact that Halter's technology has leapt from three customers to a global, satellite-connected herd-management platform worth $8 billion in under a decade shows how fast agtech can scale out of New Zealand paddocks into world markets — and it's a live reminder to Hawke's Bay's farming sector that the next wave of productivity gains on the land will likely arrive as software and sensors, not just genetics and fertiliser. The region can't manufacture a unicorn overnight, but Hawke's Bay's farm advisory services, A&P shows and regional economic agencies could usefully treat Halter's expansion as a prompt to actively showcase and trial next-generation virtual fencing and herd-health tools with local sheep, beef and dairy operations, rather than waiting for the technology to arrive. Equally, Halter's funding list — Blackbird, Icehouse Ventures, Founders Fund — is a reminder of how concentrated serious venture capital still is in Auckland; if Hawke's Bay wants its own agtech ideas to get anywhere near that kind of backing, building visible links into those networks matters more than waiting for them to notice the regions.",
+      "sources": [
+        {
+          "l": "Forbes Australia",
+          "u": "https://www.forbes.com.au/news/entrepreneurs/halter-8-billion-biggest-startup-raises-2026/"
+        },
+        {
+          "l": "SmartCompany",
+          "u": "https://www.smartcompany.com.au/startupsmart/kiwi-cattle-collar-startup-halter-valued-8-billion-after-385-million-capital-raise/"
+        },
+        {
+          "l": "Startup Daily",
+          "u": "https://www.startupdaily.net/topic/funding/kiwi-cattle-collar-agtech-halter-hits-8-billion-valuation-after-385m-series-f/"
+        },
+        {
+          "l": "VIR (Vietnam Investment Review)",
+          "u": "https://vir.com.vn/halter-raises-au-385m-series-f-at-au-8b-valuation-167363.html"
+        },
+        {
+          "l": "Matrix News",
+          "u": "https://web.matrixnews.in/news/yzrpujrjcjkkm/halter-raises-385m-reaching-an-8bn-valuation"
+        }
+      ]
+    },
     {
       "date": "17 Dec 2026",
       "chipLabel": "Cybersecurity",
@@ -2793,24 +2826,6 @@
         {
           "l": "NZ Business News",
           "u": "https://nzbusinessnews.nz/lodestone-energy-lists-on-nzx/"
-        }
-      ]
-    },
-    {
-      "date": "23 Oct 2026",
-      "chipLabel": "Small Business",
-      "headline": "Meta Starts Charging Kiwi Small Businesses Up To $883 A Month Just To Post A Link",
-      "byline": "National · what it means for every Hawke's Bay winery, café and tourism operator running their shopfront off a free Facebook page",
-      "brief": "<p>Meta has begun rolling out a new subscription system, <b>Meta One</b>, that limits how many links a Facebook business page can post for free. Under the free plan or the bare-bones Essential tier (US$14.99/NZ$26 a month), a page can now only publish two links a month in unpaid 'organic' posts or comments. Dropping a link into the comments instead of the post - a workaround many small businesses used to dodge algorithm suppression - no longer avoids the restriction. To post more links, pages must upgrade: US$49.99 (NZ$88) buys eight links a month, US$149.99 (NZ$265) buys 20, and US$499.99 (NZ$883) buys the unlimited 'Max' plan. The plans are also priced per account, not per business - Meta's own announcement states plans are 'priced per profile, so each plan covers one account,' meaning a business running both a Facebook page and an Instagram profile that wants links on both has to pay twice.</p><p>The change blindsided operators who built their customer pipeline on what used to be a free shopfront. Canterbury clothing store owner Ben Dobbs, of Blank Space, said he was \"speechless\" when he discovered the charge - he only found out when a pop-up appeared mid-post warning that unlimited links would now cost more than $850 a month. Dobbs has since decided to stop linking out altogether, writing on his business page that \"paying hundreds of dollars every month just to drop a link simply isn't a smart move for us right now.\"</p><p>RNZ's technology correspondent Bill Bennett called the nearly $900 monthly charge for unlimited links \"excessive,\" and warned some small local companies could actually go out of business because of it. \"It's going to really hurt some of the small local companies that use Facebook (or other Meta products),\" he said, noting that the platform's appeal to micro-businesses was always that it was \"in effect, free, or close to free before.\" For a small operator the sums bite fast: a cafe posting one weekly special with a link to its ordering page would use four or five links a month - enough to need the $88 Advanced plan, or $1,056 a year, just for one Facebook page.</p>",
-      "lens": "Hawke's Bay's small-business economy - boutique wineries, orchard-gate stores, B&Bs, cafés and tourism operators - leans harder on a free Facebook page than almost any other sector, precisely because it was, as Bennett notes, close to free, which is the reason micro-businesses used it in the first place. That free ride is now metered, and the region should treat this as a wake-up call rather than a cost to quietly absorb: local operators who've never built their own website, email list or booking system are the most exposed to a platform they don't control pricing access to their own customers. A weekly-special café post, a wine-club link or a B&B booking link can each burn through the free monthly allowance within days, leaving owners to choose between paying per profile for every channel they run, rationing what they post, or shifting customers onto something they actually own. The sensible regional response isn't panic but redirection - business support agencies and tourism bodies here could use this moment to push Bay operators toward owned channels Meta can't toll-gate, while accepting that for many a stripped-back, link-light Facebook presence paired with a cheap owned website may now be the smarter, cheaper play.",
-      "sources": [
-        {
-          "l": "RNZ",
-          "u": "https://www.rnz.co.nz/news/business/2048804/explainer-why-facebook-is-going-to-start-charging-many-new-zealand-small-businesses"
-        },
-        {
-          "l": "newswire.co.nz",
-          "u": "https://newswire.co.nz/2026/10/facebook-limits-business-pages-to-two-free-links-a-month-and-new-zealand-firms-are-being-quoted-up-to-883-a-month-for-more/"
         }
       ]
     }
