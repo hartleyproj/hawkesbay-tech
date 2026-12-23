@@ -650,6 +650,25 @@
       "tag": "Satellites and rural broadband lifting the ceiling on what the back-country can do.",
       "stories": [
         {
+          "date": "24 Dec 2026",
+          "headline": "Starlink Opens Mini 2 Preorders to New Zealand, Beyond the US for the First Time",
+          "brief": "Starlink has opened preorders for its battery-powered Mini 2 portable dish to Residential Max customers in New Zealand, the UK, Europe and Australia, taking the device beyond the US for the first time. The company announced the move on X, with Starlink's help centre listing 25 countries now eligible, including New Zealand.",
+          "body": [
+            "Starlink has opened preorders for its Mini 2 portable dish to Residential Max customers in the UK, Europe, Australia and New Zealand, taking the battery-powered successor to the Starlink Mini beyond the US for the first time.",
+            "Starlink announced the expansion on X on Saturday, saying \"Mini 2 is going international.\" The company had opened preorders to all US Residential Max customers on December 3, and said on Friday that the first Mini 2 units are being delivered. In its post, Starlink wrote: \"Mini 2 is going international. Preorders are now open in the UK, Europe, Australia, and New Zealand for all Residential Max customers.\"",
+            "Starlink's help centre lists 25 countries where Residential Max customers can now preorder the device, including the US and the UK, plus Australia, New Zealand and 21 European countries such as Germany, France, Spain and Italy. Canada is not among them.",
+            "Customers who are not on the Residential Max plan can sign up to be notified when the Mini 2 becomes more widely available, Starlink says.",
+            "Unlike the original Mini, which needed a power cable, Mini 2 carries its own snap-in battery, and users can swap in a spare."
+          ],
+          "lens": "For Hawke's Bay, this is a genuinely useful but modest development rather than a headline infrastructure moment: a battery-powered dish that no longer needs a cable could suit orchard and vineyard blocks during harvest, mobile connectivity at A&P shows or wine trails, and emergency kits in flood-prone parts of the region — all without new towers or cabling. The catch is that preorders are, for now, open only to existing Starlink Residential Max subscribers, so the practical move for Bay growers, wineries, tourism operators and councils is to check whether their current plan qualifies and register interest, while everyone else waits for Starlink's promised notification of wider availability. Starlink has not said anything about pricing, shipping dates or stock levels for New Zealand specifically, so this should be treated as a convenience upgrade for people already on satellite internet, not a reason to delay other rural connectivity planning.",
+          "sources": [
+            {
+              "l": "Drive Tesla Canada",
+              "u": "https://driveteslacanada.ca/news/starlink-mini-2-preorders-uk-europe-australia-new-zealand/"
+            }
+          ]
+        },
+        {
           "date": "08 Dec 2026",
           "headline": "Boost Mobile and TVNZ Join NZ's Telco Scrum as Spark Cuts Fixed Wireless Plans to Three",
           "brief": "<p>New Zealand's crowded telecommunications market got more crowded this week: Boost Mobile launched on <b>2 December 2026</b> using One NZ's network, TVNZ confirmed a new mobile brand for the first half of 2027, and Spark scrapped its ten fixed wireless broadband plans for just three, including a <b>$60</b> unlimited-data option.</p>",
