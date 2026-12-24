@@ -1164,6 +1164,32 @@
       "tag": "New Zealand’s launch industry — with its pad inside the Hawke’s Bay region.",
       "stories": [
         {
+          "date": "25 Dec 2026",
+          "headline": "Rocket Lab's Record $266 Million Missile-Defense Contract Takes Flight -- Then Wall Street Knocks 8.2% Off the Stock",
+          "brief": "<b>Rocket Lab</b> flew the first mission under its largest-ever launch contract -- a <b>$266 million</b> deal with the US Space Force covering up to <b>18</b> suborbital missile-defense test flights -- lifting off from Wallops Island, Virginia on <b>December 16</b>. Days later, on <b>December 22</b>, Rocket Lab shares fell <b>8.2%</b> to <b>$56.12</b> as space and tech stocks broadly weakened.",
+          "body": [
+            "Rocket Lab has flown the first mission under a record $266 million contract with the US Space Force, launching from Launch Complex 2 at the Mid-Atlantic Regional Spaceport on Wallops Island, Virginia, on December 16. The company said the mission met all of its objectives.",
+            "The launch was conducted for the Rocket Systems Launch Program, run by System Delta 80 within the Space Force's Space Systems Command, under a contract awarded in July 2026 for 12 suborbital launches, with options for up to six more -- as many as 18 in total -- making it Rocket Lab's largest launch contract to date. Eleven more launches remain under the base contract. Most of the remaining missions are due to fly from Rocket Lab's newer site at the Pacific Spaceport Complex-Alaska in Kodiak, alongside its existing pads in New Zealand and Virginia. Rocket Lab said the contract went from award to its first launch in under six months, which the company described as reinforcing its position as \"a critical mission enabler operating at maximum speed and efficiency for programs with significant national importance.\"",
+            "Earlier in December, Rocket Lab had also flown its 102nd Electron mission, its 23rd launch of 2026. Then, on December 22, Rocket Lab shares slid 8.2% to $56.12 as space and technology stocks broadly weakened, even though the stock remained up 23.6% over the prior month. The fall left the company's market capitalisation at about $38.63 billion, with shares down 19.6% for the year, within a 52-week range of $42.12 to $151.00.",
+            "The sequence underlines how Rocket Lab's business has shifted: its single biggest launch contract will fly mainly from US spaceports in Virginia and Alaska for the Space Force, not from its original New Zealand spaceport, even as investors remain jittery about the broader space and tech sector."
+          ],
+          "lens": "Be honest about this one: none of the money, hardware or jobs in this story touches Hawke's Bay directly. The first mission flew from a Virginia pad, and Rocket Lab itself says most of the remaining flights under this contract will go from a new site in Kodiak, Alaska -- not from Launch Complex 1 on the Mahia Peninsula, which only gets a passing mention as one of the company's other pads. Nothing here changes Electron's cadence out of Mahia, the ground crew's workload, or the rocket-chaser tourism built around the launch pad. What the story does confirm is the direction Rocket Lab is travelling: deeper into US missile-defense work, bigger contracts routed through Virginia and Alaska, and a Wall Street audience that stays skittish even after a clean, on-schedule launch -- hence an 8.2% slide within days of the mission's success. For the Bay, the sensible response is not to manufacture a local angle that isn't there, but to keep watching the numbers that do bear on Mahia: Electron's own launch cadence, any Neutron or supply-chain decisions that name New Zealand's industrial base, and whether a Space Force contract this large eventually pulls investment and attention away from the New Zealand site. Councils, tourism operators and anyone building a business around the launch pad should treat this story as background on Rocket Lab's balance sheet, not a cue for new investment or promotion tied to this particular contract.",
+          "sources": [
+            {
+              "l": "The Defense Post",
+              "u": "https://thedefensepost.com/2026/12/19/rocket-lab-flies-first-missile-defense-mission-under-266m-us-space-force-deal/"
+            },
+            {
+              "l": "GlobeNewswire / Rocket Lab Corporation",
+              "u": "https://www.globenewswire.com/news-release/2026/12/18/3424590/0/en/rocket-lab-launches-first-mission-under-record-266m-contract-with-u-s-space-force.html"
+            },
+            {
+              "l": "Unusual Whales",
+              "u": "https://unusualwhales.com/news/rocket-lab-stock-falls-space-tech-weakness-2026-12-22"
+            }
+          ]
+        },
+        {
           "date": "17 Dec 2026",
           "headline": "Rocket Lab's Secret Midnight Launch From Mahia Sparks BlackSky Satellite Guessing Game",
           "brief": "<p>Rocket Lab fired an Electron rocket off Launch Complex 1 on the Mahia Peninsula at 1:34 a.m. NZDT on 15 December, only confirming the launch on social media after the satellite was already in orbit. The unannounced \"Insight In Shining Armor\" mission was Electron's 23rd launch of 2026 and the company's 102nd mission overall, and independent observers have linked the confidential payload to BlackSky's Gen-3 satellite fleet.</p>",
@@ -1486,28 +1512,6 @@
             {
               "l": "Te Ara - The Encyclopedia of New Zealand",
               "u": "https://teara.govt.nz/en/photograph/47297/rocket-lab-launch-complex-at-mahia"
-            }
-          ]
-        },
-        {
-          "date": "11 Sep 2026",
-          "headline": "Rocket Lab's Neutron Rocket Keeps Slipping — Even as Electron Notches Record After Record",
-          "brief": "<p>Rocket Lab shares climbed 2% early this week as investors weighed the company's next-generation Neutron rocket, which still isn't expected to reach its launch pad until the fourth quarter of 2026, with no confirmed launch date after a first-stage tank pressure-test failure already pushed the debut back — and another slip into 2027 remains possible. At the same time, the company's workhorse Electron rocket keeps growing, flying its 94th mission (the 15th launch of 2026), posting a record $234 million in second-quarter revenue, and guiding to $250 million to $265 million in the third quarter — even though most of that money now comes from building satellites, not launching rockets.</p>",
-          "body": [
-            "<p>Rocket Lab shares climbed 2% early Wednesday as investors weighed progress on the company's Neutron rocket alongside continued uncertainty over its first flight. The company still expects to move the first Neutron vehicle to its launch pad during the fourth quarter, but it has not provided a specific launch date, leaving the timing of the debut dependent on qualification work and testing.</p>",
-            "<p>The delay matters because Neutron is central to Rocket Lab's longer-term growth case. A pressure-test failure involving the rocket's first-stage tank earlier this year pushed the expected debut from mid-2026 toward the end of the year, with another slip into 2027 possible. The company does have room to absorb more delay: it ended June with about $2.4 billion in cash and marketable securities after raising roughly $1.5 billion through stock sales in the first half of the year, liquidity that could buy more time to finish Neutron's development — though further delays would also extend the wait for meaningful profitability.</p>",
-            "<p>Even as Neutron's timeline keeps sliding, Rocket Lab's existing business keeps performing. Last week the company's small Electron rocket flew its 94th mission, Rocket Lab's 15th launch of 2026. Second-quarter revenue rose 62% year over year to a record $234 million, and management has guided for third-quarter revenue of $250 million to $265 million — another record and another step up. But the mix behind those numbers is telling: launch services generated $44.6 million of the second quarter's revenue, less than a fifth of the total, while space systems — the segment that builds satellites and components — contributed $189.5 million. In short, \"the company investors can buy today is mostly a satellite manufacturer with a busy small rocket attached.\"</p>",
-            "<p>Genuine profitability still hinges on Neutron actually flying. Rocket Lab's adjusted EBITDA loss narrowed to $8.8 million in the second quarter from $27.6 million a year earlier, but guidance calls for a loss of $17 million to $23 million in the third quarter. Chief financial officer Adam Spice has said he expects adjusted EBITDA to turn positive only in the quarter after Neutron's first successful test launch, with free cash flow probably turning positive 18 to 24 months after that — meaning, as one analysis put it, \"a buyer today is waiting on a date that doesn't exist to start a clock that could run well into 2028.\"</p>"
-          ],
-          "lens": "For Hawke's Bay, the two halves of this story pull in different directions. Electron flies from Rocket Lab's Launch Complex 1 at Māhia — the region's actual stake in this business — while Neutron is being built and will fly from Rocket Lab's own facilities offshore, not from Māhia. That means Neutron's slipping timeline, its pressure-test setback and the multibillion-dollar Iridium-adjacent financing questions swirling around it are a Wall Street story about the parent company's balance sheet, not a Bay one; there is little the region can or should do about it beyond watching what it means for Rocket Lab's overall health. What does matter locally is the other half of the story: Electron's climb past its 94th mission and toward yet another record quarter confirms that Māhia's existing launch cadence remains real and growing, even as the numbers also show the company's center of gravity shifting toward satellite manufacturing rather than launch revenue. The honest takeaway for the Bay is to keep backing what is demonstrably working now — the workforce, accommodation, transport and supply chains that support Māhia's flight rate — rather than positioning for a Neutron-driven boom that, on this evidence, is still months from even reaching a launch pad, is not guaranteed to slip no further, and would not touch Hawke's Bay directly even once it flies.",
-          "sources": [
-            {
-              "l": "GuruFocus/Yahoo Finance",
-              "u": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-stock-climbs-yet-161304716.html"
-            },
-            {
-              "l": "The Motley Fool",
-              "u": "https://www.fool.com/investing/2026/09/08/rocket-lab-s-next-neutron-milestone-is-a-pad-delivery-not-a-launch-i-d-hold-off-on-buying-the-stock/"
             }
           ]
         }
