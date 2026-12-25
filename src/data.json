@@ -3,23 +3,19 @@
     "chip": "c-econ",
     "chipLabel": "Cybersecurity",
     "sector": "bay",
-    "date": "22 Dec 2026",
-    "headline": "PM Says Cyber Threat 'Gripped Up' as Hacks Cascade Through Woolworths, HEB Construction and David Jones",
-    "byline": "Wellington · 22 Dec 2026 — a month of national breaches lands just as the Bay's shops and builders head into the Christmas rush",
-    "brief": "<p>New Zealand has spent December tracking a wave of cyber incidents that has now reached the Prime Minister's desk. <b>Woolworths in New Zealand and Australia shut down its supermarkets' online shopping and Everyday Rewards services on 8 December after it identified potential unauthorised activity by cyber criminals</b>, and <b>by 15 December there were reports of some empty shelves at Woolworths stores across the country due to the technological issues</b>. On <b>18 December it was confirmed NZ customers' Everyday Rewards data may have been accessed as part of the cyberattack after all</b>.</p><p>Woolworths wasn't alone. <b>HEB Construction emailed former staff on 15 December to say it has had a cyber incident and their personal information is affected</b>, with the email stating <b>\"HEB Construction recently detected unauthorised access by an unknown third party to an external system we use for employee management.\"</b> Days later, <b>on 17 December David Jones sent an email to customers saying it was continuing to manage a cybersecurity incident that had impacted customer information</b>.</p><p>Today, <b>with Australia holding national crisis meetings over the recent cyber attacks, caretaker Prime Minister Christopher Luxon said the government has been \"monitoring and actively all over this threat for a number of months now\"</b>, describing it as <b>\"old-school classic denial of server attacks and phishing expeditions that actually are creating vulnerabilities,\"</b> and <b>urging people to check the National Cyber Security Centre website</b>. He said <b>the government was \"very well coordinated\" and there was \"heavy engagement\" from senior ministers</b>, adding: <b>\"Doesn't mean that we're not going to encounter attacks, but we have very good visibility of what's happening, and more importantly, we have good action in the sense of, and good connection, because as soon as we hear something, we're sharing it with other parts of the system.\"</b> \"You know, we've got this,\" Luxon said. \"<b>We've got it gripped up.</b>\"</p><p>The run of breaches has also prompted questions about whether New Zealand's rules are keeping up: <b>Auckland University senior law lecturer Nikki Chamberlain says New Zealand's privacy laws are not strong enough to protect consumers in the face of global cyber breaches</b>, while commercial law professor <b>Gehan Gunasekara said New Zealand consumers were not in a strong position to seek redress for global data breaches</b>, arguing <b>New Zealand's legislation was playing catch-up with rapidly evolving online technologies</b>.</p>",
-    "lens": "None of the companies named are Hawke's Bay firms, but the exposure runs straight through the region: Woolworths' supermarkets and the Everyday Rewards app are how a large share of Napier and Hastings households do their weekly shop, so the empty-shelf disruption and the later confirmation that Kiwi loyalty data may have been accessed will have landed here exactly as everywhere else. The honest take is that there's little new for the Bay to 'do' about a national retailer's breach beyond what any customer should — watch for Woolworths' own notifications, change any reused passwords, and treat unexpected emails about rewards accounts or vouchers with suspicion. Where local agency actually exists is with the region's own small and medium employers — from packhouses to construction firms in HEB's own sector — who hold the same kind of staff and customer records that were exposed this month, often with far less dedicated IT support than a listed retailer. The Prime Minister's advice today, to check the NCSC site and lean on basic cyber hygiene rather than wait for an incident, is as relevant to a Hastings employer as to a supermarket chain, and legal experts now warning that NZ's privacy law only requires 'reasonable steps' rather than guaranteed protection is a reminder that compliance alone won't keep a local business off the next list. With Christmas trading at its peak, now is the moment for Bay businesses to quietly confirm their own systems, and their third-party suppliers, aren't the next name added.",
+    "date": "26 Dec 2026",
+    "headline": "Cyber Cascade Deepens: Foodstuffs Hit on Christmas Eve as Hackers Access Patient Scan Data and NHI Numbers",
+    "byline": "National · 23-24 Dec 2026 · After weeks of cascading data breaches, it's supermarkets and healthcare providers next — a warning for Hawke's Bay's own hospitals and shoppers",
+    "brief": "<p>New Zealand's rolling cyber crisis widened again over Christmas, hitting the country's largest supermarket co-operative and two healthcare providers in quick succession. <b><span><p><span></span></p></span></b><span></span><p><b>Foodstuffs said it saw malicious activities on its digital infrastructure on Christmas Eve (24 December)</b>, and the company <b>confirmed no breach or loss of customer data occurred</b>.</p><p>Two days earlier, on 23 December, two healthcare operators confirmed they had also been targeted. <b>RHCNZ medical imaging group — which runs Auckland, Bay and Pacific Radiology — and Oceania Healthcare both said they had been targeted</b>. RHCNZ said the attackers accessed <b>patients' names, emails, phone numbers, addresses, NHI numbers, scan types, and what part of the body was to be scanned</b>, while Oceania said <b>a range of Oceania information was accessed, including some residents' personal information</b>.</p><p>The healthcare breaches are part of a wider wave: a ransomware gang that <b>only formed on December 6 claims to have hit 147 organisations worldwide, seven of them here, including Oceania Healthcare, Metlifecare, FMG and Niwa</b>. Separately, New Zealand's cyber watchdog has confirmed the scale of the problem is growing fast — the <b>National Cyber Security Centre reported its busiest quarter in two years, with about 1700 incidents reported between July and September, about 600 more than the previous quarter</b>, with <b>deputy director Catriona Robinson saying frontier AI was accelerating cyber threats</b>.</p><p>The breaches land just as it emerges New Zealand had been explicitly warned this was coming. <b>Five Eyes partners warned New Zealand in April to \"brace for impact\" as more powerful AI became available</b>, with <b>Catriona Robinson telling RNZ the National Cyber Security Centre had planned for the surge in attacks</b>. The incidents mark a shift from retail and loyalty data into medical and NHI-linked health records — information that is far harder for victims to simply cancel or change.</p>",
+    "lens": "The direct Hawke's Bay facts here are thin — nothing in the reporting confirms a Hawke's Bay-specific breach — but the shape of this story matters for the region regardless. Foodstuffs is a co-operative whose supermarket brands are part of daily life in towns up and down the country, and the RHCNZ attack shows that once hackers move from administrative retail data into medical imaging records — NHI numbers, scan types, body parts being scanned — the stakes rise sharply, because that information can't be reset like a password. For Hawke's Bay, the sensible response isn't panic but preparation: local hospitals, medical imaging and aged-care providers should treat the RHCNZ and Oceania breaches, and the ransomware gang's claimed hits on insurer FMG, retirement operator Metlifecare and Crown research institute Niwa, as a live case study, and press their own IT teams on whether equivalent patient or resident data is as exposed. Bay households who use Foodstuffs-owned stores or any of the affected healthcare and insurance brands should watch for notification emails and treat unexpected contact about their health records with caution. Given the National Cyber Security Centre says it had already been warned by Five Eyes partners back in April and had planned for a surge like this, the real test for the region is whether local public and private providers used the warning time well — or are about to find out the hard way, same as the rest of the country.",
     "sources": [
-      {
-        "l": "RNZ",
-        "u": "https://www.rnz.co.nz/news/politics/3313723/luxon-says-nz-has-cyber-threat-gripped-up-amid-global-attacks"
-      },
       {
         "l": "RNZ",
         "u": "https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks"
       },
       {
-        "l": "RNZ",
-        "u": "https://www.rnz.co.nz/news/business/3278555/new-zealand-privacy-laws-lagging-behind-in-face-of-cyber-breaches-experts-say"
+        "l": "Democracy Project (News Briefing, 24 December 2026)",
+        "u": "https://www.democracyproject.org.nz/p/news-briefing-24-december-2026"
       }
     ]
   },
@@ -2109,6 +2105,28 @@
   ],
   "headlines": [
     {
+      "date": "22 Dec 2026",
+      "chipLabel": "Cybersecurity",
+      "headline": "PM Says Cyber Threat 'Gripped Up' as Hacks Cascade Through Woolworths, HEB Construction and David Jones",
+      "byline": "Wellington · 22 Dec 2026 — a month of national breaches lands just as the Bay's shops and builders head into the Christmas rush",
+      "brief": "<p>New Zealand has spent December tracking a wave of cyber incidents that has now reached the Prime Minister's desk. <b>Woolworths in New Zealand and Australia shut down its supermarkets' online shopping and Everyday Rewards services on 8 December after it identified potential unauthorised activity by cyber criminals</b>, and <b>by 15 December there were reports of some empty shelves at Woolworths stores across the country due to the technological issues</b>. On <b>18 December it was confirmed NZ customers' Everyday Rewards data may have been accessed as part of the cyberattack after all</b>.</p><p>Woolworths wasn't alone. <b>HEB Construction emailed former staff on 15 December to say it has had a cyber incident and their personal information is affected</b>, with the email stating <b>\"HEB Construction recently detected unauthorised access by an unknown third party to an external system we use for employee management.\"</b> Days later, <b>on 17 December David Jones sent an email to customers saying it was continuing to manage a cybersecurity incident that had impacted customer information</b>.</p><p>Today, <b>with Australia holding national crisis meetings over the recent cyber attacks, caretaker Prime Minister Christopher Luxon said the government has been \"monitoring and actively all over this threat for a number of months now\"</b>, describing it as <b>\"old-school classic denial of server attacks and phishing expeditions that actually are creating vulnerabilities,\"</b> and <b>urging people to check the National Cyber Security Centre website</b>. He said <b>the government was \"very well coordinated\" and there was \"heavy engagement\" from senior ministers</b>, adding: <b>\"Doesn't mean that we're not going to encounter attacks, but we have very good visibility of what's happening, and more importantly, we have good action in the sense of, and good connection, because as soon as we hear something, we're sharing it with other parts of the system.\"</b> \"You know, we've got this,\" Luxon said. \"<b>We've got it gripped up.</b>\"</p><p>The run of breaches has also prompted questions about whether New Zealand's rules are keeping up: <b>Auckland University senior law lecturer Nikki Chamberlain says New Zealand's privacy laws are not strong enough to protect consumers in the face of global cyber breaches</b>, while commercial law professor <b>Gehan Gunasekara said New Zealand consumers were not in a strong position to seek redress for global data breaches</b>, arguing <b>New Zealand's legislation was playing catch-up with rapidly evolving online technologies</b>.</p>",
+      "lens": "None of the companies named are Hawke's Bay firms, but the exposure runs straight through the region: Woolworths' supermarkets and the Everyday Rewards app are how a large share of Napier and Hastings households do their weekly shop, so the empty-shelf disruption and the later confirmation that Kiwi loyalty data may have been accessed will have landed here exactly as everywhere else. The honest take is that there's little new for the Bay to 'do' about a national retailer's breach beyond what any customer should — watch for Woolworths' own notifications, change any reused passwords, and treat unexpected emails about rewards accounts or vouchers with suspicion. Where local agency actually exists is with the region's own small and medium employers — from packhouses to construction firms in HEB's own sector — who hold the same kind of staff and customer records that were exposed this month, often with far less dedicated IT support than a listed retailer. The Prime Minister's advice today, to check the NCSC site and lean on basic cyber hygiene rather than wait for an incident, is as relevant to a Hastings employer as to a supermarket chain, and legal experts now warning that NZ's privacy law only requires 'reasonable steps' rather than guaranteed protection is a reminder that compliance alone won't keep a local business off the next list. With Christmas trading at its peak, now is the moment for Bay businesses to quietly confirm their own systems, and their third-party suppliers, aren't the next name added.",
+      "sources": [
+        {
+          "l": "RNZ",
+          "u": "https://www.rnz.co.nz/news/politics/3313723/luxon-says-nz-has-cyber-threat-gripped-up-amid-global-attacks"
+        },
+        {
+          "l": "RNZ",
+          "u": "https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks"
+        },
+        {
+          "l": "RNZ",
+          "u": "https://www.rnz.co.nz/news/business/3278555/new-zealand-privacy-laws-lagging-behind-in-face-of-cyber-breaches-experts-say"
+        }
+      ]
+    },
+    {
       "date": "21 Dec 2026",
       "chipLabel": "Agtech",
       "headline": "Kiwi Cow-Collar Giant Halter Hits $8 Billion Valuation After $385m Raise",
@@ -2819,36 +2837,6 @@
         {
           "l": "NBR",
           "u": "https://www.nbr.co.nz/business/investment-in-startups-soared-in-2025-says-new-report/"
-        }
-      ]
-    },
-    {
-      "date": "25 Oct 2026",
-      "chipLabel": "Investment",
-      "headline": "Solar Float Ends NZX's Five-Year IPO Drought — And Hawke's Bay Already Has a Farm Rising",
-      "byline": "22 Oct 2026, NZX · Lodestone Energy's $75m listing comes with a sixth solar farm already under construction in the Bay",
-      "brief": "<p>Solar power company Lodestone Energy <cite index=\"20-1\">starts trading on the NZX on Thursday after raising $75 million in the first significant initial public offering (IPO) on the exchange in about five years</cite>. <cite index=\"20-2\">Shares were issued at $2.25 each, giving Lodestone Energy a market value of about $440m on listing</cite>, and <cite index=\"19-2\">the stock first traded at $2.35 – a 10c (4.44%) premium – before settling back to $2.26</cite>. <cite index=\"19-6\">The initial public offering drew in about 10,000 new shareholders</cite>, with <cite index=\"29-5,29-6\">almost half the money coming from everyday investors buying shares for the first time, and the rest from large investment firms, known as institutional investors, and from people who already owned part of the company</cite>.</p><p>Founder and managing director <cite index=\"20-3\">Gary Holden told RNZ the company had reached what he described as a \"magic moment\" to enter the public market</cite>, and said <cite index=\"20-4\">cash flow from its existing developments was starting to cover the company's operating costs</cite>. He said <cite index=\"28-9\">the 10,000 investors covered a broad spectrum of the investment community</cite>. <cite index=\"9-8\">Lodestone now has five operating solar farms, with a sixth under construction in Hawke's Bay</cite>, and <cite index=\"20-6\">is targeting between 16 and 18 operating solar farms by 2032, with plans to bring two to three new farms into operation each year</cite>. <cite index=\"20-5\">Holden said the $75m raised could be allocated almost entirely to new projects, alongside bank debt and capital from its investment partners</cite>.</p><p><cite index=\"9-10\">The company's point of difference is that it does not simply develop farms and sell the output into the wholesale market</cite> — <cite index=\"9-11\">it also sells electricity directly to customers, including The Warehouse Group, Inghams and Briscoes</cite>, and <cite index=\"9-12\">has begun selling to households and small businesses in Hawke's Bay and plans to widen that retail offering</cite>.</p>",
-      "lens": "This is the first genuine new float the NZX has produced in half a decade, and Hawke's Bay isn't a bystander — it's one of the places Lodestone chose to build its next farm, and one of the first regions where it's selling power directly to local households and small businesses. That combination matters: a sixth solar farm under construction locally means construction activity and grid investment now, not in some hypothetical future pipeline; and a retail electricity offer already live here means Bay households and small businesses have a genuine alternative supplier to weigh against the big gentailers. The honest response for the region is modest but real: local councils and business groups should be asking Lodestone directly what the Hawke's Bay farm means for jobs and local contracts during construction, and small businesses should at least get a quote from Lodestone's retail arm alongside their usual provider — this is a company actively selling in the Bay, not just generating nearby. Beyond that, there's little reason for grand regional strategy; it's one company's growth story, not a sector shift, and the Bay's job is simply to make sure it captures the practical upside — jobs, lower power bills, grid resilience — that's already on the table.",
-      "sources": [
-        {
-          "l": "The Press (Stuff)",
-          "u": "https://www.thepress.co.nz/business/361103441/lodestone-energy-make-nzx-debut-after-75m-ipo"
-        },
-        {
-          "l": "NZ Herald",
-          "u": "https://www.nzherald.co.nz/business/companies/energy/lodestone-energy-share-offer-attracts-10000-new-investors-company-to-list-on-sharemarket-today/M2NU3WVRIJAX7DLSFMFJE6TIME/"
-        },
-        {
-          "l": "IT Brief NZ",
-          "u": "https://itbrief.co.nz/story/lodestone-energy-lists-on-nzx-after-usd-75-million-ipo"
-        },
-        {
-          "l": "1News",
-          "u": "https://www.1news.co.nz/2026/10/22/solar-firm-lodestone-lists-on-nzx-in-first-major-float-in-five-years/"
-        },
-        {
-          "l": "NZ Business News",
-          "u": "https://nzbusinessnews.nz/lodestone-energy-lists-on-nzx/"
         }
       ]
     }
