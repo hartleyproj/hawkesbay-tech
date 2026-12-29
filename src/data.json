@@ -1,21 +1,25 @@
 {
   "lead": {
     "chip": "c-econ",
-    "chipLabel": "Cybersecurity",
+    "chipLabel": "Infrastructure",
     "sector": "bay",
-    "date": "26 Dec 2026",
-    "headline": "Cyber Cascade Deepens: Foodstuffs Hit on Christmas Eve as Hackers Access Patient Scan Data and NHI Numbers",
-    "byline": "National · 23-24 Dec 2026 · After weeks of cascading data breaches, it's supermarkets and healthcare providers next — a warning for Hawke's Bay's own hospitals and shoppers",
-    "brief": "<p>New Zealand's rolling cyber crisis widened again over Christmas, hitting the country's largest supermarket co-operative and two healthcare providers in quick succession. <b><span><p><span></span></p></span></b><span></span><p><b>Foodstuffs said it saw malicious activities on its digital infrastructure on Christmas Eve (24 December)</b>, and the company <b>confirmed no breach or loss of customer data occurred</b>.</p><p>Two days earlier, on 23 December, two healthcare operators confirmed they had also been targeted. <b>RHCNZ medical imaging group — which runs Auckland, Bay and Pacific Radiology — and Oceania Healthcare both said they had been targeted</b>. RHCNZ said the attackers accessed <b>patients' names, emails, phone numbers, addresses, NHI numbers, scan types, and what part of the body was to be scanned</b>, while Oceania said <b>a range of Oceania information was accessed, including some residents' personal information</b>.</p><p>The healthcare breaches are part of a wider wave: a ransomware gang that <b>only formed on December 6 claims to have hit 147 organisations worldwide, seven of them here, including Oceania Healthcare, Metlifecare, FMG and Niwa</b>. Separately, New Zealand's cyber watchdog has confirmed the scale of the problem is growing fast — the <b>National Cyber Security Centre reported its busiest quarter in two years, with about 1700 incidents reported between July and September, about 600 more than the previous quarter</b>, with <b>deputy director Catriona Robinson saying frontier AI was accelerating cyber threats</b>.</p><p>The breaches land just as it emerges New Zealand had been explicitly warned this was coming. <b>Five Eyes partners warned New Zealand in April to \"brace for impact\" as more powerful AI became available</b>, with <b>Catriona Robinson telling RNZ the National Cyber Security Centre had planned for the surge in attacks</b>. The incidents mark a shift from retail and loyalty data into medical and NHI-linked health records — information that is far harder for victims to simply cancel or change.</p>",
-    "lens": "The direct Hawke's Bay facts here are thin — nothing in the reporting confirms a Hawke's Bay-specific breach — but the shape of this story matters for the region regardless. Foodstuffs is a co-operative whose supermarket brands are part of daily life in towns up and down the country, and the RHCNZ attack shows that once hackers move from administrative retail data into medical imaging records — NHI numbers, scan types, body parts being scanned — the stakes rise sharply, because that information can't be reset like a password. For Hawke's Bay, the sensible response isn't panic but preparation: local hospitals, medical imaging and aged-care providers should treat the RHCNZ and Oceania breaches, and the ransomware gang's claimed hits on insurer FMG, retirement operator Metlifecare and Crown research institute Niwa, as a live case study, and press their own IT teams on whether equivalent patient or resident data is as exposed. Bay households who use Foodstuffs-owned stores or any of the affected healthcare and insurance brands should watch for notification emails and treat unexpected contact about their health records with caution. Given the National Cyber Security Centre says it had already been warned by Five Eyes partners back in April and had planned for a surge like this, the real test for the region is whether local public and private providers used the warning time well — or are about to find out the hard way, same as the rest of the country.",
+    "date": "29 Dec 2026",
+    "headline": "Auckland Locks In as NZ's AI Hub: New Trans-Tasman Cable and National Supercomputer Both Head to the Same Data Centre Precinct",
+    "byline": "Auckland · what a concentrating digital backbone means for a region that isn't on it",
+    "brief": "<p>Two threads of the same story landed this fortnight. Southern Cross has confirmed it is pressing ahead with a new Sydney-Auckland subsea cable, Tasman Express, due in 2029, with the New Zealand end running into its cable station at Whenuapai — which borders Hobsonville, where CDC runs two data centre campuses. Southern Cross expects data centres in Auckland's north-west to be among the first to use the new capacity, because the cable station is in their part of the city and Southern Cross has reported strong demand from hyperscalers, with chief executive Laurie Miller saying data centre growth is the reason more cable capacity is needed.</p><p>At almost the same moment, CDC Data Centres has been selected to host New Zealand's national high-performance computing (HPC) platform, Mahuika, at its Auckland facility, with the relocation scheduled for January. Mahuika, used by about 2,200 active research projects, is owned and operated by Crown-owned research network REANNZ and has been hosted at the University of Auckland's Tāmaki Data Centre since early 2025, having previously been located in Wellington; the platform currently comprises more than 19,000 CPU cores, 48 NVIDIA GPUs and three petabytes of storage. REANNZ chief technology officer Jane McGale said CDC was also selected because REANNZ already has connectivity to its facilities, while the relocation will position Mahuika alongside other national HPC infrastructure, adding that Mahuika underpins research across agriculture, health, energy and the environment. CDC New Zealand managing director Andrew Kirker said CDC's Auckland facilities provide liquid cooling in every data hall and are NVIDIA certified for running GPU workloads, and that CDC was also the first in New Zealand to achieve public cloud data centre certification as well as for procurement of data centre services under the new Government marketplace, providing independent assurance that we meet government security requirements for sovereign workloads.</p><p>Put together, the two moves show Auckland's north-west hardening into New Zealand's hub for AI and cloud infrastructure — the same corridor where both Microsoft and Amazon Web Services run their New Zealand cloud regions, now joined by the country's flagship research supercomputer and its newest planned undersea data artery.</p>",
+    "lens": "For Hawke's Bay, the honest read is that none of this hardware is coming here — the hyperscalers, the new cable landing point, and now the national supercomputer are all consolidating around one Auckland precinct, and that's unlikely to change given the scale of investment already sunk into Whenuapai and Hobsonville. But Mahuika is explicitly described by its operators as underpinning research across agriculture, health, energy and the environment wherever it's accessed from, and Hawke's Bay's horticulture, viticulture and water-management sectors are exactly the kind of users who could be running climate, soil and crop models on that machine without needing a single rack locally. The region's practical move isn't to chase a data centre of its own; it's to make sure local research bodies, growers' groups and Crown-research partners know Mahuika exists, can get connected to it through REANNZ, and are building the digital skills to actually use the compute now concentrating two cable-lengths away in Auckland.",
     "sources": [
       {
-        "l": "RNZ",
-        "u": "https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks"
+        "l": "Reseller News",
+        "u": "https://www.reseller.co.nz/article/4258905/cdc-data-centres-to-host-national-supercomputer-mahuika-in-auckland.html"
       },
       {
-        "l": "Democracy Project (News Briefing, 24 December 2026)",
-        "u": "https://www.democracyproject.org.nz/p/news-briefing-24-december-2026"
+        "l": "NZ AI Infrastructure Index (datacentresnz.com)",
+        "u": "https://datacentresnz.com/"
+      },
+      {
+        "l": "NZ AI Infrastructure Index (datacentresnz.com)",
+        "u": "https://datacentresnz.com/insights/southern-cross-tasman-express-sydney-auckland-cable"
       }
     ]
   },
@@ -2098,6 +2102,24 @@
   ],
   "headlines": [
     {
+      "date": "26 Dec 2026",
+      "chipLabel": "Cybersecurity",
+      "headline": "Cyber Cascade Deepens: Foodstuffs Hit on Christmas Eve as Hackers Access Patient Scan Data and NHI Numbers",
+      "byline": "National · 23-24 Dec 2026 · After weeks of cascading data breaches, it's supermarkets and healthcare providers next — a warning for Hawke's Bay's own hospitals and shoppers",
+      "brief": "<p>New Zealand's rolling cyber crisis widened again over Christmas, hitting the country's largest supermarket co-operative and two healthcare providers in quick succession. <b><span><p><span></span></p></span></b><span></span><p><b>Foodstuffs said it saw malicious activities on its digital infrastructure on Christmas Eve (24 December)</b>, and the company <b>confirmed no breach or loss of customer data occurred</b>.</p><p>Two days earlier, on 23 December, two healthcare operators confirmed they had also been targeted. <b>RHCNZ medical imaging group — which runs Auckland, Bay and Pacific Radiology — and Oceania Healthcare both said they had been targeted</b>. RHCNZ said the attackers accessed <b>patients' names, emails, phone numbers, addresses, NHI numbers, scan types, and what part of the body was to be scanned</b>, while Oceania said <b>a range of Oceania information was accessed, including some residents' personal information</b>.</p><p>The healthcare breaches are part of a wider wave: a ransomware gang that <b>only formed on December 6 claims to have hit 147 organisations worldwide, seven of them here, including Oceania Healthcare, Metlifecare, FMG and Niwa</b>. Separately, New Zealand's cyber watchdog has confirmed the scale of the problem is growing fast — the <b>National Cyber Security Centre reported its busiest quarter in two years, with about 1700 incidents reported between July and September, about 600 more than the previous quarter</b>, with <b>deputy director Catriona Robinson saying frontier AI was accelerating cyber threats</b>.</p><p>The breaches land just as it emerges New Zealand had been explicitly warned this was coming. <b>Five Eyes partners warned New Zealand in April to \"brace for impact\" as more powerful AI became available</b>, with <b>Catriona Robinson telling RNZ the National Cyber Security Centre had planned for the surge in attacks</b>. The incidents mark a shift from retail and loyalty data into medical and NHI-linked health records — information that is far harder for victims to simply cancel or change.</p>",
+      "lens": "The direct Hawke's Bay facts here are thin — nothing in the reporting confirms a Hawke's Bay-specific breach — but the shape of this story matters for the region regardless. Foodstuffs is a co-operative whose supermarket brands are part of daily life in towns up and down the country, and the RHCNZ attack shows that once hackers move from administrative retail data into medical imaging records — NHI numbers, scan types, body parts being scanned — the stakes rise sharply, because that information can't be reset like a password. For Hawke's Bay, the sensible response isn't panic but preparation: local hospitals, medical imaging and aged-care providers should treat the RHCNZ and Oceania breaches, and the ransomware gang's claimed hits on insurer FMG, retirement operator Metlifecare and Crown research institute Niwa, as a live case study, and press their own IT teams on whether equivalent patient or resident data is as exposed. Bay households who use Foodstuffs-owned stores or any of the affected healthcare and insurance brands should watch for notification emails and treat unexpected contact about their health records with caution. Given the National Cyber Security Centre says it had already been warned by Five Eyes partners back in April and had planned for a surge like this, the real test for the region is whether local public and private providers used the warning time well — or are about to find out the hard way, same as the rest of the country.",
+      "sources": [
+        {
+          "l": "RNZ",
+          "u": "https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks"
+        },
+        {
+          "l": "Democracy Project (News Briefing, 24 December 2026)",
+          "u": "https://www.democracyproject.org.nz/p/news-briefing-24-december-2026"
+        }
+      ]
+    },
+    {
       "date": "22 Dec 2026",
       "chipLabel": "Cybersecurity",
       "headline": "PM Says Cyber Threat 'Gripped Up' as Hacks Cascade Through Woolworths, HEB Construction and David Jones",
@@ -2808,28 +2830,6 @@
         {
           "l": "SunLive",
           "u": "https://www.sunlive.co.nz/news/360535-keeping-mobiles-working-during-a-natural-disaster.html"
-        }
-      ]
-    },
-    {
-      "date": "27 Oct 2026",
-      "chipLabel": "Investment",
-      "headline": "NZ Startup Funding Smashes Records: $776m Raised in Six Months, Even Without Halter's Big Cheque",
-      "byline": "National · 27 Oct 2026 · what a VC boom built on agritech means for Hawke's Bay's farms and founders",
-      "brief": "<p>New Zealand's startup sector has just posted its best six months ever. <cite index=\"11-3\">New Zealand's startup ecosystem has recorded its strongest six months on record, with $776 million invested across 68 deals in the first half of 2026.</cite> The figures come from the latest <cite index=\"24-2\">Young Company Finance report from NZ Growth Capital Partners (NZGCP) and Angel Association</cite> NZ, and the surge dwarfs recent years: <cite index=\"11-4\">that's up 114% on the same period last year and already more than the whole of 2025</cite>, a year that had itself already looked like a standout, with <cite index=\"31-1\">investment activity in the New Zealand startup sector rising 61% year-on-year in 2025 to $754 million</cite>.</p><p>Crucially, this isn't just one mega-raise skewing the numbers. BusinessDesk's read of the same data found that <cite index=\"24-3\">the first half of 2026 reached a new high even excluding Halter's $277m raise</cite>, with <cite index=\"24-1\">the record driven by a few very large rounds at the top end, and a strong recovery in early-stage investment from a low point in 2024</cite>. <cite index=\"24-8\">The average deal size had grown to $11.1m from $4.9m in H1 2025, with 57% of deals led by VC funds</cite> — though <cite index=\"24-10\">the largest three rounds were all led by offshore venture capital firms, including Halter's</cite>, a sign that big, foreign-backed cheques are still doing much of the heavy lifting. <cite index=\"11-4\">Kiwi agritech unicorn Halter</cite> remains the sector's standout name: NBR's headline says Halter <cite index=\"11-1\">confirms $3.4b valuation after $377m Series E</cite>, while BusinessDesk describes the same transaction as <cite index=\"24-6\">Halter's $277m capital raise in March, led by Peter Thiel-backed Founders Fund</cite> — the two outlets differ on the exact size of the round, though both agree Founders Fund led it. <cite index=\"24-7\">However, even without Halter, the total raised in H1 2026 still beats the 2025-year total.</cite></p><p>Taken together, the numbers describe a startup ecosystem moving out of a funding slump and into a genuine capital boom — one still concentrated in a handful of very large, offshore-led rounds, alongside a broader recovery in early-stage deals.</p>",
-      "lens": "The headline number is encouraging, but the detail matters more for Hawke's Bay than the topline figure. Halter, the agritech unicorn whose capital raise anchors this record half, operates in exactly the kind of land-based, pastoral farming sector that underpins this region's economy — a sign that sophisticated offshore investors are willing to back big, serious bets in New Zealand's primary sector, not just software. But BusinessDesk's own figures show the three largest rounds in the half were all led by offshore venture capital firms, Halter's included, which means this is still overwhelmingly a story of concentrated capital from a small number of big, non-local cheques rather than a broad democratisation of funding. And nothing in either report points to a Hawke's Bay startup, fund or deal specifically — the record is national, not local. The honest response for the region is measured: growers' co-ops, regional economic development bodies and agritech or food-tech founders here should treat this as evidence that investors are now willing to write large cheques for proven, land-linked technology, and use that opening to actively pitch into the funds and networks that are clearly active right now, rather than assume record national numbers will automatically translate into capital landing in the Bay.",
-      "sources": [
-        {
-          "l": "NBR",
-          "u": "https://www.nbr.co.nz/business/halter-raise-contributes-to-record-half-for-startup-funding/"
-        },
-        {
-          "l": "BusinessDesk",
-          "u": "https://www.businessdesk.co.nz/companies/startups/start-up-investment-breaks-records-as-companies-scale-and-early-stage-recovers/RGBQLGV3TZBMZPORNNJ7ZFMLUI/"
-        },
-        {
-          "l": "NBR",
-          "u": "https://www.nbr.co.nz/business/investment-in-startups-soared-in-2025-says-new-report/"
         }
       ]
     }
