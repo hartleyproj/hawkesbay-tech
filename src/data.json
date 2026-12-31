@@ -32,6 +32,30 @@
       "tag": "The AI wave — and where a hands-on region can leap ahead of the dabblers.",
       "stories": [
         {
+          "date": "31 Dec 2026",
+          "headline": "Small Business AI Advisory Pilot Expanded Before Election — Officials Admit Long-Term Payoff Still Unclear",
+          "brief": "<p>Official Information Act figures show a Government-backed <b>AI Advisory Pilot</b> for small businesses proved popular enough to be expanded before the election — even as officials warned long-term productivity impacts and value for money were not yet clear. Of <b>204 applicants</b>, <b>202</b> were assessed as eligible and <b>174</b> connected with one of <b>12 approved service providers</b>. Of those, <b>128</b> completed an AI roadmap and <b>46</b> went on to seek implementation funding, while a companion survey found <b>89%</b> of respondents saw opportunities to tackle repetitive processes and <b>86%</b> wanted relief from manual admin.</p>",
+          "body": [
+            "<p>The Government expanded a pilot programme designed to help small businesses test whether artificial intelligence can improve operations, even as officials warned long-term productivity impacts and value for money were not yet clear. On September 22, Cameron Brewer, the Minister for Small Business and Manufacturing, announced 120 extra places alongside an existing cohort of about 150 businesses in MBIE's AI Advisory Pilot, extending it to June 30, 2027. With final evaluation findings not due until February, officials cautioned that interim results may not give a complete picture of long-term productivity impacts.</p>",
+            "<p>Figures released under the Official Information Act show that of the 204 applicants, 202 were assessed as eligible and 174 connected with one of 12 approved service providers, which include AI New Zealand in Auckland, Firecrest Systems in Palmerston North and New Plymouth-based firm N16 Consulting. Of the 174 connected businesses, 128 had completed a roadmap and 46 sought implementation funding — a progression MBIE officials anticipated would pick up as the pilot matured.</p>",
+            "<p>Launched in January 2026 through the Regional Business Partner Network, the scheme pairs firms with approved advisers to map AI use cases and plan implementation. Eligible businesses can access up to 50% co-funding: up to $2,500 for a part-one roadmap and up to $12,500 for part-two implementation.</p>",
+            "<p>A baseline survey of up to 197 businesses pointed to firms being cloud-ready but with potentially fragile foundations — just over 70% reported extensive cloud use and full digital customer records, but only 25% reported fully documented core processes and just 7% reported extensive automation.</p>",
+            "<p>A separate survey of participants pointed to real appetite for AI, with respondents indicating they weren't necessarily put off by the upfront costs of adoption. Almost nine in 10 (89%) saw opportunities to tackle repetitive processes, 86% wanted relief from manual admin, and open-text answers pointed to practical wins like faster quoting, better data insights and leaner operations. In a September briefing to the minister, Diana Loughan, head of MBIE's innovation and business capability, noted that early evidence indicated strong demand for AI advisory services and generally positive business feedback, with participants identifying practical opportunities to improve productivity through AI adoption.</p>",
+            "<p>The appetite for AI support extends beyond the pilot itself: between July 2025 and June 2026, the Regional Business Partner Network co-funded 256 AI-related courses, supporting approximately 650 businesses to attend.</p>"
+          ],
+          "lens": "For Hawke's Bay's small operators — orchard packhouses, wineries, tourism outfits, trades and professional-services firms — this is a scheme worth lining up for, but the national numbers are also a fair warning about where it can stall. Nationally, of 174 businesses connected to an approved adviser, 128 got as far as a completed roadmap but only 46 went on to seek implementation funding — and MBIE itself admits it doesn't yet have a clear read on long-term productivity payoff, with full evaluation findings not due until February. That's not a reason for the Bay to sit it out; it's a reason for local economic development agencies and business chambers to do something more useful than generic promotion. The region's advantage would come from closing the gap between roadmap and implementation: helping growers, packhouses and small manufacturers get matched with one of the approved providers, supporting them through the planning stage so they don't drop out before the $12,500 implementation co-funding is even on the table, and being honest that the subsidy only covers half the bill — the other half, and the follow-through, is still on the business. Given the Regional Business Partner Network is already funding hundreds of businesses nationally into AI-related courses outside the pilot itself, Hawke's Bay firms not ready for a full roadmap engagement have a lower-commitment entry point too. The honest version of this story for the Bay is: the opportunity is real and the money is real, but turning a subsidised plan into something running on the floor of a packhouse or a vineyard office is still mostly on local firms and the advisers who work with them — and that's exactly where local agencies could add value MBIE's own figures show is currently being lost.",
+          "sources": [
+            {
+              "l": "The Post (Stuff)",
+              "u": "https://www.thepost.co.nz/nz-news/361141085/ai-advisory-pilot-expanded-despite-unclear-long-term-payoff"
+            },
+            {
+              "l": "Scoop (Government press release)",
+              "u": "https://www.scoop.co.nz/stories/PA2609/S00222/government-extends-ai-support-for-small-businesses.htm"
+            }
+          ]
+        },
+        {
           "date": "21 Dec 2026",
           "headline": "Government Says AI-Driven Cyberattacks Aren't a 'Crisis' — But Whether NZ Will Force Companies to Report Them Remains Undecided",
           "brief": "The Government says a wave of AI-assisted cyberattacks hitting New Zealand businesses and agencies isn't a crisis, even as the Prime Minister's department keeps convening public sector chief executives through the summer break. Associate National Security and Intelligence Minister Mark Mitchell says New Zealand is working with Five Eyes partners and meeting critical infrastructure providers such as health and utilities, while a consultation on mandatory cyber incident reporting that closed on 19 April remains unresolved — the responsible minister was due to report back to Cabinet by July 2026, but DPMC's consultation page still lists no result.",
@@ -312,43 +336,6 @@
             {
               "l": "ecommercenews.co.nz",
               "u": "https://ecommercenews.co.nz/story/harkness-ai-tops-50-clients-as-revenue-surges-in-nz"
-            }
-          ]
-        },
-        {
-          "date": "09 Oct 2026",
-          "headline": "NZ Cyber Security Centre Warns Frontier AI Could Supercharge Attacks by Early 2027",
-          "brief": "<p>New Zealand's National Cyber Security Centre (NCSC) warns that advanced artificial intelligence will accelerate cyberattacks, with malicious actors potentially gaining access to <b>capabilities currently restricted to leading frontier models by early 2027</b>. Its 2026 Cyber Threat Report recorded <b>369 incidents of potential national significance</b> in 2025/26, with criminal or financially motivated incidents rising <b>18 percent to 162</b>.</p>",
-          "body": [
-            "New Zealand's National Cyber Security Centre has issued a stark warning that advanced artificial intelligence will accelerate cyberattacks, with malicious actors potentially gaining access to capabilities currently restricted to leading frontier models by early 2027. Its 2026 Cyber Threat Report, released on 24 September 2026, assesses the cyber security risks facing New Zealand businesses and organisations and highlights the actions leaders should take to strengthen their cyber resilience. The NCSC believes that the trajectory of AI development is such that, by early 2027, malicious actors may have access to advanced AI capabilities currently available only through leading frontier AI models.",
-            "The report records 369 incidents of potential national significance in 2025/26, of which 162 were linked to criminal or financially motivated actors, an 18 percent increase on the previous year. \"Cyber security is now a critically important consideration for every New Zealand business and organisation,\" said Catriona Robinson, Head of the NCSC. \"The cyber threat landscape is changing faster than ever. Alongside familiar threats from cybercriminals and state actors, businesses and organisations face a powerful new disruptor in the form of frontier artificial intelligence.\"",
-            "The report also highlights the growing severity of cybercrime. \"The severity of incidents has increased,\" Robinson said. \"During 2025/26 the NCSC recorded four incidents classified as C2, or Highly Significant. That's as many in one year as were recorded over the previous ten years.\"",
-            "The report's leading judgement is that artificial intelligence is rapidly reshaping the cyber landscape and that frontier AI will supercharge both risks and opportunities. Robinson said AI offers many opportunities, but it is already being used by malicious actors to increase the speed, scale and sophistication of cyber attacks, and warned that the next generation of frontier AI models could automate attacks, identify vulnerabilities and enable highly personalised targeting of organisations and individuals.",
-            "State-sponsored activity remains a major strand of the threat picture: 86 of the 369 nationally significant incidents — 23 percent — had links to suspected state-sponsored actors, up from 82 the previous year, with China assessed as the most persistent and capable, and Russia, Iran and North Korea also identified.",
-            "The NCSC also flagged a new and unusual threat: a North Korean IT worker clandestinely obtaining remote IT work with a New Zealand business in order to earn foreign currency for the North Korean state. \"This kind of activity is subject to UN Sanctions which have effect under New Zealand law and also creates risks of espionage and extortion for businesses that are targeted,\" Robinson said.",
-            "The agency urges business leaders to accelerate security updates, strengthen access controls and prepare for disruption, warning that too many organisations still neglect basic cybersecurity. The report also cites survey data showing that around 40 percent of organisations that paid a ransom failed to recover their data, and around 80 percent of those that paid were attacked again. Notably, total cyber incident reports to the NCSC actually fell to 4,673 in 2025/26, down from 5,995 the year before, even as the number of serious, nationally significant incidents rose."
-          ],
-          "lens": "This is a national warning, not a Hawke's Bay-specific story, but its substance lands squarely on the Bay's small and medium-sized operators — orchards, wineries, food processors, councils and schools — who typically run lean IT teams and are exactly the kind of organisations the NCSC says still neglect basic cybersecurity. The four 'Highly Significant' incidents recorded nationally in a single year, as many as the previous decade combined, should concern any local organisation running significant digital infrastructure, from council water and roading systems to grower traceability platforms. The region could use this moment to get ahead rather than wait for an incident: growers and processors running IoT-connected irrigation, cool-store and traceability systems should treat AI-accelerated attacks as a near-term operational risk, not an abstract one, and push multi-factor authentication, patched software and basic access controls through to seasonal and remote staff. Hawke's Bay councils, which hold ratepayer and infrastructure data, should specifically review contractor and remote-IT arrangements given the NCSC's warning about North Korean operatives posing as legitimate remote IT workers, and should weigh the NCSC's finding that a large share of ransom-paying victims still lose their data and are attacked again before any local body considers paying up. The region should also note that the threat is not purely criminal — with state-sponsored actors, led by China and including Russia, Iran and North Korea, behind nearly a quarter of nationally significant incidents, meaning any Hawke's Bay entity holding sensitive government, health or infrastructure data is a plausible target regardless of its size. What the region should not do is assume its distance from Auckland or Wellington offers any protection — the sensible local response is cheap, practical hygiene (updates, access controls, incident plans) rather than a big new tech investment.",
-          "sources": [
-            {
-              "l": "MLex",
-              "u": "https://www.mlex.com/mlex/artificial-intelligence/articles/2535486"
-            },
-            {
-              "l": "National Cyber Security Centre NZ",
-              "u": "https://www.ncsc.govt.nz/news/cyber-threat-report-2026-leaders-need-to-prepare-now-for-the-impact-of-ai/"
-            },
-            {
-              "l": "NCSC: By the numbers 2025/26",
-              "u": "https://www.ncsc.govt.nz/insights-and-research/cyber-threat-reports/cyber-threat-report-2026/by-the-numbers-202526/"
-            },
-            {
-              "l": "NCSC: Incident reporting analysis 2025/26",
-              "u": "https://www.ncsc.govt.nz/insights-and-research/cyber-threat-reports/cyber-threat-report-2026/incident-reporting-analysis-202526/"
-            },
-            {
-              "l": "Insurance Business Magazine NZ",
-              "u": "https://www.insurancebusinessmag.com/nz/news/cyber/nz-cyber-threat-rises-as-insurance-market-moves-the-other-way-591218.aspx"
             }
           ]
         }
