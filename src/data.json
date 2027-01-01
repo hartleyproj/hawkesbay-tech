@@ -1,25 +1,33 @@
 {
   "lead": {
     "chip": "c-econ",
-    "chipLabel": "Infrastructure",
+    "chipLabel": "Fintech",
     "sector": "bay",
-    "date": "29 Dec 2026",
-    "headline": "Auckland Locks In as NZ's AI Hub: New Trans-Tasman Cable and National Supercomputer Both Head to the Same Data Centre Precinct",
-    "byline": "Auckland · what a concentrating digital backbone means for a region that isn't on it",
-    "brief": "<p>Two threads of the same story landed this fortnight. Southern Cross has confirmed it is pressing ahead with a new Sydney-Auckland subsea cable, Tasman Express, due in 2029, with the New Zealand end running into its cable station at Whenuapai — which borders Hobsonville, where CDC runs two data centre campuses. Southern Cross expects data centres in Auckland's north-west to be among the first to use the new capacity, because the cable station is in their part of the city and Southern Cross has reported strong demand from hyperscalers, with chief executive Laurie Miller saying data centre growth is the reason more cable capacity is needed.</p><p>At almost the same moment, CDC Data Centres has been selected to host New Zealand's national high-performance computing (HPC) platform, Mahuika, at its Auckland facility, with the relocation scheduled for January. Mahuika, used by about 2,200 active research projects, is owned and operated by Crown-owned research network REANNZ and has been hosted at the University of Auckland's Tāmaki Data Centre since early 2025, having previously been located in Wellington; the platform currently comprises more than 19,000 CPU cores, 48 NVIDIA GPUs and three petabytes of storage. REANNZ chief technology officer Jane McGale said CDC was also selected because REANNZ already has connectivity to its facilities, while the relocation will position Mahuika alongside other national HPC infrastructure, adding that Mahuika underpins research across agriculture, health, energy and the environment. CDC New Zealand managing director Andrew Kirker said CDC's Auckland facilities provide liquid cooling in every data hall and are NVIDIA certified for running GPU workloads, and that CDC was also the first in New Zealand to achieve public cloud data centre certification as well as for procurement of data centre services under the new Government marketplace, providing independent assurance that we meet government security requirements for sovereign workloads.</p><p>Put together, the two moves show Auckland's north-west hardening into New Zealand's hub for AI and cloud infrastructure — the same corridor where both Microsoft and Amazon Web Services run their New Zealand cloud regions, now joined by the country's flagship research supercomputer and its newest planned undersea data artery.</p>",
-    "lens": "For Hawke's Bay, the honest read is that none of this hardware is coming here — the hyperscalers, the new cable landing point, and now the national supercomputer are all consolidating around one Auckland precinct, and that's unlikely to change given the scale of investment already sunk into Whenuapai and Hobsonville. But Mahuika is explicitly described by its operators as underpinning research across agriculture, health, energy and the environment wherever it's accessed from, and Hawke's Bay's horticulture, viticulture and water-management sectors are exactly the kind of users who could be running climate, soil and crop models on that machine without needing a single rack locally. The region's practical move isn't to chase a data centre of its own; it's to make sure local research bodies, growers' groups and Crown-research partners know Mahuika exists, can get connected to it through REANNZ, and are building the digital skills to actually use the compute now concentrating two cable-lengths away in Auckland.",
+    "date": "01 Jan 2027",
+    "headline": "Sharesies Banks $50m at $879m Valuation as Ngāi Tahu Holdings Leads Its Biggest Capital Raise Since 2021",
+    "byline": "29-30 Dec 2026 · a landmark iwi-backed capital raise for the wealth platform more than a million Kiwi and Australian investors now use, including a growing KiwiSaver scheme — with plenty in the Bay among them",
+    "brief": "<p>Retail investment platform Sharesies <b>is raising $50 million in a new capital round</b> at a <b>post-money valuation of around $879m</b>, in a round <b>led by Ngāi Tahu Holdings, which is committing $40 million</b>. <b>When the company last raised funds in late 2025 it was valued at $750m</b>, and the deal <b>is expected to be completed in early 2027</b>, meaning the money has been committed but the round has not yet closed.</p><p>Ngāi Tahu Holdings, <b>a Sharesies shareholder since 2022</b>, leads the round and <b>will hold around 5.38 percent once it completes</b>, making it the iwi's <b>third-largest Sharesies shareholder</b>. <b>Icehouse Ventures and Sir Stephen Tindall's K1W1 are also backers</b>, and <b>the company calls it its most significant primary capital raise since 2021</b>. <b>At $50 million, this ranks among the largest late-stage venture rounds ever recorded in New Zealand — in the 94th percentile of such deals in the market.</b> Co-founder and co-chief executive <b>Leighton Roberts</b> said having Ngāi Tahu lead was a strong endorsement: <b>\"It's special to have a lead investor whose values align to how we see the future of Sharesies, taking a long-term, intergenerational approach.\"</b></p><p>The <b>money will help fund Sharesies' expansion in New Zealand and Australia, with a focus on growing KiwiSaver, and the launch of a financial adviser platform</b>. Sharesies <b>now says it has more than 1 million investors across New Zealand and Australia and over $12 billion on the platform</b>. As one analysis of the deal put it, <b>the raise changes who owns part of the company, not who owns the shares and funds customers hold through it</b>.</p>",
+    "lens": "For Hawke's Bay, this isn't a head-office story — it's a grassroots one. A good many of the more than one million Sharesies investors across New Zealand and Australia will be sitting in Napier, Hastings and right across the region, and a near-$880 million valuation plus a new financial adviser platform signals the tool will keep getting more central to how ordinary Bay households manage share trading and KiwiSaver, not less. The more interesting local lesson, though, is the shape of the money: a South Island iwi's commercial arm choosing a 'long-term, intergenerational' stake in a homegrown fintech rather than offshore capital. Hawke's Bay has its own significant iwi and Māori trust balance sheets built on treaty settlements and horticultural and land assets — this is a live, concrete example of what patient, values-aligned iwi capital backing a scaling NZ tech company can look like, and worth local trustees and regional economic development agencies studying closely, even if Hawke's Bay's own capital pool is smaller and more land-based than Ngāi Tahu's. There's little for the region to do right now beyond watch and learn — but it's a reminder that the next fintech or agritech scale-up story doesn't have to be funded from Auckland or abroad.",
     "sources": [
       {
-        "l": "Reseller News",
-        "u": "https://www.reseller.co.nz/article/4258905/cdc-data-centres-to-host-national-supercomputer-mahuika-in-auckland.html"
+        "l": "NBR",
+        "u": "https://www.nbr.co.nz/business/sharesies-understood-to-be-raising-40m-in-latest-capital-round/"
       },
       {
-        "l": "NZ AI Infrastructure Index (datacentresnz.com)",
-        "u": "https://datacentresnz.com/"
+        "l": "Dealroom",
+        "u": "https://dealroom.co/news/185190-sharesies-raises-nz-50m-26-9m-at-nz-879m-led-by-ng-i-tahu/"
       },
       {
-        "l": "NZ AI Infrastructure Index (datacentresnz.com)",
-        "u": "https://datacentresnz.com/insights/southern-cross-tasman-express-sydney-auckland-cable"
+        "l": "NZCity (NZ Business news)",
+        "u": "https://home.nzcity.co.nz/news/article.aspx?id=460785"
+      },
+      {
+        "l": "NZ Herald (via Khanlist)",
+        "u": "https://khanlist.com/story/sharesies-to-raise-50m-with-ngai-tahu-holdings-chipping-in-63ac9652"
+      },
+      {
+        "l": "Newswire NZ",
+        "u": "https://newswire.co.nz/2026/12/ngai-tahu-40-million-sharesies-capital-raise-879-million-kiwisaver/"
       }
     ]
   },
@@ -2089,6 +2097,28 @@
   ],
   "headlines": [
     {
+      "date": "29 Dec 2026",
+      "chipLabel": "Infrastructure",
+      "headline": "Auckland Locks In as NZ's AI Hub: New Trans-Tasman Cable and National Supercomputer Both Head to the Same Data Centre Precinct",
+      "byline": "Auckland · what a concentrating digital backbone means for a region that isn't on it",
+      "brief": "<p>Two threads of the same story landed this fortnight. Southern Cross has confirmed it is pressing ahead with a new Sydney-Auckland subsea cable, Tasman Express, due in 2029, with the New Zealand end running into its cable station at Whenuapai — which borders Hobsonville, where CDC runs two data centre campuses. Southern Cross expects data centres in Auckland's north-west to be among the first to use the new capacity, because the cable station is in their part of the city and Southern Cross has reported strong demand from hyperscalers, with chief executive Laurie Miller saying data centre growth is the reason more cable capacity is needed.</p><p>At almost the same moment, CDC Data Centres has been selected to host New Zealand's national high-performance computing (HPC) platform, Mahuika, at its Auckland facility, with the relocation scheduled for January. Mahuika, used by about 2,200 active research projects, is owned and operated by Crown-owned research network REANNZ and has been hosted at the University of Auckland's Tāmaki Data Centre since early 2025, having previously been located in Wellington; the platform currently comprises more than 19,000 CPU cores, 48 NVIDIA GPUs and three petabytes of storage. REANNZ chief technology officer Jane McGale said CDC was also selected because REANNZ already has connectivity to its facilities, while the relocation will position Mahuika alongside other national HPC infrastructure, adding that Mahuika underpins research across agriculture, health, energy and the environment. CDC New Zealand managing director Andrew Kirker said CDC's Auckland facilities provide liquid cooling in every data hall and are NVIDIA certified for running GPU workloads, and that CDC was also the first in New Zealand to achieve public cloud data centre certification as well as for procurement of data centre services under the new Government marketplace, providing independent assurance that we meet government security requirements for sovereign workloads.</p><p>Put together, the two moves show Auckland's north-west hardening into New Zealand's hub for AI and cloud infrastructure — the same corridor where both Microsoft and Amazon Web Services run their New Zealand cloud regions, now joined by the country's flagship research supercomputer and its newest planned undersea data artery.</p>",
+      "lens": "For Hawke's Bay, the honest read is that none of this hardware is coming here — the hyperscalers, the new cable landing point, and now the national supercomputer are all consolidating around one Auckland precinct, and that's unlikely to change given the scale of investment already sunk into Whenuapai and Hobsonville. But Mahuika is explicitly described by its operators as underpinning research across agriculture, health, energy and the environment wherever it's accessed from, and Hawke's Bay's horticulture, viticulture and water-management sectors are exactly the kind of users who could be running climate, soil and crop models on that machine without needing a single rack locally. The region's practical move isn't to chase a data centre of its own; it's to make sure local research bodies, growers' groups and Crown-research partners know Mahuika exists, can get connected to it through REANNZ, and are building the digital skills to actually use the compute now concentrating two cable-lengths away in Auckland.",
+      "sources": [
+        {
+          "l": "Reseller News",
+          "u": "https://www.reseller.co.nz/article/4258905/cdc-data-centres-to-host-national-supercomputer-mahuika-in-auckland.html"
+        },
+        {
+          "l": "NZ AI Infrastructure Index (datacentresnz.com)",
+          "u": "https://datacentresnz.com/"
+        },
+        {
+          "l": "NZ AI Infrastructure Index (datacentresnz.com)",
+          "u": "https://datacentresnz.com/insights/southern-cross-tasman-express-sydney-auckland-cable"
+        }
+      ]
+    },
+    {
       "date": "26 Dec 2026",
       "chipLabel": "Cybersecurity",
       "headline": "Cyber Cascade Deepens: Foodstuffs Hit on Christmas Eve as Hackers Access Patient Scan Data and NHI Numbers",
@@ -2783,40 +2813,6 @@
         {
           "l": "Foodeast",
           "u": "https://www.foodeast.co.nz/2026/03/big-names-back-foodeast-innovation-vision/"
-        }
-      ]
-    },
-    {
-      "date": "01 Nov 2026",
-      "chipLabel": "Connectivity",
-      "headline": "Two in Three Farmers Can't Call 111 as Rural Mobile Coverage 'Has Gone Backwards'",
-      "byline": "Hawke's Bay, 01 Nov 2026 · Why the Bay's rural heartland can't afford to wait on this",
-      "brief": "<p>A new Federated Farmers rural connectivity report has found that <b>roughly two in three farmers can't reliably call 111 on their farms</b>, RNZ's Local Democracy Reporting service revealed this week. <cite index=\"10-3\">It revealed roughly two in three farmers couldn't rely on reaching 111 on their farm and only 35 percent of respondents could reliably call 111 from most places.</cite> <cite index=\"10-4\">Federated Farmers spoke to 641 farmers between August and September to understand the impacts of losing 3G.</cite> The finding has prompted a blunt verdict from Manawatū district councillor Alison Short, who <cite index=\"10-5\">says \"rural mobile coverage has gone backwards\" since 3G was shut down completely in March.</cite></p><p>For many farming families the gap isn't theoretical — it's measured in metres and minutes. As the report's caption puts it, <cite index=\"10-2\">a trek to the nearest spot on your property with mobile network coverage because you're out of range can make the difference in an emergency, farmers say.</cite></p>",
-      "lens": "For Hawke's Bay this lands close to home: Cyclone Gabrielle already showed the region exactly what it looks like when rural communications fail at the worst possible moment. In Central Hawke's Bay as floodwaters rose, <cite index=\"28-8\">the cellphone network was down, 111 was overloaded.</cite> Further north, <cite index=\"26-11\">the roughly 80-strong Dartmoor community northwest of Napier was completely cut off following Cyclone Gabrielle, with roads at either end out of the town blocked by slips.</cite> Crucially, that 2023 blackout wasn't really about broken towers: nationally, <cite index=\"25-9:10\">the storm damaged only two of the 185 mobile towers that were offline throughout the country post-Gabrielle; the rest were fine, they were just out of juice.</cite> A national finding that two in three farmers still can't reliably dial 111 should be read here not as a distant statistic but as an unresolved local risk, given how much of the Bay's population and economy sits on rural land beyond town cell coverage. There has been some progress worth building on — locally, backup power has already gone into <cite index=\"22-9\">24-hour backup batteries at 44 towers run by the Rural Connectivity Group, along with six hubs</cite> — and during the cyclone response <cite index=\"27-3\">NEMA flew in kits for Elon Musk's Starlink service</cite> to plug the gaps. The region could push harder, through its councils, Federated Farmers branches and the Rural Connectivity Group, to extend battery backup and close blackspots in the hardest-hit rural wards, and in the meantime encourage farmers and growers to treat satellite backup like Starlink as basic emergency kit rather than an optional extra — because the next weather event won't wait for the network to catch up.",
-      "sources": [
-        {
-          "l": "RNZ Local Democracy Reporting",
-          "u": "https://www.rnz.co.nz/news/regions_local-democracy-reporting/2199354/without-3g-rural-mobile-coverage-has-gone-backwards"
-        },
-        {
-          "l": "RNZ",
-          "u": "https://www.rnz.co.nz/news/country/484379/cyclone-gabrielle-concerns-for-rural-hawke-s-bay-residents-still-missing"
-        },
-        {
-          "l": "CHB Mail",
-          "u": "https://www.pressreader.com/new-zealand/chb-mail/20240222/281505051147918"
-        },
-        {
-          "l": "NZ Herald",
-          "u": "https://www.nzherald.co.nz/hawkes-bay-today/news/jonathan-brewer-just-two-cell-towers-were-damaged-in-cyclone-gabrielle-yet-our-phones-turned-into-expensive-paperweights/3BM4YH23JNHEVBQVHBIXJU7LMY/"
-        },
-        {
-          "l": "NZ Herald",
-          "u": "https://www.nzherald.co.nz/business/cyclone-gabrielle-mass-mobile-broadband-outages-continue-telcos-struggle-to-fuel-generators-on-east-coast/2EETGC4FRBG4JBTAHYH3QSDIUA/"
-        },
-        {
-          "l": "SunLive",
-          "u": "https://www.sunlive.co.nz/news/360535-keeping-mobiles-working-during-a-natural-disaster.html"
         }
       ]
     }
